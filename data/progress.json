@@ -1,0 +1,1545 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11T15:41:16.732177+00:00",
+  "timezone": "America/Costa_Rica",
+  "review_schedule": "22:00 daily",
+  "publication_scope": "Owner-approved curated progress summaries",
+  "projects": [
+    {
+      "id": "sparkforge",
+      "name": "SparkForge",
+      "short_name": "SparkForge",
+      "subtitle": "A specification-driven software factory",
+      "operating_status": "In development",
+      "unit": "packages",
+      "count_note": "Scoped package completion · release qualification remains open",
+      "headline": "Current focus — full validation and completion of the engineering loop.",
+      "description": "Turn an idea and its platform constraints into a reviewed, tested software change through coordinated agents and explicit human decisions.",
+      "scope": "50 work packages across nine stages. The backlog records 22 scoped completions and two packages in progress. The active full validation is reported as running at the source checkpoint.",
+      "source_revision": "013678554d95980b979b2dc2c8a0c63b444d9180",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/013678554d95980b979b2dc2c8a0c63b444d9180/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/013678554d95980b979b2dc2c8a0c63b444d9180/docs/IMPLEMENTATION_BACKLOG.csv",
+      "stages": [
+        {
+          "id": "P0",
+          "title": "Architecture & baseline",
+          "status": "done",
+          "scope": "Documentation and development governance.",
+          "packages": [
+            {
+              "id": "WP-100",
+              "title": "Reconcile architecture and organize the development baseline",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": []
+            }
+          ]
+        },
+        {
+          "id": "P1",
+          "title": "Contracts & evaluation",
+          "status": "done",
+          "scope": "Typed contracts and protected synthetic evaluation.",
+          "packages": [
+            {
+              "id": "WP-110",
+              "title": "Define intent baseline and delegated execution envelope",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-100"
+              ]
+            },
+            {
+              "id": "WP-111",
+              "title": "Define agent tasks results findings and role contracts",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-110"
+              ]
+            },
+            {
+              "id": "WP-112",
+              "title": "Specify workflow events transitions and idempotency",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-111"
+              ]
+            },
+            {
+              "id": "WP-113",
+              "title": "Specify assisted-v1 coexistence and schema migrations",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-112"
+              ]
+            },
+            {
+              "id": "WP-114",
+              "title": "Define host adapter capabilities and deterministic fake host",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-111"
+              ]
+            },
+            {
+              "id": "WP-115",
+              "title": "Establish protected behavioral acceptance and evaluation fixtures",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-110"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P2",
+          "title": "Durable orchestration",
+          "status": "done",
+          "scope": "Scoped journal, scheduler, policy, accounting and worker mechanisms.",
+          "packages": [
+            {
+              "id": "WP-120",
+              "title": "Implement coordinated journal and atomic event storage",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-112",
+                "WP-113"
+              ]
+            },
+            {
+              "id": "WP-121",
+              "title": "Implement serial dependency scheduler and coordinator",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-120",
+                "WP-111"
+              ]
+            },
+            {
+              "id": "WP-122",
+              "title": "Implement materiality classification and decision admission",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-121",
+                "WP-110"
+              ]
+            },
+            {
+              "id": "WP-123",
+              "title": "Implement job and agent resource accounting",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-122"
+              ]
+            },
+            {
+              "id": "WP-124",
+              "title": "Implement candidate ownership and workspace adapter",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-121"
+              ]
+            },
+            {
+              "id": "WP-125",
+              "title": "Bridge declared checks and current evidence to the assisted runner",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-120",
+                "WP-115"
+              ]
+            },
+            {
+              "id": "WP-126",
+              "title": "Implement agent dispatch result admission and cancellation protocol",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-121",
+                "WP-114"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P3",
+          "title": "Intake, planning & control",
+          "status": "in_progress",
+          "scope": "Five packages completed; all-stage independent control remains open.",
+          "packages": [
+            {
+              "id": "WP-130",
+              "title": "Define platform and environment capability profiles",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-110"
+              ]
+            },
+            {
+              "id": "WP-131",
+              "title": "Integrate source snapshots context selection and freshness",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-130"
+              ]
+            },
+            {
+              "id": "WP-132",
+              "title": "Implement focused intake and decision questions",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-131",
+                "WP-110"
+              ]
+            },
+            {
+              "id": "WP-133",
+              "title": "Implement evidence-backed reuse update or new assessment",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-132"
+              ]
+            },
+            {
+              "id": "WP-134",
+              "title": "Implement the platform brain and task planner",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-133",
+                "WP-111"
+              ]
+            },
+            {
+              "id": "WP-135",
+              "title": "Implement independent intent-control checkpoints",
+              "status": "in_progress",
+              "summary": "Implementation is partial. The original package acceptance criteria remain open.",
+              "depends_on": [
+                "WP-134",
+                "WP-115",
+                "WP-122"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P4",
+          "title": "The engineering loop",
+          "status": "in_progress",
+          "scope": "Three scoped role exits completed. Coder integration, quality review, repair and the full journey remain open.",
+          "packages": [
+            {
+              "id": "WP-140",
+              "title": "Implement scoped coder agent execution",
+              "status": "in_progress",
+              "summary": "Implementation is partial. The original package acceptance criteria remain open.",
+              "depends_on": [
+                "WP-134",
+                "WP-124",
+                "WP-126"
+              ]
+            },
+            {
+              "id": "WP-141",
+              "title": "Implement independent test-author agent execution",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-115",
+                "WP-126"
+              ]
+            },
+            {
+              "id": "WP-142",
+              "title": "Implement deterministic test-runner role",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-125",
+                "WP-141"
+              ]
+            },
+            {
+              "id": "WP-143",
+              "title": "Implement independent quality and security review",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-135",
+                "WP-142"
+              ]
+            },
+            {
+              "id": "WP-144",
+              "title": "Implement error diagnosis and failure classification",
+              "status": "done",
+              "summary": "Completed within the scoped implementation and validation recorded in the backlog. Full product and environment qualification have separate exit criteria.",
+              "depends_on": [
+                "WP-142",
+                "WP-111"
+              ]
+            },
+            {
+              "id": "WP-145",
+              "title": "Implement bounded repair routing and progress detection",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-140",
+                "WP-143",
+                "WP-144",
+                "WP-123"
+              ]
+            },
+            {
+              "id": "WP-146",
+              "title": "Implement technical replanning under controller review",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-145",
+                "WP-135"
+              ]
+            },
+            {
+              "id": "WP-147",
+              "title": "Demonstrate the complete coordinated factory slice",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-146",
+                "WP-143"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P5",
+          "title": "Recovery & usability",
+          "status": "not_started",
+          "scope": "Complete-workflow recovery and operator experience await implementation.",
+          "packages": [
+            {
+              "id": "WP-150",
+              "title": "Implement restart recovery and operation reconciliation",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-147",
+                "WP-120"
+              ]
+            },
+            {
+              "id": "WP-151",
+              "title": "Implement cancellation revocation and late-result handling",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-150",
+                "WP-122"
+              ]
+            },
+            {
+              "id": "WP-152",
+              "title": "Implement feedback defect and intent-change routing",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-147",
+                "WP-135"
+              ]
+            },
+            {
+              "id": "WP-153",
+              "title": "Implement readable status evidence summary and local metrics",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-120",
+                "WP-147"
+              ]
+            },
+            {
+              "id": "WP-154",
+              "title": "Run integrated fault negative and recovery campaign",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-150",
+                "WP-151",
+                "WP-152",
+                "WP-153"
+              ]
+            },
+            {
+              "id": "WP-155",
+              "title": "Review usability and material approval frequency",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-154"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P6",
+          "title": "Host & environment qualification",
+          "status": "not_started",
+          "scope": "Installed-host and model-driven acceptance await qualification.",
+          "packages": [
+            {
+              "id": "WP-160",
+              "title": "Qualify the selected native host capability adapter",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-114",
+                "WP-147"
+              ]
+            },
+            {
+              "id": "WP-161",
+              "title": "Package and discover actual role definitions",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-160",
+                "WP-135",
+                "WP-143"
+              ]
+            },
+            {
+              "id": "WP-162",
+              "title": "Qualify fresh installation upgrade and removal",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-161",
+                "WP-150",
+                "WP-151"
+              ]
+            },
+            {
+              "id": "WP-163",
+              "title": "Run authorized first-environment model-driven new and brownfield journeys",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-162",
+                "WP-131",
+                "WP-154"
+              ]
+            },
+            {
+              "id": "WP-164",
+              "title": "Obtain independent domain and security acceptance",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-163",
+                "WP-155"
+              ]
+            },
+            {
+              "id": "WP-165",
+              "title": "Measure reliability latency and cost against selected targets",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-164",
+                "WP-123"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P7",
+          "title": "Release & contribution",
+          "status": "not_started",
+          "scope": "Release preparation follows prior acceptance gates.",
+          "packages": [
+            {
+              "id": "WP-170",
+              "title": "Complete user operator contributor and support guides",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-155",
+                "WP-162"
+              ]
+            },
+            {
+              "id": "WP-171",
+              "title": "Implement exact external-effect intents and reconciliation",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-151",
+                "WP-122"
+              ]
+            },
+            {
+              "id": "WP-172",
+              "title": "Prepare reviewable contribution and documentation bundles",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-171",
+                "WP-170"
+              ]
+            },
+            {
+              "id": "WP-173",
+              "title": "Assemble the release candidate and continuation checkpoint",
+              "status": "not_started",
+              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "depends_on": [
+                "WP-164",
+                "WP-165",
+                "WP-172"
+              ]
+            },
+            {
+              "id": "WP-174",
+              "title": "Submit only through the actual selected platform route",
+              "status": "deferred",
+              "summary": "Deferred until the prerequisite release and environment decisions are satisfied.",
+              "depends_on": [
+                "WP-173"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P8",
+          "title": "Additional environments & learning",
+          "status": "deferred",
+          "scope": "Deferred work after the first qualified release.",
+          "packages": [
+            {
+              "id": "WP-180",
+              "title": "Adapt the factory independently inside a second environment",
+              "status": "deferred",
+              "summary": "Deferred until the prerequisite release and environment decisions are satisfied.",
+              "depends_on": [
+                "WP-162"
+              ]
+            },
+            {
+              "id": "WP-181",
+              "title": "Qualify a second environment journeys and package lifecycle independently",
+              "status": "deferred",
+              "summary": "Deferred until the prerequisite release and environment decisions are satisfied.",
+              "depends_on": [
+                "WP-180",
+                "WP-154"
+              ]
+            },
+            {
+              "id": "WP-182",
+              "title": "Add bounded parallel scheduling only when justified",
+              "status": "deferred",
+              "summary": "Deferred until the prerequisite release and environment decisions are satisfied.",
+              "depends_on": [
+                "WP-173",
+                "WP-124"
+              ]
+            },
+            {
+              "id": "WP-183",
+              "title": "Collect evidence-backed inactive learning proposals",
+              "status": "deferred",
+              "summary": "Deferred until the prerequisite release and environment decisions are satisfied.",
+              "depends_on": [
+                "WP-173",
+                "WP-153"
+              ]
+            },
+            {
+              "id": "WP-184",
+              "title": "Evaluate promote monitor and withdraw learning changes",
+              "status": "deferred",
+              "summary": "Deferred until the prerequisite release and environment decisions are satisfied.",
+              "depends_on": [
+                "WP-183",
+                "WP-171"
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-11",
+          "title": "A fresh full validation was launched",
+          "description": "The source checkpoint records one authorized run in progress. Final outcomes and qualification remain pending."
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Targeted native and legacy controls passed",
+          "description": "The original native method and two legacy controls passed on the corrected revision. The subsequent interrupted full retains its incomplete status."
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Replay compilation reduced",
+          "description": "A reviewed correction reduced pure compilation calls from seven to one in a bounded comparison, with identical reconstructed state."
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Earlier combined local gate completed",
+          "description": "The earlier scoped revision passed 1,444 tests with five skips. Later revisions retain their own validation requirements."
+        }
+      ],
+      "next": [
+        {
+          "title": "Review the current full-run result",
+          "description": "Use the final published receipts when available to determine the actual validation outcome."
+        },
+        {
+          "title": "Complete control and coder integration",
+          "description": "Close WP-135 and WP-140 acceptance before the dependent review, repair and replanning work."
+        },
+        {
+          "title": "Demonstrate the complete engineering loop",
+          "description": "Connect independent review, bounded repair and replanning through WP-143, WP-145, WP-146 and WP-147."
+        }
+      ],
+      "blockers": [
+        "Current combined validation outcome remains pending in the reviewed source.",
+        "Installed-host, environment and release qualification remain open.",
+        "Historical failed and interrupted runs retain their original results."
+      ]
+    },
+    {
+      "id": "casemate",
+      "name": "CaseMate / Mystra",
+      "short_name": "CaseMate / Mystra",
+      "subtitle": "Evidence-grounded SOC investigation assistance",
+      "operating_status": "Research execution paused",
+      "unit": "packages",
+      "count_note": "Scoped completion across the full backlog · expand CM-067 for its nine milestones",
+      "headline": "Current focus — balanced intake evaluation and the selective research path.",
+      "description": "Support investigations with traceable threat intelligence, reusable knowledge and analyst-reviewed findings. Mystra provides the public research and candidate-intake workstream.",
+      "scope": "66 packages across the broader CaseMate roadmap and the Mystra workstream. Eighteen have scoped validation records. CM-067 contains a separate nine-milestone experiment with four completed milestones; these are not added to the package total.",
+      "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
+      "source_url": "https://github.com/Arkthos/CaseMate/blob/b34b32f6ef4155a8e7336b2859c4294c81970afa/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/CaseMate/blob/b34b32f6ef4155a8e7336b2859c4294c81970afa/docs/IMPLEMENTATION_BACKLOG.csv",
+      "stages": [
+        {
+          "id": "P0",
+          "title": "Project foundations & governance",
+          "status": "in_progress",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-001",
+              "title": "Inventory implementation and interfaces",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": []
+            },
+            {
+              "id": "CM-002",
+              "title": "Record architecture and MVP decisions",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-001"
+              ]
+            },
+            {
+              "id": "CM-030",
+              "title": "Automate living project state",
+              "status": "done",
+              "summary": "Implementation has recorded validation within the package scope.",
+              "recorded_status": "implemented_validated",
+              "depends_on": []
+            },
+            {
+              "id": "CM-060",
+              "title": "Define standing project account and data controls",
+              "status": "done",
+              "summary": "Implementation has recorded validation within the package scope.",
+              "recorded_status": "implemented_validated",
+              "depends_on": []
+            },
+            {
+              "id": "CM-068",
+              "title": "Enforce repository-wide engineering documentation lifecycle",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-061"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P1",
+          "title": "Contracts, security & workflow",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-003",
+              "title": "Define versioned contracts and provenance",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-002"
+              ]
+            },
+            {
+              "id": "CM-004",
+              "title": "Implement scope and capability enforcement",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-003"
+              ]
+            },
+            {
+              "id": "CM-005",
+              "title": "Implement durable workflow execution",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-003"
+              ]
+            },
+            {
+              "id": "CM-006",
+              "title": "Build fixture adapters and evaluation baseline",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-003"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P2",
+          "title": "Knowledge lifecycle",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-007",
+              "title": "Implement knowledge lifecycle and review",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-003",
+                "CM-004"
+              ]
+            },
+            {
+              "id": "CM-008",
+              "title": "Generate consistent AI and human knowledge forms",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-007"
+              ]
+            },
+            {
+              "id": "CM-009",
+              "title": "Deliver permission-aware library and feedback",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-008"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P3",
+          "title": "Read-only integrations & preflight",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-010",
+              "title": "Integrate first read-only case and TI adapters",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-004",
+                "CM-005",
+                "CM-006"
+              ]
+            },
+            {
+              "id": "CM-011",
+              "title": "Deliver Savras preflight",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-008",
+                "CM-010"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P4",
+          "title": "Investigation assistance",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-012",
+              "title": "Implement primitive registry and query policy",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-003",
+                "CM-006"
+              ]
+            },
+            {
+              "id": "CM-013",
+              "title": "Deliver Malar email investigation",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-011",
+                "CM-012"
+              ]
+            },
+            {
+              "id": "CM-014",
+              "title": "Deliver Azuth companion",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-011",
+                "CM-012"
+              ]
+            },
+            {
+              "id": "CM-015",
+              "title": "Capture investigation events and analyst corrections",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-013",
+                "CM-014"
+              ]
+            },
+            {
+              "id": "CM-029",
+              "title": "Prepare honest hackathon demonstration",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-013",
+                "CM-014"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P5",
+          "title": "Learning & investigation review",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-016",
+              "title": "Implement Jergal mining and Oghma qualification",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-007",
+                "CM-010"
+              ]
+            },
+            {
+              "id": "CM-017",
+              "title": "Implement Tyr whole-investigation review",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-015"
+              ]
+            },
+            {
+              "id": "CM-018",
+              "title": "Validate activate and roll back control changes",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-017",
+                "CM-012"
+              ]
+            },
+            {
+              "id": "CM-019",
+              "title": "Close Tyr knowledge and gap feedback paths",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-016",
+                "CM-017"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P6",
+          "title": "Operational qualification",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-025",
+              "title": "Run groundedness isolation and adversarial gates",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-013",
+                "CM-014"
+              ]
+            },
+            {
+              "id": "CM-026",
+              "title": "Add monitoring retention recovery and operator runbooks",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-005",
+                "CM-004"
+              ]
+            },
+            {
+              "id": "CM-027",
+              "title": "Execute read-only pilot and decide release readiness",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-025",
+                "CM-026"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P7",
+          "title": "Additional investigation workloads",
+          "status": "not_started",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-028",
+              "title": "Expand identity and endpoint workflows",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-027"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M1",
+          "title": "Mystra evidence & synthesis",
+          "status": "done",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-020",
+              "title": "Audit Mystra lineage and retained counts",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-001"
+              ]
+            },
+            {
+              "id": "CM-021",
+              "title": "Stabilize Mystra relevance and evidence classification",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-020"
+              ]
+            },
+            {
+              "id": "CM-022",
+              "title": "Implement Mystra behavioral candidate synthesis",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-021"
+              ]
+            },
+            {
+              "id": "CM-031",
+              "title": "Configure and validate approved Mystra live provider",
+              "status": "done",
+              "summary": "A bounded live validation is recorded for this package. Its scope remains narrower than full system acceptance.",
+              "recorded_status": "live_validated",
+              "depends_on": [
+                "CM-022"
+              ]
+            },
+            {
+              "id": "CM-032",
+              "title": "Remediate Mystra candidate eligibility and synthesis quality",
+              "status": "done",
+              "summary": "Implemented with recorded replay validation. Full operational acceptance remains separate.",
+              "recorded_status": "implemented_replay_validated",
+              "depends_on": [
+                "CM-031"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M2",
+          "title": "Mystra research & analyst workflow",
+          "status": "in_progress",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-023",
+              "title": "Implement Mystra coverage and historical state",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-020"
+              ]
+            },
+            {
+              "id": "CM-024",
+              "title": "Deliver Mystra request review and export adapter",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-022",
+                "CM-023"
+              ]
+            },
+            {
+              "id": "CM-033",
+              "title": "Evidence-grounded Mystra research",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-032"
+              ]
+            },
+            {
+              "id": "CM-034",
+              "title": "Optional analyst sampling and feedback",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-033"
+              ]
+            },
+            {
+              "id": "CM-035",
+              "title": "Semantic historical idea comparison",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-033"
+              ]
+            },
+            {
+              "id": "CM-036",
+              "title": "Live research quality acceptance pilot",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-044",
+                "CM-048",
+                "CM-045"
+              ]
+            },
+            {
+              "id": "CM-037",
+              "title": "Preserve acquisition recovery and complete request handoff",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-033"
+              ]
+            },
+            {
+              "id": "CM-038",
+              "title": "Handle malformed Copilot output without accepting partial analysis",
+              "status": "done",
+              "summary": "A bounded live validation is recorded for this package. Its scope remains narrower than full system acceptance.",
+              "recorded_status": "live_validated",
+              "depends_on": [
+                "CM-033"
+              ]
+            },
+            {
+              "id": "CM-039",
+              "title": "Stream safe progress and resume narrative extraction",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-038"
+              ]
+            },
+            {
+              "id": "CM-040",
+              "title": "Import completed validated extraction",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-047"
+              ]
+            },
+            {
+              "id": "CM-041",
+              "title": "Persist and resume live evidence judgment",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-040"
+              ]
+            },
+            {
+              "id": "CM-042",
+              "title": "Bound internal execution cost and backlog",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-041"
+              ]
+            },
+            {
+              "id": "CM-043",
+              "title": "Resume research and critic revisions",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-042"
+              ]
+            },
+            {
+              "id": "CM-044",
+              "title": "Validate semantic support and useful ideas",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-043"
+              ]
+            },
+            {
+              "id": "CM-045",
+              "title": "Deliver internal human-review draft bundles",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-044",
+                "CM-048"
+              ]
+            },
+            {
+              "id": "CM-046",
+              "title": "Qualify reliable internal Mystra beta",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-036",
+                "CM-042",
+                "CM-043",
+                "CM-045",
+                "CM-023"
+              ]
+            },
+            {
+              "id": "CM-047",
+              "title": "Move Mystra AI to local local Copilot package",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-039",
+                "CM-054",
+                "CM-055"
+              ]
+            },
+            {
+              "id": "CM-048",
+              "title": "Compare submitted ideas and live rules",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-047",
+                "CM-044"
+              ]
+            },
+            {
+              "id": "CM-050",
+              "title": "Persist and mature research leads",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-043"
+              ]
+            },
+            {
+              "id": "CM-051",
+              "title": "Maintain revisioned candidate review queue",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-044",
+                "CM-050"
+              ]
+            },
+            {
+              "id": "CM-052",
+              "title": "Inventory existing Mystra logic for portable conversion",
+              "status": "done",
+              "summary": "Implementation has recorded validation within the package scope.",
+              "recorded_status": "implemented_validated",
+              "depends_on": []
+            },
+            {
+              "id": "CM-053",
+              "title": "Enforce commit and test evidence documentation",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-052"
+              ]
+            },
+            {
+              "id": "CM-054",
+              "title": "Select and pin hard portable package components",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-052",
+                "CM-053"
+              ]
+            },
+            {
+              "id": "CM-055",
+              "title": "Translate Mystra logic into scoped tools skills and agent",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-054",
+                "CM-047"
+              ]
+            },
+            {
+              "id": "CM-056",
+              "title": "Run full portable synthetic workflow with recovery",
+              "status": "done",
+              "summary": "Implemented and validated with fixtures. Live operational acceptance remains a separate gate.",
+              "recorded_status": "implemented_fixture_validated",
+              "depends_on": [
+                "CM-040",
+                "CM-041",
+                "CM-042",
+                "CM-043",
+                "CM-048",
+                "CM-055"
+              ]
+            },
+            {
+              "id": "CM-057",
+              "title": "Supervised local environment read-only pilot",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-036",
+                "CM-045",
+                "CM-046",
+                "CM-056"
+              ]
+            },
+            {
+              "id": "CM-058",
+              "title": "Deliver daily brief and unified analyst review",
+              "status": "done",
+              "summary": "Implemented with recorded replay validation. Full operational acceptance remains separate.",
+              "recorded_status": "implemented_replay_validated",
+              "depends_on": [
+                "CM-045",
+                "CM-056"
+              ]
+            },
+            {
+              "id": "CM-059",
+              "title": "Iterate candidates with analyst enrichment",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-044",
+                "CM-048",
+                "CM-058"
+              ]
+            },
+            {
+              "id": "CM-061",
+              "title": "Assemble bounded public real-data candidate evaluation",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-033",
+                "CM-043"
+              ]
+            },
+            {
+              "id": "CM-062",
+              "title": "Integrate the supervised Mystra candidate lifecycle",
+              "status": "in_progress",
+              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-061",
+                "CM-048",
+                "CM-051",
+                "CM-059",
+                "CM-055"
+              ]
+            },
+            {
+              "id": "CM-064",
+              "title": "Experiment with local in-memory candidate comparison",
+              "status": "in_progress",
+              "summary": "Active experimental work with incomplete acceptance evidence.",
+              "recorded_status": "in_progress",
+              "depends_on": [
+                "CM-048",
+                "CM-062"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M3",
+          "title": "Mystra intake & delivery",
+          "status": "in_progress",
+          "scope": "Package states preserve the source backlog. Fixture, replay and live validation scopes are stated inside each package.",
+          "packages": [
+            {
+              "id": "CM-049",
+              "title": "Audit additional behavior-rich public sources",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": []
+            },
+            {
+              "id": "CM-063",
+              "title": "Deliver human-approved external idea create and update",
+              "status": "not_started",
+              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "recorded_status": "proposed",
+              "depends_on": [
+                "CM-062",
+                "CM-045",
+                "CM-048",
+                "CM-051"
+              ]
+            },
+            {
+              "id": "CM-067",
+              "title": "DEX-feasibility-first autonomous early intake V2",
+              "status": "in_progress",
+              "summary": "Opt-in intake experiment. M01–M04 are complete within their bounded scope. M05–M09 remain open. Automated research execution is paused by the owner.",
+              "recorded_status": "partial",
+              "depends_on": [
+                "CM-061"
+              ],
+              "steps": [
+                {
+                  "id": "M01",
+                  "title": "Frozen intake and bounded live pilot",
+                  "status": "done",
+                  "depends_on": []
+                },
+                {
+                  "id": "M02",
+                  "title": "Two-dimensional relevance and work routing",
+                  "status": "done",
+                  "depends_on": [
+                    "M01"
+                  ]
+                },
+                {
+                  "id": "M03",
+                  "title": "Evidence-grounded calibration",
+                  "status": "done",
+                  "depends_on": [
+                    "M02"
+                  ]
+                },
+                {
+                  "id": "M04",
+                  "title": "Experiment-state governance",
+                  "status": "done",
+                  "depends_on": [
+                    "M03"
+                  ]
+                },
+                {
+                  "id": "M05",
+                  "title": "Balanced negative and ambiguous evaluation",
+                  "status": "not_started",
+                  "depends_on": [
+                    "M04"
+                  ]
+                },
+                {
+                  "id": "M06",
+                  "title": "Behavior consolidation and source retrieval",
+                  "status": "not_started",
+                  "depends_on": [
+                    "M04"
+                  ]
+                },
+                {
+                  "id": "M07",
+                  "title": "Opt-in deep research integration",
+                  "status": "not_started",
+                  "depends_on": [
+                    "M05",
+                    "M06"
+                  ]
+                },
+                {
+                  "id": "M08",
+                  "title": "Matched end-to-end cost evaluation",
+                  "status": "blocked",
+                  "depends_on": [
+                    "M07"
+                  ]
+                },
+                {
+                  "id": "M09",
+                  "title": "Operational go/no-go review",
+                  "status": "blocked",
+                  "depends_on": [
+                    "M08"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-11",
+          "title": "Automated research execution paused",
+          "description": "The owner requested a pause. Mystra and TRAP Scout execution workflows were disabled in GitHub. Progress reporting continues independently."
+        },
+        {
+          "date": "2026-10-15",
+          "title": "Intake experiment and governance integrated",
+          "description": "The opt-in experiment and its evidence-linked state records were merged. Balanced evaluation remains the next experiment milestone."
+        },
+        {
+          "date": "2026-10-15",
+          "title": "Four intake milestones completed",
+          "description": "Bounded pilots, calibration and experiment-state governance have recorded evidence. Generalization and end-to-end savings remain open."
+        }
+      ],
+      "next": [
+        {
+          "title": "M05 · Balanced evaluation",
+          "description": "Evaluate negative, ambiguous and mixed material against a versioned challenge corpus."
+        },
+        {
+          "title": "M06 · Consolidate behavior families",
+          "description": "Group related leads while preserving source versions and contradictory evidence."
+        },
+        {
+          "title": "M07 · Integrate selective deep research",
+          "description": "Connect validated intake to the research runner after its prerequisite evaluations."
+        }
+      ],
+      "blockers": [
+        "Automated research execution is paused at the owner’s request.",
+        "Negative-case recall and net end-to-end savings remain unvalidated.",
+        "Operational release depends on the later evaluation and review gates."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Roadmaps, work packages and verified progress for CaseMate, Mystra and SparkForge.">
+  <title>Project progress · Arkthos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#roadmap">Skip to roadmap</a>
+  <header class="topbar"><a class="brand" href="./">ARKTHOS <span>/ project progress</span></a><a href="https://github.com/Arkthos/project-progress">Dashboard source ↗</a></header>
+  <main>
+    <div class="intro"><div><p class="eyebrow">THE BUILD JOURNAL</p><h1>From idea to<br><span>working systems.</span></h1><p class="lede">A living view of the roadmap, completed work and the next steps for CaseMate and SparkForge.</p></div><div class="update"><span class="pulse"></span><strong>Daily review · 10 p.m.</strong><p>America/Costa_Rica · UTC−6</p><p id="updated">Loading latest snapshot…</p><p id="freshness" role="status"></p></div></div>
+    <div id="load-error" role="alert" hidden><p>The progress snapshot could not be loaded. Please reload the page.</p><button onclick="location.reload()">Reload</button></div>
+    <div id="content" hidden>
+      <section id="project-cards" class="cards" aria-label="Project summaries"></section>
+      <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-heading">
+        <div class="section-top"><div><p class="eyebrow">EXPLORE THE WORK</p><h2 id="roadmap-heading">Roadmap & work packages</h2></div><div id="project-tabs" class="tabs" role="group" aria-label="Choose project"></div></div>
+        <div class="project-context"><div><h3 id="project-title"></h3><p id="project-description"></p></div><div id="source-info"></div></div>
+        <div class="toolbar"><label class="search-label">Find a package<input id="search" type="search" placeholder="Search a name, stage or package ID"></label><label>Status<select id="status-filter"><option value="all">All statuses</option><option value="done">Completed</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="not_started">Planned</option><option value="deferred">Deferred</option></select></label><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button></div>
+        <div id="roadmap-note" class="scope-note"></div><p id="results" class="sr-only" aria-live="polite"></p>
+        <div id="stages"></div><p id="empty" hidden>No packages match these filters.</p>
+      </section>
+      <section class="bottom-grid"><div><div class="section-top"><h2>Recent progress</h2><span class="muted">Recorded milestones</span></div><ol id="timeline" class="timeline"></ol></div><aside><h2>What comes next</h2><div id="next-steps"></div><h3 class="blocker-title">Open gates & blockers</h3><ul id="blockers"></ul></aside></section>
+      <details class="method"><summary>How to read this dashboard</summary><p>Completion counts reflect the documented scope of each package. Implementation, validation and release readiness have separate evidence. The snapshot records what was available at the last review. A running validation is a reported state at that time.</p><p>Public summaries are curated from owner-authorized project records. Source links may require repository access. Each update preserves its source revision and timestamp. Failed updates leave the last successful snapshot visible and it becomes marked as stale after 30 hours.</p></details>
+    </div>
+  </main>
+  <footer><span>CaseMate · Mystra · SparkForge</span><span>Built in the open. Progress with context.</span></footer>
+</body>
+</html>

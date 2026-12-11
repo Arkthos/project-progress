@@ -1,0 +1,171 @@
+'use strict';
+
+const labels = { done: 'Completed', in_progress: 'In progress', blocked: 'Blocked', not_started: 'Planned', deferred: 'Deferred' };
+let snapshot;
+let selected = 'sparkforge';
+
+function element(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function statusNode(status) {
+  return element('span', labels[status] || 'Unverified', `status ${status}`);
+}
+
+function sourceLink(label, url) {
+  const node = element('a', label);
+  if (/^https:\/\/github\.com\/Arkthos\//.test(url)) node.href = url;
+  node.target = '_blank';
+  node.rel = 'noopener noreferrer';
+  return node;
+}
+
+function packages(project) {
+  return project.stages.flatMap(stage => stage.packages);
+}
+
+function renderCards() {
+  const cards = document.querySelector('#project-cards');
+  const tabs = document.querySelector('#project-tabs');
+  for (const project of snapshot.projects) {
+    const items = packages(project);
+    const done = items.filter(item => item.status === 'done').length;
+    const card = element('article', undefined, 'card');
+    card.style.setProperty('--accent', project.id === 'sparkforge' ? '#b4efc8' : '#a4c5ff');
+    const header = element('div', undefined, 'card-head');
+    const title = element('div');
+    title.append(element('h2', project.name), element('p', project.subtitle, 'card-sub'));
+    header.append(title, element('span', project.operating_status, 'badge'));
+    const metric = element('div', undefined, 'metric');
+    metric.append(element('strong', `${done} / ${items.length}`), element('span', `${project.unit} completed`));
+    const bar = element('div', undefined, 'segments');
+    bar.setAttribute('role', 'img');
+    bar.setAttribute('aria-label', `${done} of ${items.length} ${project.unit} completed`);
+    for (const item of items) bar.append(element('span', undefined, item.status));
+    card.append(header, metric, bar, element('p', project.count_note, 'card-note'), element('p', project.headline, 'card-bottom'));
+    cards.append(card);
+    const tab = element('button', project.short_name);
+    tab.type = 'button';
+    tab.dataset.project = project.id;
+    tab.addEventListener('click', () => {
+      selected = project.id;
+      document.querySelector('#search').value = '';
+      document.querySelector('#status-filter').value = 'all';
+      renderProject();
+    });
+    tabs.append(tab);
+  }
+}
+
+function renderProject() {
+  const project = snapshot.projects.find(item => item.id === selected);
+  for (const tab of document.querySelectorAll('[data-project]')) tab.setAttribute('aria-pressed', String(tab.dataset.project === selected));
+  document.querySelector('#project-title').textContent = project.name;
+  document.querySelector('#project-description').textContent = project.description;
+  document.querySelector('#roadmap-note').textContent = project.scope;
+  const info = document.querySelector('#source-info');
+  info.replaceChildren(element('span', `Source revision ${project.source_revision.slice(0, 7)}`), sourceLink('View roadmap ↗', project.source_url), element('span', 'Repository access required'));
+  renderStages();
+  const timeline = document.querySelector('#timeline');
+  timeline.replaceChildren();
+  for (const event of project.events) {
+    const row = element('li');
+    const date = element('time', event.date);
+    date.dateTime = event.date;
+    row.append(date, element('h3', event.title), element('p', event.description));
+    timeline.append(row);
+  }
+  const next = document.querySelector('#next-steps');
+  next.replaceChildren();
+  for (const item of project.next) {
+    const row = element('div', undefined, 'next-item');
+    row.append(element('strong', item.title), element('p', item.description));
+    next.append(row);
+  }
+  document.querySelector('#blockers').replaceChildren(...project.blockers.map(text => element('li', text)));
+}
+
+function renderStages() {
+  const project = snapshot.projects.find(item => item.id === selected);
+  const query = document.querySelector('#search').value.toLowerCase().trim();
+  const filter = document.querySelector('#status-filter').value;
+  const container = document.querySelector('#stages');
+  const openIds = new Set([...container.querySelectorAll('.stage[open]')].map(node => node.dataset.stage));
+  container.replaceChildren();
+  let visibleCount = 0;
+  for (const stage of project.stages) {
+    const matches = stage.packages.filter(item => (filter === 'all' || filter === item.status) && `${stage.id} ${stage.title} ${item.id} ${item.title}`.toLowerCase().includes(query));
+    if (!matches.length) continue;
+    visibleCount += matches.length;
+    const details = element('details', undefined, 'stage');
+    details.dataset.stage = `${project.id}-${stage.id}`;
+    details.open = Boolean(query || filter !== 'all' || stage.status === 'in_progress' || openIds.has(details.dataset.stage));
+    const summary = element('summary');
+    const done = stage.packages.filter(item => item.status === 'done').length;
+    const progress = element('div', `${done} of ${stage.packages.length} completed`, 'stage-progress');
+    const bar = element('div', undefined, 'tiny-bar');
+    const fill = element('span');
+    fill.style.width = `${100 * done / stage.packages.length}%`;
+    bar.append(fill);
+    progress.append(bar);
+    summary.append(element('span', stage.id, 'stage-id'), element('span', stage.title, 'stage-name'), progress, statusNode(stage.status), element('span', '›', 'chevron'));
+    const content = element('div', undefined, 'stage-content');
+    content.append(element('p', stage.scope, 'stage-scope'));
+    for (const item of matches) {
+      const pack = element('details', undefined, 'package');
+      const title = element('summary');
+      title.append(element('span', item.id, 'package-id'), element('span', item.title), statusNode(item.status), element('span', '›', 'chevron'));
+      const body = element('div', undefined, 'package-body');
+      body.append(element('p', item.summary));
+      if (item.depends_on.length) body.append(element('p', `Depends on ${item.depends_on.join(', ')}.`));
+      if (item.steps) {
+        const milestones = element('div', undefined, 'milestones');
+        for (const step of item.steps) {
+          const row = element('div', undefined, 'milestone');
+          row.append(element('span', step.id, 'package-id'), element('span', step.title), statusNode(step.status));
+          milestones.append(row);
+        }
+        body.append(milestones);
+      }
+      body.append(sourceLink('Open source record ↗', project.package_source_url));
+      pack.append(title, body);
+      content.append(pack);
+    }
+    details.append(summary, content);
+    container.append(details);
+  }
+  document.querySelector('#empty').hidden = visibleCount > 0;
+  document.querySelector('#results').textContent = `${visibleCount} ${project.unit} shown`;
+}
+
+async function initialize() {
+  try {
+    const response = await fetch('data/progress.json', { cache: 'no-cache' });
+    if (!response.ok) throw new Error('Snapshot unavailable');
+    snapshot = await response.json();
+    if (snapshot.schema_version !== 1 || !Array.isArray(snapshot.projects) || !snapshot.projects.length) throw new Error('Unsupported snapshot');
+    const updated = new Date(snapshot.updated_at);
+    if (!Number.isFinite(updated.getTime())) throw new Error('Invalid timestamp');
+    const format = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Costa_Rica', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+    document.querySelector('#updated').textContent = `Last reviewed ${format.format(updated)}`;
+    const stale = Date.now() - updated.getTime() > 30 * 3600000;
+    document.querySelector('#freshness').textContent = stale ? 'Update overdue · showing last verified snapshot' : 'Latest published snapshot';
+    document.querySelector('#freshness').className = stale ? 'stale' : '';
+    selected = snapshot.projects.some(item => item.id === 'sparkforge') ? 'sparkforge' : snapshot.projects[0].id;
+    renderCards();
+    renderProject();
+    document.querySelector('#content').hidden = false;
+  } catch (error) {
+    document.querySelector('#updated').textContent = 'Snapshot unavailable';
+    document.querySelector('#load-error').hidden = false;
+  }
+}
+
+document.querySelector('#search').addEventListener('input', renderStages);
+document.querySelector('#status-filter').addEventListener('change', renderStages);
+document.querySelector('#expand-all').addEventListener('click', () => document.querySelectorAll('#stages details').forEach(node => { node.open = true; }));
+document.querySelector('#collapse-all').addEventListener('click', () => document.querySelectorAll('#stages details').forEach(node => { node.open = false; }));
+initialize();
