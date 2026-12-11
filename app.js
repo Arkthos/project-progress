@@ -97,7 +97,7 @@ function renderStages() {
   container.replaceChildren();
   let visibleCount = 0;
   for (const stage of project.stages) {
-    const matches = stage.packages.filter(item => (filter === 'all' || filter === item.status) && `${stage.id} ${stage.title} ${item.id} ${item.title}`.toLowerCase().includes(query));
+    const matches = stage.packages.filter(item => (filter === 'all' || filter === item.status) && `${stage.id} ${stage.title} ${item.id} ${item.title} ${(item.steps || []).map(step => `${step.id} ${step.title}`).join(' ')}`.toLowerCase().includes(query));
     if (!matches.length) continue;
     visibleCount += matches.length;
     const details = element('details', undefined, 'stage');
@@ -116,6 +116,7 @@ function renderStages() {
     content.append(element('p', stage.scope, 'stage-scope'));
     for (const item of matches) {
       const pack = element('details', undefined, 'package');
+      pack.open = Boolean(query);
       const title = element('summary');
       title.append(element('span', item.id, 'package-id'), element('span', item.title), statusNode(item.status), element('span', '›', 'chevron'));
       const body = element('div', undefined, 'package-body');
@@ -138,7 +139,7 @@ function renderStages() {
     container.append(details);
   }
   document.querySelector('#empty').hidden = visibleCount > 0;
-  document.querySelector('#results').textContent = `${visibleCount} ${project.unit} shown`;
+  document.querySelector('#results').textContent = `${visibleCount} ${visibleCount === 1 ? 'package' : project.unit} shown`;
 }
 
 async function initialize() {
