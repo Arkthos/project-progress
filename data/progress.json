@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:41:16.732177+00:00",
+  "updated_at": "2026-12-12T04:03:14Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries",
@@ -15,7 +15,7 @@
       "count_note": "Scoped package completion · release qualification remains open",
       "headline": "Current focus — full validation and completion of the engineering loop.",
       "description": "Turn an idea and its platform constraints into a reviewed, tested software change through coordinated agents and explicit human decisions.",
-      "scope": "50 work packages across nine stages. The backlog records 22 scoped completions and two packages in progress. The active full validation is reported as running at the source checkpoint.",
+      "scope": "50 work packages across nine stages on unmerged PR #1. The backlog records 22 scoped completions and two packages in progress.",
       "source_revision": "013678554d95980b979b2dc2c8a0c63b444d9180",
       "source_url": "https://github.com/Arkthos/SparkForge/blob/013678554d95980b979b2dc2c8a0c63b444d9180/docs/ROADMAP.md",
       "package_source_url": "https://github.com/Arkthos/SparkForge/blob/013678554d95980b979b2dc2c8a0c63b444d9180/docs/IMPLEMENTATION_BACKLOG.csv",
@@ -590,7 +590,7 @@
         {
           "date": "2026-12-11",
           "title": "A fresh full validation was launched",
-          "description": "The source checkpoint records one authorized run in progress. Final outcomes and qualification remain pending."
+          "description": "The December 11 checkpoint recorded the full run starting at 09:13:11 Costa Rica time on candidate 42944ed. Its final combined result was pending."
         },
         {
           "date": "2026-12-10",
@@ -611,7 +611,7 @@
       "next": [
         {
           "title": "Review the current full-run result",
-          "description": "Use the final published receipts when available to determine the actual validation outcome."
+          "description": "Review the final combined result for candidate 42944ed when it is published."
         },
         {
           "title": "Complete control and coder integration",
@@ -636,7 +636,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Scoped completion across the full backlog · expand CM-067 for its nine milestones",
-      "headline": "Current focus — balanced intake evaluation and the selective research path.",
+      "headline": "Balanced intake evaluation and review of proposed source groups are underway in an offline draft.",
       "description": "Support investigations with traceable threat intelligence, reusable knowledge and analyst-reviewed findings. Mystra provides the public research and candidate-intake workstream.",
       "scope": "66 packages across the broader CaseMate roadmap and the Mystra workstream. Eighteen have scoped validation records. CM-067 contains a separate nine-milestone experiment with four completed milestones; these are not added to the package total.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1422,7 +1422,7 @@
               "id": "CM-067",
               "title": "DEX-feasibility-first autonomous early intake V2",
               "status": "in_progress",
-              "summary": "Opt-in intake experiment. M01–M04 are complete within their bounded scope. M05–M09 remain open. Automated research execution is paused by the owner.",
+              "summary": "Opt-in intake experiment. M01–M04 are complete within their bounded scope. M05–M09 remain open. Automated research execution is paused by the owner. Unmerged PR #70 adds offline M05 comparison and M06 grouping tests. Milestone statuses below follow main.",
               "recorded_status": "partial",
               "depends_on": [
                 "CM-061"
@@ -1507,6 +1507,21 @@
       "events": [
         {
           "date": "2026-12-11",
+          "title": "Self-hosted validation draft staged",
+          "description": "Unmerged PR #72 documents a manual offline validation option. Runner setup, review and a smoke test remain pending."
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Editorial brief prototype drafted",
+          "description": "Unmerged PR #71 adds an opt-in brief and seven test cases. Test execution, independent review and reader validation remain pending."
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Offline intake and grouping checks passed on draft work",
+          "description": "Unmerged PR #70 records 15 focused tests for M05 fixture comparison and 13 for the M06 grouping review commands. Independent label and grouping review remain open. Earlier hosted checks failed before completion."
+        },
+        {
+          "date": "2026-12-11",
           "title": "Automated research execution paused",
           "description": "The owner requested a pause. Mystra and TRAP Scout execution workflows were disabled in GitHub. Progress reporting continues independently."
         },
@@ -1524,11 +1539,11 @@
       "next": [
         {
           "title": "M05 · Balanced evaluation",
-          "description": "Evaluate negative, ambiguous and mixed material against a versioned challenge corpus."
+          "description": "Obtain independent labels and holdout evidence for the M05 draft. The fixture checks establish routing behavior."
         },
         {
           "title": "M06 · Consolidate behavior families",
-          "description": "Group related leads while preserving source versions and contradictory evidence."
+          "description": "Review proposed groups against retained original sources before accepting semantic equivalence."
         },
         {
           "title": "M07 · Integrate selective deep research",
@@ -1538,7 +1553,8 @@
       "blockers": [
         "Automated research execution is paused at the owner’s request.",
         "Negative-case recall and net end-to-end savings remain unvalidated.",
-        "Operational release depends on the later evaluation and review gates."
+        "Operational release depends on the later evaluation and review gates.",
+        "Hosted validation is quota-constrained. The staged self-hosted option has no runner validation or equivalence approval."
       ]
     }
   ]
