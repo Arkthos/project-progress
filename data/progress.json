@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T04:03:14Z",
+  "updated_at": "2026-12-13T04:04:44Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries",
@@ -280,7 +280,7 @@
               "id": "WP-143",
               "title": "Implement independent quality and security review",
               "status": "not_started",
-              "summary": "Planned work. Implementation and acceptance evidence remain pending.",
+              "summary": "PR #1 lists this package as planned. Separate, unmerged PR #13 records 128 focused checks passing for reviewer checkpoints, in-memory recovery and related controls. Durable recovery and runtime acceptance remain open.",
               "depends_on": [
                 "WP-135",
                 "WP-142"
@@ -589,6 +589,16 @@
       "events": [
         {
           "date": "2026-12-11",
+          "title": "Self-hosted CI template staged",
+          "description": "Unmerged PR #14 stages a manual Linux and Windows validation template. Runner setup, independent review and a smoke test remain pending."
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Reviewer checkpoint checks passed on a separate draft",
+          "description": "Unmerged PR #13 records 23 new and 105 related focused checks passing. The draft restored reviewer groups in memory. Combined and host qualification remain open."
+        },
+        {
+          "date": "2026-12-11",
           "title": "A fresh full validation was launched",
           "description": "The December 11 checkpoint recorded the full run starting at 09:13:11 Costa Rica time on candidate 42944ed. Its final combined result was pending."
         },
@@ -625,7 +635,8 @@
       "blockers": [
         "Current combined validation outcome remains pending in the reviewed source.",
         "Installed-host, environment and release qualification remain open.",
-        "Historical failed and interrupted runs retain their original results."
+        "Historical failed and interrupted runs retain their original results.",
+        "Hosted CI quota is exhausted. The proposed self-hosted option still needs validation."
       ]
     },
     {
