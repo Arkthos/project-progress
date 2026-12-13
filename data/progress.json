@@ -835,8 +835,8 @@
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
       "headline": "M05/M06 offline development is in progress; editorial and hypothesis-generation plans remain separate.",
-      "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence; Vecna is a specialized hypothesis-generation component, tracked separately in this dashboard. Human analysts retain control of decisions.",
-      "scope": "66 packages in the main backlog, 18 scoped completions. Two additional unmerged component work items are shown separately and excluded from that count. CM-067's nine milestones are tracked from the current offline draft; they are not additional packages.",
+      "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence; Vecna generates evidence-grounded hypotheses. The original investigation, knowledge and improvement components, together with Aureon, are tracked in the separate Acropolis system. Human analysts retain control of decisions.",
+      "scope": "66 packages in the main backlog, 18 scoped completions. Two additional unmerged component work items are shown separately and excluded from that count. CM-067's nine milestones are tracked from the current offline draft; they are not additional packages. The main backlog is a historical and current repository planning view, not a measure of Acropolis implementation progress.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
       "source_url": "https://github.com/Arkthos/CaseMate/blob/b34b32f6ef4155a8e7336b2859c4294c81970afa/docs/ROADMAP.md",
       "package_source_url": "https://github.com/Arkthos/CaseMate/blob/b34b32f6ef4155a8e7336b2859c4294c81970afa/docs/IMPLEMENTATION_BACKLOG.csv",
@@ -1808,7 +1808,7 @@
         "Draft integration and hosted validation are not yet qualified."
       ],
       "role": "Applied cybersecurity ecosystem",
-      "relationship": "CaseMate is the applied product family. Mystra and Vecna are complementary components, with separate development and acceptance gates. The intended engineering relationship to SparkForge does not establish a current runtime dependency.",
+      "relationship": "CaseMate is the applied product family. Mystra and Vecna have their progress views here; Acropolis is a separate system containing the remaining named components, including Aureon for case-handling quality reviews. Its progress is tracked there, not inferred from this dashboard. The intended engineering relationship to SparkForge does not establish a current runtime dependency.",
       "supplemental_sources": [
         {
           "label": "Mystra offline draft",

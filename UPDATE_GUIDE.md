@@ -13,6 +13,10 @@ The owner authorizes publishing curated summaries of roadmap state, work-package
 - Vecna — discover current research/vecna or explicitly identified successor; read exact state.json, generated ROADMAP.md and implementation/WORK_PACKAGES.json under docs/experiments/vecna/. Preserve ten milestone statuses, PRE-A–H, H01–H08 and VWP-00–12 from their authoritative records; distinguish draft_partial, open and not_authorized_to_start. No inferred acceptance, transfer or implementation. Use the current authorized research branch, not an isolated adoption proposal.
 - Mystra — inspect the current offline development draft or its explicitly identified successor for CM-067 milestones, and current editorial work separately; retain default-branch backlog counts and distinguish unmerged scope.
 
+## Acropolis boundary
+
+Preserve the owner-directed architecture section in `index.html`: Acropolis is a separate system containing Savras, Malar, Azuth, Jergal, Oghma, Deneir, Tyr and Aureon. Their functional descriptions are approved for this dashboard; their current progress is tracked separately in Acropolis. Do not infer status or publish Acropolis metrics, internal data or source links. Mystra and Vecna retain their existing tracked views; TRAP Scout is a Mystra acquisition subfunction. The CaseMate repository backlog is not an Acropolis progress report. Preserve its existing count scope, and do not add the architecture-only components to counts. Keep the snapshot review timestamp unchanged for presentation-only edits.
+
 ## Rendering contract
 
 `schema_version` is 1. Top-level fields include `updated_at` (ISO 8601 with timezone), `timezone`, `review_schedule`, `publication_scope` and `projects`.
