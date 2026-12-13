@@ -1,24 +1,199 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T04:04:44Z",
+  "updated_at": "2026-12-13T13:39:01-06:00",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
-  "publication_scope": "Owner-approved curated progress summaries",
+  "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
   "projects": [
+    {
+      "id": "codexarcanum",
+      "name": "CodexArcanum",
+      "short_name": "CodexArcanum",
+      "subtitle": "Foundation layer · science and methodology",
+      "role": "Scientific foundation",
+      "operating_status": "Draft · validation held",
+      "unit": "phases",
+      "count_note": "5 of 7 scoped phases; 4 of 6 release deliverables complete · not v1.0",
+      "headline": "Portfolio handoff complete; independent comparative validation remains held.",
+      "description": "CodexArcanum is a science-informed discipline for building intelligent systems and building systems intelligently. It integrates reasoning science, AI systems engineering and AI-assisted development into a reusable knowledge corpus, handbook, pattern library and operational playbook.",
+      "relationship": "The portfolio's intellectual foundation. SparkForge is intended to turn its engineering principles into capabilities; applied projects provide evidence and lessons for reviewed improvements.",
+      "scope": "Version 0.6.0-draft. Seven roadmap phases include initial setup; four of six release deliverables are complete within research/design scope. Independent validation and qualified release remain held.",
+      "source_revision": "2a1593c56ec215a871fb05988b0e1880703dcddd",
+      "source_url": "https://github.com/Arkthos/CodexArcanum/blob/2a1593c56ec215a871fb05988b0e1880703dcddd/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/2a1593c56ec215a871fb05988b0e1880703dcddd/FINISH-LINE.md",
+      "stages": [
+        {
+          "id": "CA-P0",
+          "title": "Foundation and continuity",
+          "status": "done",
+          "scope": "Versioned route, governance and recovery foundation.",
+          "packages": [
+            {
+              "id": "CA-INIT",
+              "title": "Repository and governance baseline",
+              "status": "done",
+              "recorded_status": "complete",
+              "summary": "Versioned route, governance and recovery foundation.",
+              "depends_on": []
+            }
+          ]
+        },
+        {
+          "id": "CA-P1",
+          "title": "Inherited engineering evidence",
+          "status": "done",
+          "scope": "Scoped inventory of inherited engineering and research evidence with explicit residual gaps.",
+          "packages": [
+            {
+              "id": "D1",
+              "title": "D1 · Inherited evidence map",
+              "status": "done",
+              "recorded_status": "complete",
+              "summary": "Scoped inventory of inherited engineering and research evidence with explicit residual gaps.",
+              "depends_on": [
+                "CA-INIT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CA-P2",
+          "title": "Integrated scientific foundations",
+          "status": "done",
+          "scope": "Eighteen research questions reconciled into three decision clusters; candidate mechanisms, not empirical validation.",
+          "packages": [
+            {
+              "id": "D2",
+              "title": "D2 · Scientific research synthesis",
+              "status": "done",
+              "recorded_status": "complete",
+              "summary": "Eighteen research questions reconciled into three decision clusters; candidate mechanisms, not empirical validation.",
+              "depends_on": [
+                "D1"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CA-P3",
+          "title": "Unified methodology and playbook",
+          "status": "done",
+          "scope": "Handbook, ten design patterns, work packet and fictional checkpoint example; design complete.",
+          "packages": [
+            {
+              "id": "D3",
+              "title": "D3 · Unified methodology",
+              "status": "done",
+              "recorded_status": "complete",
+              "summary": "Handbook, ten design patterns, work packet and fictional checkpoint example; design complete.",
+              "depends_on": [
+                "D2"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CA-P4",
+          "title": "Project adoption designs",
+          "status": "done",
+          "scope": "Mystra, Vecna and SparkForge scoped adoption designs; portfolio planning published, not adopted.",
+          "packages": [
+            {
+              "id": "D4",
+              "title": "D4 · Scoped adoption designs",
+              "status": "done",
+              "recorded_status": "complete",
+              "summary": "Mystra, Vecna and SparkForge scoped adoption designs; portfolio planning published, not adopted.",
+              "depends_on": [
+                "D3"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CA-P5",
+          "title": "Independent comparative validation",
+          "status": "in_progress",
+          "scope": "Proposed comparison protocol prepared; independent evaluator, protected evidence, approved criteria and execution remain unavailable.",
+          "packages": [
+            {
+              "id": "D5",
+              "title": "D5 · Comparative validation",
+              "status": "blocked",
+              "recorded_status": "preparation complete; execution held",
+              "summary": "Proposed comparison protocol prepared; independent evaluator, protected evidence, approved criteria and execution remain unavailable.",
+              "depends_on": [
+                "D3",
+                "D4"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "CA-P6",
+          "title": "Qualified v1.0 release",
+          "status": "blocked",
+          "scope": "Reviewed and independently validated methodology, compatible adoption and rollback evidence required.",
+          "packages": [
+            {
+              "id": "D6",
+              "title": "D6 · Versioned release",
+              "status": "blocked",
+              "recorded_status": "planned",
+              "summary": "Reviewed and independently validated methodology, compatible adoption and rollback evidence required.",
+              "depends_on": [
+                "D5"
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-13",
+          "title": "Portfolio handoff closed",
+          "description": "Reusable knowledge refinements and four receiving-project planning proposals were recorded and checked. Actual local adoption remains pending."
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Scientific synthesis and methodology consolidated",
+          "description": "All three research clusters, the operational playbook and scoped project adoption designs are complete as candidate guidance."
+        }
+      ],
+      "next": [
+        {
+          "title": "Return evaluated project evidence",
+          "description": "Review consequential engineering milestones and actual adoption evidence when available."
+        },
+        {
+          "title": "D5 · Independent comparison",
+          "description": "Establish independent custody, protected task families, agreed criteria and bounded experimental conditions before execution."
+        },
+        {
+          "title": "D6 · Qualified release",
+          "description": "Complete comparative validation, compatible adoption and reviewed release requirements."
+        }
+      ],
+      "blockers": [
+        "No independent comparative trials have been executed.",
+        "Evaluator custody, protected families, approved criteria and resource conditions remain outstanding.",
+        "Compatible project adoption, rollback evidence and final release approval remain pending."
+      ]
+    },
     {
       "id": "sparkforge",
       "name": "SparkForge",
       "short_name": "SparkForge",
-      "subtitle": "A specification-driven software factory",
+      "subtitle": "Engineering layer · AI-assisted software factory",
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "Current focus — full validation and completion of the engineering loop.",
-      "description": "Turn an idea and its platform constraints into a reviewed, tested software change through coordinated agents and explicit human decisions.",
-      "scope": "50 work packages across nine stages on unmerged PR #1. The backlog records 22 scoped completions and two packages in progress.",
-      "source_revision": "013678554d95980b979b2dc2c8a0c63b444d9180",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/013678554d95980b979b2dc2c8a0c63b444d9180/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/013678554d95980b979b2dc2c8a0c63b444d9180/docs/IMPLEMENTATION_BACKLOG.csv",
+      "headline": "Full validation completed with one failure; bounded diagnosis is next.",
+      "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
+      "scope": "50 packages across nine stages on the active, unmerged development branch. 22 scoped completions; two packages in progress. Portfolio methodology refinements are published as a separate planning proposal, not integrated implementation.",
+      "source_revision": "961546af9fcf8734d4ab1946c9ce6946dcc97972",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/961546af9fcf8734d4ab1946c9ce6946dcc97972/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/961546af9fcf8734d4ab1946c9ce6946dcc97972/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -588,6 +763,16 @@
       ],
       "events": [
         {
+          "date": "2026-12-13",
+          "title": "Full validation completed with a failure",
+          "description": "The frozen Windows run reported 1,538 passes, one failure and six skips. The aggregate result is failed; structural checks passed separately."
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Portfolio methodology plan prepared",
+          "description": "Proposed refinements mapped to existing work packages; active implementation and qualification status unchanged."
+        },
+        {
           "date": "2026-12-11",
           "title": "Self-hosted CI template staged",
           "description": "Unmerged PR #14 stages a manual Linux and Windows validation template. Runner setup, independent review and a smoke test remain pending."
@@ -620,36 +805,38 @@
       ],
       "next": [
         {
-          "title": "Review the current full-run result",
-          "description": "Review the final combined result for candidate 42944ed when it is published."
+          "title": "Diagnose the retained validation failure",
+          "description": "Investigate the narrow source-stability and fixture boundary without speculative changes or blind retries."
         },
         {
           "title": "Complete control and coder integration",
-          "description": "Close WP-135 and WP-140 acceptance before the dependent review, repair and replanning work."
+          "description": "Resolve existing WP-135 and WP-140 obligations before dependent review, repair and replanning."
         },
         {
-          "title": "Demonstrate the complete engineering loop",
-          "description": "Connect independent review, bounded repair and replanning through WP-143, WP-145, WP-146 and WP-147."
+          "title": "Reconcile methodology planning",
+          "description": "Review the isolated adoption plan through current engineering ownership and preserve existing qualification gates."
         }
       ],
       "blockers": [
-        "Current combined validation outcome remains pending in the reviewed source.",
+        "Latest full validation completed with one failing subtest and six skips; combined qualification remains open.",
+        "Failure classification remains unresolved; no automatic retry or weakened acceptance.",
         "Installed-host, environment and release qualification remain open.",
-        "Historical failed and interrupted runs retain their original results.",
-        "Hosted CI quota is exhausted. The proposed self-hosted option still needs validation."
-      ]
+        "Hosted validation remains constrained; the prepared alternative is not qualified."
+      ],
+      "role": "Engineering application",
+      "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory."
     },
     {
       "id": "casemate",
       "name": "CaseMate / Mystra",
       "short_name": "CaseMate / Mystra",
-      "subtitle": "Evidence-grounded SOC investigation assistance",
+      "subtitle": "Applied intelligence · cybersecurity",
       "operating_status": "Research execution paused",
       "unit": "packages",
-      "count_note": "Scoped completion across the full backlog · expand CM-067 for its nine milestones",
-      "headline": "Balanced intake evaluation and review of proposed source groups are underway in an offline draft.",
-      "description": "Support investigations with traceable threat intelligence, reusable knowledge and analyst-reviewed findings. Mystra provides the public research and candidate-intake workstream.",
-      "scope": "66 packages across the broader CaseMate roadmap and the Mystra workstream. Eighteen have scoped validation records. CM-067 contains a separate nine-milestone experiment with four completed milestones; these are not added to the package total.",
+      "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
+      "headline": "M05/M06 offline development is in progress; editorial and hypothesis-generation plans remain separate.",
+      "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence; Vecna is a specialized hypothesis-generation component, tracked separately in this dashboard. Human analysts retain control of decisions.",
+      "scope": "66 packages in the main backlog, 18 scoped completions. Two additional unmerged component work items are shown separately and excluded from that count. CM-067's nine milestones are tracked from the current offline draft; they are not additional packages.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
       "source_url": "https://github.com/Arkthos/CaseMate/blob/b34b32f6ef4155a8e7336b2859c4294c81970afa/docs/ROADMAP.md",
       "package_source_url": "https://github.com/Arkthos/CaseMate/blob/b34b32f6ef4155a8e7336b2859c4294c81970afa/docs/IMPLEMENTATION_BACKLOG.csv",
@@ -1433,7 +1620,7 @@
               "id": "CM-067",
               "title": "DEX-feasibility-first autonomous early intake V2",
               "status": "in_progress",
-              "summary": "Opt-in intake experiment. M01–M04 are complete within their bounded scope. M05–M09 remain open. Automated research execution is paused by the owner. Unmerged PR #70 adds offline M05 comparison and M06 grouping tests. Milestone statuses below follow main.",
+              "summary": "Opt-in intake experiment; M01–M04 complete in their recorded scope, M05/M06 offline draft in progress, later integration and measured qualification remain gated.",
               "recorded_status": "partial",
               "depends_on": [
                 "CM-061"
@@ -1441,81 +1628,130 @@
               "steps": [
                 {
                   "id": "M01",
-                  "title": "Frozen intake and bounded live pilot",
+                  "title": "Frozen original intake and bounded live pilot",
                   "status": "done",
-                  "depends_on": []
+                  "depends_on": [],
+                  "recorded_status": "done"
                 },
                 {
                   "id": "M02",
-                  "title": "Two-dimensional relevance and work routing",
+                  "title": "Two-dimensional relevance and next-work routing",
                   "status": "done",
                   "depends_on": [
                     "M01"
-                  ]
+                  ],
+                  "recorded_status": "done"
                 },
                 {
                   "id": "M03",
-                  "title": "Evidence-grounded calibration",
+                  "title": "Evidence-grounded V3 calibration",
                   "status": "done",
                   "depends_on": [
                     "M02"
-                  ]
+                  ],
+                  "recorded_status": "done"
                 },
                 {
                   "id": "M04",
-                  "title": "Experiment-state governance",
+                  "title": "Automate experiment-state governance",
                   "status": "done",
                   "depends_on": [
                     "M03"
-                  ]
+                  ],
+                  "recorded_status": "done"
                 },
                 {
                   "id": "M05",
-                  "title": "Balanced negative and ambiguous evaluation",
-                  "status": "not_started",
+                  "title": "Balanced negative/ambiguous evaluation",
+                  "status": "in_progress",
                   "depends_on": [
                     "M04"
-                  ]
+                  ],
+                  "recorded_status": "in_progress"
                 },
                 {
                   "id": "M06",
-                  "title": "Behavior consolidation and source retrieval",
-                  "status": "not_started",
+                  "title": "Behavior-family consolidation and source retrieval",
+                  "status": "in_progress",
                   "depends_on": [
                     "M04"
-                  ]
+                  ],
+                  "recorded_status": "in_progress"
                 },
                 {
                   "id": "M07",
-                  "title": "Opt-in deep research integration",
+                  "title": "Opt-in integration with deep Mystra runner",
                   "status": "not_started",
                   "depends_on": [
                     "M05",
                     "M06"
-                  ]
+                  ],
+                  "recorded_status": "planned"
                 },
                 {
                   "id": "M08",
-                  "title": "Matched end-to-end cost evaluation",
+                  "title": "Measured matched end-to-end evaluation",
                   "status": "blocked",
                   "depends_on": [
                     "M07"
-                  ]
+                  ],
+                  "recorded_status": "blocked"
                 },
                 {
                   "id": "M09",
-                  "title": "Operational go/no-go review",
+                  "title": "Go/no-go and operational boundary review",
                   "status": "blocked",
                   "depends_on": [
                     "M08"
-                  ]
+                  ],
+                  "recorded_status": "blocked"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "DRAFT",
+          "title": "Additional component work (unmerged)",
+          "status": "in_progress",
+          "scope": "These separately tracked draft work items are excluded from the main backlog completion count; Vecna's detailed roadmap is in its own view.",
+          "packages": [
+            {
+              "id": "CM-069",
+              "title": "Curated daily intelligence brief",
+              "status": "in_progress",
+              "recorded_status": "partial",
+              "counted": false,
+              "depends_on": [
+                "CM-058",
+                "CM-067"
+              ],
+              "summary": "Editorial prototype and proposed reader evaluation; independent review, integrated compatibility and reader validation remain pending.",
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/9653609496e073887803248823635cff473f8d15/docs/MYSTRA_EDITORIAL_BRIEF.md"
+            },
+            {
+              "id": "CM-070",
+              "title": "Vecna hypothesis-generation research",
+              "status": "in_progress",
+              "recorded_status": "partial research",
+              "counted": false,
+              "depends_on": [
+                "CM-001",
+                "CM-003",
+                "CM-005"
+              ],
+              "summary": "Dedicated research and preparation workstream; implementation authorization and target qualification remain held. Open the Vecna view for all milestones and preparation/implementation packages.",
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/1a16ad296d8cd46b00285cc4689d74e354a7a912/docs/experiments/vecna/ROADMAP.md"
             }
           ]
         }
       ],
       "events": [
+        {
+          "date": "2026-12-13",
+          "title": "Portfolio adoption planning completed",
+          "description": "Common architecture, intake, editorial and Vecna improvements have been mapped into separate reviewable planning proposals; no product integration or release claimed."
+        },
         {
           "date": "2026-12-11",
           "title": "Self-hosted validation draft staged",
@@ -1549,23 +1785,564 @@
       ],
       "next": [
         {
-          "title": "M05 · Balanced evaluation",
-          "description": "Obtain independent labels and holdout evidence for the M05 draft. The fixture checks establish routing behavior."
+          "title": "M05 · Independent balanced evaluation",
+          "description": "Obtain independently reviewed labels and holdout evidence; fixture agreement is not semantic accuracy."
         },
         {
           "title": "M06 · Consolidate behavior families",
-          "description": "Review proposed groups against retained original sources before accepting semantic equivalence."
+          "description": "Review proposed groups against retained originals before accepting equivalence."
         },
         {
-          "title": "M07 · Integrate selective deep research",
-          "description": "Connect validated intake to the research runner after its prerequisite evaluations."
+          "title": "CM-069 · Editorial compatibility",
+          "description": "Reconcile shared interfaces and evaluate reader comprehension without changing the full technical queue."
+        },
+        {
+          "title": "Reconcile common architecture",
+          "description": "Integrate planning refinements through current ownership before any new component changes."
         }
       ],
       "blockers": [
-        "Automated research execution is paused at the owner’s request.",
-        "Negative-case recall and net end-to-end savings remain unvalidated.",
-        "Operational release depends on the later evaluation and review gates.",
-        "Hosted validation is quota-constrained. The staged self-hosted option has no runner validation or equivalence approval."
+        "Automated research execution remains paused; offline planning does not authorize new inference.",
+        "Independent negative-case evaluation, semantic group review and net end-to-end savings remain unvalidated.",
+        "Later operational evaluation and approval gates remain open.",
+        "Draft integration and hosted validation are not yet qualified."
+      ],
+      "role": "Applied cybersecurity ecosystem",
+      "relationship": "CaseMate is the applied product family. Mystra and Vecna are complementary components, with separate development and acceptance gates. The intended engineering relationship to SparkForge does not establish a current runtime dependency.",
+      "supplemental_sources": [
+        {
+          "label": "Mystra offline draft",
+          "url": "https://github.com/Arkthos/CaseMate/blob/93425a3248cfde9e3691d8e668415040d0edd813/docs/experiments/cm067/ROADMAP.md"
+        },
+        {
+          "label": "Editorial draft",
+          "url": "https://github.com/Arkthos/CaseMate/blob/9653609496e073887803248823635cff473f8d15/docs/MYSTRA_EDITORIAL_BRIEF.md"
+        }
+      ]
+    },
+    {
+      "id": "vecna",
+      "name": "Vecna",
+      "short_name": "Vecna",
+      "subtitle": "CaseMate component · hypothesis generation",
+      "role": "Applied intelligence component",
+      "parent_id": "casemate",
+      "operating_status": "Preparation · implementation held",
+      "unit": "milestones",
+      "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
+      "headline": "Connected-side engineering package preparation complete; actual authorized build and destination qualification pending.",
+      "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
+      "relationship": "A specialized CaseMate component alongside Mystra. Mystra supplies intelligence interpretations and Vecna develops possible investigative explanations; any integration is subject to their existing contracts and approval. Both contribute engineering evidence to CodexArcanum.",
+      "scope": "Ten roadmap milestones, eight preparation packages, eight handoff criteria and thirteen implementation work packages. All preparation packages are draft-partial, all handoff criteria open, and implementation remains unauthorized. Formal milestone count excludes nested packages and gates.",
+      "source_revision": "1a16ad296d8cd46b00285cc4689d74e354a7a912",
+      "source_url": "https://github.com/Arkthos/CaseMate/blob/1a16ad296d8cd46b00285cc4689d74e354a7a912/docs/experiments/vecna/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/CaseMate/blob/1a16ad296d8cd46b00285cc4689d74e354a7a912/docs/experiments/vecna/implementation/WORK_PACKAGES.json",
+      "stages": [
+        {
+          "id": "R00",
+          "title": "Research foundation",
+          "status": "in_progress",
+          "scope": "Research corpus and continuity exist; formal research-stage acceptance remains open.",
+          "packages": [
+            {
+              "id": "R00-milestone",
+              "title": "Research foundation milestone",
+              "status": "in_progress",
+              "recorded_status": "in_progress",
+              "summary": "Research corpus and continuity exist; formal research-stage acceptance remains open.",
+              "depends_on": []
+            }
+          ]
+        },
+        {
+          "id": "R01",
+          "title": "Reasoning science",
+          "status": "in_progress",
+          "scope": "Scientific reasoning and interpretation research prepared; formal stage acceptance remains open.",
+          "packages": [
+            {
+              "id": "R01-milestone",
+              "title": "Reasoning science milestone",
+              "status": "in_progress",
+              "recorded_status": "in_progress",
+              "summary": "Scientific reasoning and interpretation research prepared; formal stage acceptance remains open.",
+              "depends_on": [
+                "R00-milestone"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "R02",
+          "title": "System and implementation research",
+          "status": "in_progress",
+          "scope": "Implementation alternatives and engineering references examined; formal stage acceptance remains open.",
+          "packages": [
+            {
+              "id": "R02-milestone",
+              "title": "System and implementation research milestone",
+              "status": "in_progress",
+              "recorded_status": "in_progress",
+              "summary": "Implementation alternatives and engineering references examined; formal stage acceptance remains open.",
+              "depends_on": [
+                "R00-milestone"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "R03",
+          "title": "Local capability inventory",
+          "status": "not_started",
+          "scope": "Actual authorized local capability and environment facts remain unavailable.",
+          "packages": [
+            {
+              "id": "R03-milestone",
+              "title": "Local capability inventory milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Actual authorized local capability and environment facts remain unavailable.",
+              "depends_on": [
+                "R00-milestone"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "R04",
+          "title": "Architecture and preparation",
+          "status": "in_progress",
+          "scope": "Architecture, contracts and engineering package preparation are partial. The current next dependency is PRE-H; package build, transfer, restore and qualification remain separate.",
+          "packages": [
+            {
+              "id": "R04-milestone",
+              "title": "Architecture and preparation milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Architecture, contracts and engineering package preparation are partial. The current next dependency is PRE-H; package build, transfer, restore and qualification remain separate.",
+              "depends_on": [
+                "R01-milestone",
+                "R02-milestone",
+                "R03-milestone"
+              ],
+              "steps": [
+                {
+                  "id": "PRE-A",
+                  "title": "Evidence/signal contracts",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-B",
+                  "title": "Situation/hypothesis/justification contracts",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-A"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-C",
+                  "title": "Coordination and receipt contracts",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-A"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-D",
+                  "title": "Acquisition and exclusion accounting",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-A",
+                    "PRE-C"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-E",
+                  "title": "Independent evaluation protocol",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-B"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-F",
+                  "title": "Storage and coordination options",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-A",
+                    "PRE-C"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-G",
+                  "title": "Knowledge representation",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-A",
+                    "PRE-B"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "PRE-H",
+                  "title": "Copilot execution package",
+                  "status": "in_progress",
+                  "recorded_status": "draft_partial",
+                  "depends_on": [
+                    "PRE-B",
+                    "PRE-C",
+                    "PRE-D",
+                    "PRE-E",
+                    "PRE-F",
+                    "PRE-G"
+                  ],
+                  "summary": "Draft preparation; no acceptance."
+                },
+                {
+                  "id": "H01",
+                  "title": "Mission and requirements baseline",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H02",
+                  "title": "Architecture decisions",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H03",
+                  "title": "Normative contracts",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H04",
+                  "title": "Work packages",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H05",
+                  "title": "Evaluation",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H06",
+                  "title": "Copilot execution",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H07",
+                  "title": "Reproducibility",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "H08",
+                  "title": "Owner authorization",
+                  "status": "blocked",
+                  "recorded_status": "open",
+                  "depends_on": [],
+                  "summary": "Open handoff criterion; not met."
+                },
+                {
+                  "id": "VWP-00",
+                  "title": "Preflight and approved implementation baseline",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [],
+                  "summary": "Implementation not authorized."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P01",
+          "title": "Offline evidence foundation",
+          "status": "not_started",
+          "scope": "Offline evidence primitives and durable recovery planned; implementation not authorized.",
+          "packages": [
+            {
+              "id": "P01-milestone",
+              "title": "Offline evidence foundation milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Offline evidence primitives and durable recovery planned; implementation not authorized.",
+              "depends_on": [
+                "R04-milestone"
+              ],
+              "steps": [
+                {
+                  "id": "VWP-01",
+                  "title": "Schema and evidence primitives",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-00"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-02",
+                  "title": "Fixture acquisition and coverage ledger",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-01"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-03",
+                  "title": "Durable journal and recovery",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-01"
+                  ],
+                  "summary": "Implementation not authorized."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P02",
+          "title": "Independent proposal coordination",
+          "status": "not_started",
+          "scope": "Independent proposal coordination and reconciliation planned; implementation not authorized.",
+          "packages": [
+            {
+              "id": "P02-milestone",
+              "title": "Independent proposal coordination milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Independent proposal coordination and reconciliation planned; implementation not authorized.",
+              "depends_on": [
+                "P01-milestone"
+              ],
+              "steps": [
+                {
+                  "id": "VWP-04",
+                  "title": "Global identity/relationship index",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-02",
+                    "VWP-03"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-05",
+                  "title": "Situation lanes and reconciliation",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-04"
+                  ],
+                  "summary": "Implementation not authorized."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P03",
+          "title": "Hypothesis and inquiry workflow",
+          "status": "not_started",
+          "scope": "Alternative hypothesis, bounded inquiry and review mechanisms planned; implementation not authorized.",
+          "packages": [
+            {
+              "id": "P03-milestone",
+              "title": "Hypothesis and inquiry workflow milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Alternative hypothesis, bounded inquiry and review mechanisms planned; implementation not authorized.",
+              "depends_on": [
+                "P02-milestone"
+              ],
+              "steps": [
+                {
+                  "id": "VWP-06",
+                  "title": "Hypotheses and versioned knowledge",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-05"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-07",
+                  "title": "Bounded query planning and fixture broker",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-03",
+                    "VWP-06"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-08",
+                  "title": "Critic and investigator handoff",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-06",
+                    "VWP-07"
+                  ],
+                  "summary": "Implementation not authorized."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P04",
+          "title": "Independent evaluation",
+          "status": "not_started",
+          "scope": "Independent evaluation and packaging planned; acceptance evidence not available.",
+          "packages": [
+            {
+              "id": "P04-milestone",
+              "title": "Independent evaluation milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Independent evaluation and packaging planned; acceptance evidence not available.",
+              "depends_on": [
+                "P03-milestone"
+              ],
+              "steps": [
+                {
+                  "id": "VWP-09",
+                  "title": "End-to-end fixture runtime and packaging",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-08"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-10",
+                  "title": "Independent benchmark and resource qualification",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-09"
+                  ],
+                  "summary": "Implementation not authorized."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P05",
+          "title": "Operational qualification",
+          "status": "not_started",
+          "scope": "Operational pilot and release remain subject to existing approval and qualification.",
+          "packages": [
+            {
+              "id": "P05-milestone",
+              "title": "Operational qualification milestone",
+              "status": "not_started",
+              "recorded_status": "proposed",
+              "summary": "Operational pilot and release remain subject to existing approval and qualification.",
+              "depends_on": [
+                "P04-milestone"
+              ],
+              "steps": [
+                {
+                  "id": "VWP-11",
+                  "title": "Authorized local MCP integration",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-10"
+                  ],
+                  "summary": "Implementation not authorized."
+                },
+                {
+                  "id": "VWP-12",
+                  "title": "Pilot and release decision",
+                  "status": "not_started",
+                  "recorded_status": "not_authorized_to_start",
+                  "depends_on": [
+                    "VWP-11"
+                  ],
+                  "summary": "Implementation not authorized."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-12-13",
+          "title": "Methodology alignment plan prepared",
+          "description": "Hypothesis-only boundaries, reasoning refinements and independent evaluation mapped into the existing preparation and work-package plan without adoption."
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Disconnected engineering preparation",
+          "description": "Connected-side finalization procedure prepared; actual archive generation, transfer, restoration and target qualification remain unexecuted."
+        }
+      ],
+      "next": [
+        {
+          "title": "PRE-H · Preparation boundary",
+          "description": "Obtain required local capability facts and outstanding architectural and evaluation decisions."
+        },
+        {
+          "title": "Portable engineering delivery",
+          "description": "Obtain applicable history/transfer approval, build and verify the package, then independently restore and qualify it in the destination."
+        },
+        {
+          "title": "R04 · Handoff approval",
+          "description": "Complete existing preparation and handoff obligations before any implementation work is authorized."
+        }
+      ],
+      "blockers": [
+        "Actual authorized environment and capability evidence are unavailable.",
+        "Independent evaluation custody, thresholds and acceptance execution remain outstanding.",
+        "Final portable package and destination qualification are not established.",
+        "All eight handoff criteria remain open; implementation is not authorized."
       ]
     }
   ]

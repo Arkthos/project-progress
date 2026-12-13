@@ -27,14 +27,18 @@ function packages(project) {
   return project.stages.flatMap(stage => stage.packages);
 }
 
+function countedPackages(project) {
+  return packages(project).filter(item => item.counted !== false);
+}
+
 function renderCards() {
   const cards = document.querySelector('#project-cards');
   const tabs = document.querySelector('#project-tabs');
   for (const project of snapshot.projects) {
-    const items = packages(project);
+    const items = countedPackages(project);
     const done = items.filter(item => item.status === 'done').length;
     const card = element('article', undefined, 'card');
-    card.style.setProperty('--accent', project.id === 'sparkforge' ? '#b4efc8' : '#a4c5ff');
+    card.style.setProperty('--accent', ({codexarcanum:'#c7b8ff',sparkforge:'#b4efc8',casemate:'#a4c5ff',vecna:'#f5c58c'})[project.id] || '#a4c5ff');
     const header = element('div', undefined, 'card-head');
     const title = element('div');
     title.append(element('h2', project.name), element('p', project.subtitle, 'card-sub'));
@@ -45,7 +49,7 @@ function renderCards() {
     bar.setAttribute('role', 'img');
     bar.setAttribute('aria-label', `${done} of ${items.length} ${project.unit} completed`);
     for (const item of items) bar.append(element('span', undefined, item.status));
-    card.append(header, metric, bar, element('p', project.count_note, 'card-note'), element('p', project.headline, 'card-bottom'));
+    card.append(header, element('p', project.description, 'card-description'), element('p', project.relationship || '', 'card-relationship'), metric, bar, element('p', project.count_note, 'card-note'), element('p', project.headline, 'card-bottom'));
     cards.append(card);
     const tab = element('button', project.short_name);
     tab.type = 'button';
@@ -68,6 +72,7 @@ function renderProject() {
   document.querySelector('#roadmap-note').textContent = project.scope;
   const info = document.querySelector('#source-info');
   info.replaceChildren(element('span', `Source revision ${project.source_revision.slice(0, 7)}`), sourceLink('View roadmap ↗', project.source_url), element('span', 'Repository access required'));
+  for (const source of project.supplemental_sources || []) info.append(sourceLink(source.label + ' ↗', source.url));
   renderStages();
   const timeline = document.querySelector('#timeline');
   timeline.replaceChildren();
@@ -104,11 +109,12 @@ function renderStages() {
     details.dataset.stage = `${project.id}-${stage.id}`;
     details.open = Boolean(query || filter !== 'all' || stage.status === 'in_progress' || openIds.has(details.dataset.stage));
     const summary = element('summary');
-    const done = stage.packages.filter(item => item.status === 'done').length;
-    const progress = element('div', `${done} of ${stage.packages.length} completed`, 'stage-progress');
+    const counted = stage.packages.filter(item => item.counted !== false);
+    const done = counted.filter(item => item.status === 'done').length;
+    const progress = element('div', counted.length ? `${done} of ${counted.length} completed` : 'Draft · not counted', 'stage-progress');
     const bar = element('div', undefined, 'tiny-bar');
     const fill = element('span');
-    fill.style.width = `${100 * done / stage.packages.length}%`;
+    fill.style.width = `${counted.length ? 100 * done / counted.length : 0}%`;
     bar.append(fill);
     progress.append(bar);
     summary.append(element('span', stage.id, 'stage-id'), element('span', stage.title, 'stage-name'), progress, statusNode(stage.status), element('span', '›', 'chevron'));
@@ -121,17 +127,22 @@ function renderStages() {
       title.append(element('span', item.id, 'package-id'), element('span', item.title), statusNode(item.status), element('span', '›', 'chevron'));
       const body = element('div', undefined, 'package-body');
       body.append(element('p', item.summary));
+      if (item.counted === false) body.append(element('p', 'Unmerged draft · excluded from completion totals.'));
+      if (item.recorded_status) body.append(element('p', `Recorded status: ${item.recorded_status}`));
       if (item.depends_on.length) body.append(element('p', `Depends on ${item.depends_on.join(', ')}.`));
       if (item.steps) {
         const milestones = element('div', undefined, 'milestones');
         for (const step of item.steps) {
           const row = element('div', undefined, 'milestone');
-          row.append(element('span', step.id, 'package-id'), element('span', step.title), statusNode(step.status));
+          const stepText = element('div');
+          stepText.append(element('span', step.title));
+          if (step.summary || step.depends_on.length) stepText.append(element('p', [step.summary, step.depends_on.length ? 'Depends on ' + step.depends_on.join(', ') : ''].filter(Boolean).join(' · '), 'step-detail'));
+          row.append(element('span', step.id, 'package-id'), stepText, statusNode(step.status));
           milestones.append(row);
         }
         body.append(milestones);
       }
-      body.append(sourceLink('Open source record ↗', project.package_source_url));
+      body.append(sourceLink('Open source record ↗', item.source_url || project.package_source_url));
       pack.append(title, body);
       content.append(pack);
     }
@@ -139,7 +150,7 @@ function renderStages() {
     container.append(details);
   }
   document.querySelector('#empty').hidden = visibleCount > 0;
-  document.querySelector('#results').textContent = `${visibleCount} ${visibleCount === 1 ? 'package' : project.unit} shown`;
+  document.querySelector('#results').textContent = `${visibleCount} ${visibleCount === 1 ? 'item' : 'items'} shown`;
 }
 
 async function initialize() {
