@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:39:01-06:00",
+  "updated_at": "2026-12-14T04:07:17Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -11,16 +11,16 @@
       "short_name": "CodexArcanum",
       "subtitle": "Foundation layer · science and methodology",
       "role": "Scientific foundation",
-      "operating_status": "Draft · validation held",
+      "operating_status": "Draft · release held",
       "unit": "phases",
-      "count_note": "5 of 7 scoped phases; 4 of 6 release deliverables complete · not v1.0",
-      "headline": "Portfolio handoff complete; independent comparative validation remains held.",
+      "count_note": "6 of 7 scoped phases complete · 5 of 6 deliverables met at their recorded scope",
+      "headline": "The registered D5 pilot met its criteria. D6 release awaits receiving-project acceptance and approval.",
       "description": "CodexArcanum is a science-informed discipline for building intelligent systems and building systems intelligently. It integrates reasoning science, AI systems engineering and AI-assisted development into a reusable knowledge corpus, handbook, pattern library and operational playbook.",
       "relationship": "The portfolio's intellectual foundation. SparkForge is intended to turn its engineering principles into capabilities; applied projects provide evidence and lessons for reviewed improvements.",
-      "scope": "Version 0.6.0-draft. Seven roadmap phases include initial setup; four of six release deliverables are complete within research/design scope. Independent validation and qualified release remain held.",
-      "source_revision": "2a1593c56ec215a871fb05988b0e1880703dcddd",
-      "source_url": "https://github.com/Arkthos/CodexArcanum/blob/2a1593c56ec215a871fb05988b0e1880703dcddd/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/2a1593c56ec215a871fb05988b0e1880703dcddd/FINISH-LINE.md",
+      "scope": "Version 0.6.0-draft. Six of seven phases are complete, including setup. Five of six deliverables are complete: D1–D4 cover evidence and design, and D5 covers only the registered S1 T1 pilot.",
+      "source_revision": "8b29aa9ec204fe6a706926d49cab15a19c2f0e15",
+      "source_url": "https://github.com/Arkthos/CodexArcanum/blob/8b29aa9ec204fe6a706926d49cab15a19c2f0e15/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/8b29aa9ec204fe6a706926d49cab15a19c2f0e15/FINISH-LINE.md",
       "stages": [
         {
           "id": "CA-P0",
@@ -96,14 +96,14 @@
           "id": "CA-P4",
           "title": "Project adoption designs",
           "status": "done",
-          "scope": "Mystra, Vecna and SparkForge scoped adoption designs; portfolio planning published, not adopted.",
+          "scope": "Scoped adoption designs are complete. Four planning proposals were published; Mystra subsequently demonstrated one reversible offline feature on a separate branch.",
           "packages": [
             {
               "id": "D4",
               "title": "D4 · Scoped adoption designs",
               "status": "done",
               "recorded_status": "complete",
-              "summary": "Mystra, Vecna and SparkForge scoped adoption designs; portfolio planning published, not adopted.",
+              "summary": "Scoped adoption designs are complete. Four planning proposals were published; Mystra subsequently demonstrated one reversible offline feature on a separate branch.",
               "depends_on": [
                 "D3"
               ]
@@ -113,15 +113,15 @@
         {
           "id": "CA-P5",
           "title": "Independent comparative validation",
-          "status": "in_progress",
-          "scope": "Proposed comparison protocol prepared; independent evaluator, protected evidence, approved criteria and execution remain unavailable.",
+          "status": "done",
+          "scope": "Across 12 paired histories, both methods matched 279 of 279 expected judgments. Incremental revision required 150 full claim resolutions versus 236 for full replay. Other studies remain unevaluated.",
           "packages": [
             {
               "id": "D5",
               "title": "D5 · Comparative validation",
-              "status": "blocked",
-              "recorded_status": "preparation complete; execution held",
-              "summary": "Proposed comparison protocol prepared; independent evaluator, protected evidence, approved criteria and execution remain unavailable.",
+              "status": "done",
+              "recorded_status": "complete — selected S1 T1 pilot",
+              "summary": "Across 12 paired histories, both methods matched 279 of 279 expected judgments. Incremental revision required 150 full claim resolutions versus 236 for full replay. Other studies remain unevaluated.",
               "depends_on": [
                 "D3",
                 "D4"
@@ -132,15 +132,15 @@
         {
           "id": "CA-P6",
           "title": "Qualified v1.0 release",
-          "status": "blocked",
-          "scope": "Reviewed and independently validated methodology, compatible adoption and rollback evidence required.",
+          "status": "in_progress",
+          "scope": "The Mystra branch demonstrated reversible adoption. Receiving-project acceptance, applicable checks and an explicit release decision remain outstanding.",
           "packages": [
             {
               "id": "D6",
               "title": "D6 · Versioned release",
               "status": "blocked",
-              "recorded_status": "planned",
-              "summary": "Reviewed and independently validated methodology, compatible adoption and rollback evidence required.",
+              "recorded_status": "held",
+              "summary": "The Mystra branch demonstrated reversible adoption. Receiving-project acceptance, applicable checks and an explicit release decision remain outstanding.",
               "depends_on": [
                 "D5"
               ]
@@ -149,6 +149,16 @@
         }
       ],
       "events": [
+        {
+          "date": "2026-12-13",
+          "title": "Reversible adoption demonstrated; release held",
+          "description": "Mystra demonstrated reversal and reapplication of an offline feature. Selected local checks passed. Receiving acceptance and release approval remain open."
+        },
+        {
+          "date": "2026-12-13",
+          "title": "D5 comparison completed for one registered pilot",
+          "description": "Both methods reproduced the expected judgments on 12 paired histories. Incremental revision used 86 fewer full claim resolutions."
+        },
         {
           "date": "2026-12-13",
           "title": "Portfolio handoff closed",
@@ -162,22 +172,17 @@
       ],
       "next": [
         {
-          "title": "Return evaluated project evidence",
-          "description": "Review consequential engineering milestones and actual adoption evidence when available."
+          "title": "Verify full-checkout evidence",
+          "description": "Recover the existing local attempt and review its receipt against the candidate and required checks."
         },
         {
-          "title": "D5 · Independent comparison",
-          "description": "Establish independent custody, protected task families, agreed criteria and bounded experimental conditions before execution."
-        },
-        {
-          "title": "D6 · Qualified release",
-          "description": "Complete comparative validation, compatible adoption and reviewed release requirements."
+          "title": "D6 · Release decision",
+          "description": "Reconcile receiving-project checks and obtain explicit acceptance and a release decision."
         }
       ],
       "blockers": [
-        "No independent comparative trials have been executed.",
-        "Evaluator custody, protected families, approved criteria and resource conditions remain outstanding.",
-        "Compatible project adoption, rollback evidence and final release approval remain pending."
+        "Two hosted checks failed on the Mystra candidate. Selected local checks passed; full-checkout validation remains unverified.",
+        "Receiving-project acceptance and approval for the exact release revision remain outstanding."
       ]
     },
     {
@@ -834,7 +839,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
-      "headline": "M05/M06 offline development is in progress; editorial and hypothesis-generation plans remain separate.",
+      "headline": "M06 review changes can now be compared and reversed on a separate offline draft. M05 label review remains open.",
       "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence. Acropolis contains the investigation, knowledge and improvement components, together with Aureon, and is the intended home of Vecna. Human analysts retain control of decisions.",
       "scope": "66 packages in the main backlog, 18 scoped completions. Two additional unmerged component work items are shown separately and excluded from that count. CM-067's nine milestones are tracked from the current offline draft; they are not additional packages. The main backlog is a historical and current repository planning view, not a measure of Acropolis implementation progress.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1620,7 +1625,7 @@
               "id": "CM-067",
               "title": "DEX-feasibility-first autonomous early intake V2",
               "status": "in_progress",
-              "summary": "Opt-in intake experiment; M01–M04 complete in their recorded scope, M05/M06 offline draft in progress, later integration and measured qualification remain gated.",
+              "summary": "Opt-in intake experiment; M01–M04 complete in their recorded scope, M05/M06 offline draft in progress, later integration and measured qualification remain gated. Separate PR #75 demonstrated reversible offline M06 review comparison.",
               "recorded_status": "partial",
               "depends_on": [
                 "CM-061"
@@ -1749,6 +1754,11 @@
       "events": [
         {
           "date": "2026-12-13",
+          "title": "M06 review comparison and rollback verified on a draft",
+          "description": "Unmerged PR #75 records 63 focused offline tests passing and a disposable reversal and reapplication. Both hosted state checks failed on the reviewed revision. Source equivalence and integration acceptance remain open."
+        },
+        {
+          "date": "2026-12-13",
           "title": "Portfolio adoption planning completed",
           "description": "Common architecture, intake, editorial and Vecna improvements have been mapped into separate reviewable planning proposals; no product integration or release claimed."
         },
@@ -1790,7 +1800,7 @@
         },
         {
           "title": "M06 · Consolidate behavior families",
-          "description": "Review proposed groups against retained originals before accepting equivalence."
+          "description": "Verify the full-checkout evidence for PR #75, reconcile hosted checks, and review group equivalence against the original sources."
         },
         {
           "title": "CM-069 · Editorial compatibility",
@@ -1805,7 +1815,8 @@
         "Automated research execution remains paused; offline planning does not authorize new inference.",
         "Independent negative-case evaluation, semantic group review and net end-to-end savings remain unvalidated.",
         "Later operational evaluation and approval gates remain open.",
-        "Draft integration and hosted validation are not yet qualified."
+        "Draft integration and hosted validation are not yet qualified.",
+        "PR #75 has two failed hosted state checks. Selected local checks and rollback evidence cover the offline draft only."
       ],
       "role": "Applied cybersecurity ecosystem",
       "relationship": "CaseMate is the applied product family. Mystra and Vecna retain their current progress views here. Vecna belongs under Acropolis in the intended architecture, with tracking remaining here until transfer. Acropolis has separate progress tracking; its status is not inferred from this dashboard. The intended engineering relationship to SparkForge does not establish a current runtime dependency.",
@@ -1817,6 +1828,10 @@
         {
           "label": "Editorial draft",
           "url": "https://github.com/Arkthos/CaseMate/blob/9653609496e073887803248823635cff473f8d15/docs/MYSTRA_EDITORIAL_BRIEF.md"
+        },
+        {
+          "label": "M06 review comparison and recovery draft",
+          "url": "https://github.com/Arkthos/CaseMate/blob/9d441853e55ccc1e307a0ddc1669bedb128ba2a6/docs/experiments/cm067/MA_W2.md"
         }
       ]
     },
