@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T04:07:17Z",
+  "updated_at": "2026-12-15T04:00:33Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -14,13 +14,13 @@
       "operating_status": "Draft · release held",
       "unit": "phases",
       "count_note": "6 of 7 scoped phases complete · 5 of 6 deliverables met at their recorded scope",
-      "headline": "The registered D5 pilot met its criteria. D6 release awaits receiving-project acceptance and approval.",
+      "headline": "C038 is the reviewed release candidate. D6 awaits the receiving project’s acceptance and an explicit release decision.",
       "description": "CodexArcanum is a science-informed discipline for building intelligent systems and building systems intelligently. It integrates reasoning science, AI systems engineering and AI-assisted development into a reusable knowledge corpus, handbook, pattern library and operational playbook.",
       "relationship": "The portfolio's intellectual foundation. SparkForge is intended to turn its engineering principles into capabilities; applied projects provide evidence and lessons for reviewed improvements.",
       "scope": "Version 0.6.0-draft. Six of seven phases are complete, including setup. Five of six deliverables are complete: D1–D4 cover evidence and design, and D5 covers only the registered S1 T1 pilot.",
-      "source_revision": "8b29aa9ec204fe6a706926d49cab15a19c2f0e15",
-      "source_url": "https://github.com/Arkthos/CodexArcanum/blob/8b29aa9ec204fe6a706926d49cab15a19c2f0e15/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/8b29aa9ec204fe6a706926d49cab15a19c2f0e15/FINISH-LINE.md",
+      "source_revision": "c385719c93b3af5e5b56ca0816a732c032df0546",
+      "source_url": "https://github.com/Arkthos/CodexArcanum/blob/c385719c93b3af5e5b56ca0816a732c032df0546/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/c385719c93b3af5e5b56ca0816a732c032df0546/FINISH-LINE.md",
       "stages": [
         {
           "id": "CA-P0",
@@ -133,14 +133,14 @@
           "id": "CA-P6",
           "title": "Qualified v1.0 release",
           "status": "in_progress",
-          "scope": "The Mystra branch demonstrated reversible adoption. Receiving-project acceptance, applicable checks and an explicit release decision remain outstanding.",
+          "scope": "The audit selected C038 after a separate reviewer verified two corrections. Windows structural validation covered C037. Mystra’s reversible offline feature still needs receiving-project acceptance before a release decision on C038.",
           "packages": [
             {
               "id": "D6",
               "title": "D6 · Versioned release",
               "status": "blocked",
               "recorded_status": "held",
-              "summary": "The Mystra branch demonstrated reversible adoption. Receiving-project acceptance, applicable checks and an explicit release decision remain outstanding.",
+              "summary": "The audit selected C038 after a separate reviewer verified two corrections. Windows structural validation covered C037. Mystra’s reversible offline feature still needs receiving-project acceptance before a release decision on C038.",
               "depends_on": [
                 "D5"
               ]
@@ -149,6 +149,16 @@
         }
       ],
       "events": [
+        {
+          "date": "2026-12-14",
+          "title": "C038 selected for release review",
+          "description": "A separate reviewer verified corrections to recovery guidance and status reporting. The audit fixed the candidate revision. D6 remains held."
+        },
+        {
+          "date": "2026-12-14",
+          "title": "Windows structural checks passed on C037",
+          "description": "The operator reported 50 repository tests passing with zero skips and two additional public controls passing. The registered D5 trial was not repeated."
+        },
         {
           "date": "2026-12-13",
           "title": "Reversible adoption demonstrated; release held",
@@ -172,17 +182,23 @@
       ],
       "next": [
         {
-          "title": "Verify full-checkout evidence",
-          "description": "Recover the existing local attempt and review its receipt against the candidate and required checks."
+          "title": "Resolve receiving-project checks",
+          "description": "Recover the existing evidence for Mystra PR #75 and record the receiving owner’s decision on applicable checks, external conditions and bounded adoption."
         },
         {
-          "title": "D6 · Release decision",
-          "description": "Reconcile receiving-project checks and obtain explicit acceptance and a release decision."
+          "title": "Decide release of C038",
+          "description": "After receiving acceptance, obtain an explicit release decision on the reviewed revision."
         }
       ],
       "blockers": [
         "Two hosted checks failed on the Mystra candidate. Selected local checks passed; full-checkout validation remains unverified.",
         "Receiving-project acceptance and approval for the exact release revision remain outstanding."
+      ],
+      "supplemental_sources": [
+        {
+          "label": "Candidate review and portfolio handoff",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/57053ca76ed37eb8016dde96e09c936d8571916f/adoption/PROGRAM.md"
+        }
       ]
     },
     {
