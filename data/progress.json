@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T04:00:33Z",
+  "updated_at": "2026-12-16T04:05:57Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -11,13 +11,13 @@
       "short_name": "CodexArcanum",
       "subtitle": "Foundation layer · science and methodology",
       "role": "Scientific foundation",
-      "operating_status": "Draft · release held",
+      "operating_status": "v1.0 released",
       "unit": "phases",
-      "count_note": "6 of 7 scoped phases complete · 5 of 6 deliverables met at their recorded scope",
-      "headline": "C038 is the reviewed release candidate. D6 awaits the receiving project’s acceptance and an explicit release decision.",
+      "count_note": "7 of 7 scoped phases · 6 of 6 release deliverables",
+      "headline": "CodexArcanum v1.0 was published after approval of C038 and acceptance of the reversible offline adoption.",
       "description": "CodexArcanum is a science-informed discipline for building intelligent systems and building systems intelligently. It integrates reasoning science, AI systems engineering and AI-assisted development into a reusable knowledge corpus, handbook, pattern library and operational playbook.",
       "relationship": "The portfolio's intellectual foundation. SparkForge is intended to turn its engineering principles into capabilities; applied projects provide evidence and lessons for reviewed improvements.",
-      "scope": "Version 0.6.0-draft. Six of seven phases are complete, including setup. Five of six deliverables are complete: D1–D4 cover evidence and design, and D5 covers only the registered S1 T1 pilot.",
+      "scope": "Version 1.0 at C038. All seven phases, including setup, and six release deliverables are complete at their recorded scopes. D1–D4 cover research and design. D5 covers the registered S1 T1 pilot only.",
       "source_revision": "c385719c93b3af5e5b56ca0816a732c032df0546",
       "source_url": "https://github.com/Arkthos/CodexArcanum/blob/c385719c93b3af5e5b56ca0816a732c032df0546/ROADMAP.md",
       "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/c385719c93b3af5e5b56ca0816a732c032df0546/FINISH-LINE.md",
@@ -132,15 +132,15 @@
         {
           "id": "CA-P6",
           "title": "Qualified v1.0 release",
-          "status": "in_progress",
-          "scope": "The audit selected C038 after a separate reviewer verified two corrections. Windows structural validation covered C037. Mystra’s reversible offline feature still needs receiving-project acceptance before a release decision on C038.",
+          "status": "done",
+          "scope": "The owner accepted the bounded Mystra change, its reversal and local checks, then approved publication of C038. CaseMate integration remains separately held.",
           "packages": [
             {
               "id": "D6",
               "title": "D6 · Versioned release",
-              "status": "blocked",
-              "recorded_status": "held",
-              "summary": "The audit selected C038 after a separate reviewer verified two corrections. Windows structural validation covered C037. Mystra’s reversible offline feature still needs receiving-project acceptance before a release decision on C038.",
+              "status": "done",
+              "recorded_status": "complete at approved scope",
+              "summary": "The owner accepted the bounded Mystra change, its reversal and local checks, then approved publication of C038. CaseMate integration remains separately held.",
               "depends_on": [
                 "D5"
               ]
@@ -149,6 +149,16 @@
         }
       ],
       "events": [
+        {
+          "date": "2026-12-15",
+          "title": "CodexArcanum v1.0 published",
+          "description": "D6 closed after the owner accepted the reversible offline adoption and approved C038. The earlier D6 hold remains in the candidate’s historical records."
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Test inventory verified on a maintenance branch",
+          "description": "A separate Windows structural check on C041 reconciled 67 expected, discovered and passed methods with zero skips. The v1.0 tag remains at C038."
+        },
         {
           "date": "2026-12-14",
           "title": "C038 selected for release review",
@@ -182,22 +192,25 @@
       ],
       "next": [
         {
-          "title": "Resolve receiving-project checks",
-          "description": "Recover the existing evidence for Mystra PR #75 and record the receiving owner’s decision on applicable checks, external conditions and bounded adoption."
-        },
-        {
-          "title": "Decide release of C038",
-          "description": "After receiving acceptance, obtain an explicit release decision on the reviewed revision."
+          "title": "Confirm the Vecna handoff scope",
+          "description": "Agree which history may be packaged and transferred before assembling the offline kit."
         }
       ],
       "blockers": [
-        "Two hosted checks failed on the Mystra candidate. Selected local checks passed; full-checkout validation remains unverified.",
-        "Receiving-project acceptance and approval for the exact release revision remain outstanding."
+        "No open v1.0 release blocker. Downstream integration and transfer require their own acceptance."
       ],
       "supplemental_sources": [
         {
-          "label": "Candidate review and portfolio handoff",
-          "url": "https://github.com/Arkthos/CodexArcanum/blob/57053ca76ed37eb8016dde96e09c936d8571916f/adoption/PROGRAM.md"
+          "label": "Release decision",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/caff726ce95da8142ed815063622256e6bc66050/continuity/CA-C037-P06.md"
+        },
+        {
+          "label": "Portfolio handoff",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/caff726ce95da8142ed815063622256e6bc66050/adoption/PROGRAM.md"
+        },
+        {
+          "label": "Separate maintenance validation",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/6b5aa7eaf219ad770318ca906cd82682739d2169/continuity/CA-C042.md"
         }
       ]
     },
@@ -209,12 +222,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "Full validation completed with one failure; bounded diagnosis is next.",
+      "headline": "A new combined Windows development run was recorded at 15:18:39 Costa Rica time on December 15. Its final result is pending.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
-      "scope": "50 packages across nine stages on the active, unmerged development branch. 22 scoped completions; two packages in progress. Portfolio methodology refinements are published as a separate planning proposal, not integrated implementation.",
-      "source_revision": "961546af9fcf8734d4ab1946c9ce6946dcc97972",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/961546af9fcf8734d4ab1946c9ce6946dcc97972/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/961546af9fcf8734d4ab1946c9ce6946dcc97972/docs/IMPLEMENTATION_BACKLOG.csv",
+      "scope": "50 packages across nine stages on the unmerged development continuation from PR #1. The backlog records 22 scoped completions and two packages in progress.",
+      "source_revision": "aa3f363f33b58320cedcbf60610161a0b20c1185",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/aa3f363f33b58320cedcbf60610161a0b20c1185/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/aa3f363f33b58320cedcbf60610161a0b20c1185/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -784,6 +797,16 @@
       ],
       "events": [
         {
+          "date": "2026-12-15",
+          "title": "Combined development validation launched",
+          "description": "The December 15 checkpoint recorded a 15:18:39 Costa Rica start on candidate 65e5cc6 with 1,605 methods declared. Final results and qualification remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Focused fixture and planner corrections verified",
+          "description": "Isolating the schema fixtures passed 94 affected tests. The corrected native planner passed 45 focused checks. Separate reviewer checks covered the planner correction."
+        },
+        {
           "date": "2026-12-13",
           "title": "Full validation completed with a failure",
           "description": "The frozen Windows run reported 1,538 passes, one failure and six skips. The aggregate result is failed; structural checks passed separately."
@@ -826,8 +849,8 @@
       ],
       "next": [
         {
-          "title": "Diagnose the retained validation failure",
-          "description": "Investigate the narrow source-stability and fixture boundary without speculative changes or blind retries."
+          "title": "Review the combined development result",
+          "description": "Reconcile the final method inventory, skips and source checks on candidate 65e5cc6 before assessing either development batch."
         },
         {
           "title": "Complete control and coder integration",
@@ -839,13 +862,18 @@
         }
       ],
       "blockers": [
-        "Latest full validation completed with one failing subtest and six skips; combined qualification remains open.",
-        "Failure classification remains unresolved; no automatic retry or weakened acceptance.",
-        "Installed-host, environment and release qualification remain open.",
-        "Hosted validation remains constrained; the prepared alternative is not qualified."
+        "The December 15 launch record has no terminal result. The December 13 combined run retains its failed outcome.",
+        "The historical source-stability failure was reproduced under bounded conditions. Its original physical cause remains unknown.",
+        "Installed-host, environment and release qualification remain open."
       ],
       "role": "Engineering application",
-      "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory."
+      "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory.",
+      "supplemental_sources": [
+        {
+          "label": "Unmerged PR #1 baseline",
+          "url": "https://github.com/Arkthos/SparkForge/blob/961546af9fcf8734d4ab1946c9ce6946dcc97972/docs/IMPLEMENTATION_BACKLOG.csv"
+        }
+      ]
     },
     {
       "id": "casemate",
@@ -855,7 +883,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
-      "headline": "M06 review changes can now be compared and reversed on a separate offline draft. M05 label review remains open.",
+      "headline": "Offline intake and editorial drafts now exchange reviewed proposals and preserve budget-held inputs. Research execution remains paused.",
       "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence. Acropolis contains the investigation, knowledge and improvement components, together with Aureon, and is the intended home of Vecna. Human analysts retain control of decisions.",
       "scope": "66 packages in the main backlog, 18 scoped completions. Two additional unmerged component work items are shown separately and excluded from that count. CM-067's nine milestones are tracked from the current offline draft; they are not additional packages. The main backlog is a historical and current repository planning view, not a measure of Acropolis implementation progress.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1641,7 +1669,7 @@
               "id": "CM-067",
               "title": "DEX-feasibility-first autonomous early intake V2",
               "status": "in_progress",
-              "summary": "Opt-in intake experiment; M01–M04 complete in their recorded scope, M05/M06 offline draft in progress, later integration and measured qualification remain gated. Separate PR #75 demonstrated reversible offline M06 review comparison.",
+              "summary": "Four milestones have scoped completions. M05 and M06 remain in progress on the offline draft. C024 checked native producer exports for reviewed, no-useful and budget-held inputs. Independent labels and semantic equivalence remain open.",
               "recorded_status": "partial",
               "depends_on": [
                 "CM-061"
@@ -1747,8 +1775,8 @@
                 "CM-058",
                 "CM-067"
               ],
-              "summary": "Editorial prototype and proposed reader evaluation; independent review, integrated compatibility and reader validation remain pending.",
-              "source_url": "https://github.com/Arkthos/CaseMate/blob/9653609496e073887803248823635cff473f8d15/docs/MYSTRA_EDITORIAL_BRIEF.md"
+              "summary": "The unmerged editorial importer now checks native statuses, Boolean flags and source warrants. It passed 85 focused tests and matched replayed producer outputs in local checks. Reader acceptance remains open.",
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/6335abd7a33bd2d0c088d9bab965b33052dfcba9/docs/MYSTRA_EDITORIAL_BRIEF.md"
             },
             {
               "id": "CM-070",
@@ -1768,6 +1796,16 @@
         }
       ],
       "events": [
+        {
+          "date": "2026-12-15",
+          "title": "Offline intake and editorial drafts exercised together",
+          "description": "Native exports for reviewed, no-useful and budget-held inputs replayed through the opt-in editorial importer. After correcting input validation, 85 focused editorial tests passed. Reader usefulness and operational acceptance remain open."
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Receiving owner accepted bounded offline adoption",
+          "description": "The first Windows attempt failed with 89 passes and a skip. After correction, seven commands passed with 90 distinct methods and zero skips. Two review interruptions remain recorded. Acceptance covers local evidence and synthetic reversal."
+        },
         {
           "date": "2026-12-13",
           "title": "M06 review comparison and rollback verified on a draft",
@@ -1816,11 +1854,11 @@
         },
         {
           "title": "M06 · Consolidate behavior families",
-          "description": "Verify the full-checkout evidence for PR #75, reconcile hosted checks, and review group equivalence against the original sources."
+          "description": "Review semantic equivalence against retained originals and resolve remaining repository and external integration requirements."
         },
         {
           "title": "CM-069 · Editorial compatibility",
-          "description": "Reconcile shared interfaces and evaluate reader comprehension without changing the full technical queue."
+          "description": "Review the exact committed importer and evaluate reader comprehension using the separately tracked editorial draft."
         },
         {
           "title": "Reconcile common architecture",
@@ -1832,22 +1870,26 @@
         "Independent negative-case evaluation, semantic group review and net end-to-end savings remain unvalidated.",
         "Later operational evaluation and approval gates remain open.",
         "Draft integration and hosted validation are not yet qualified.",
-        "PR #75 has two failed hosted state checks. Selected local checks and rollback evidence cover the offline draft only."
+        "PR #75’s bounded adoption and local checks were accepted for the methodology release. Failed hosted checks and separate push failures remain recorded; CaseMate integration is held."
       ],
       "role": "Applied cybersecurity ecosystem",
       "relationship": "CaseMate is the applied product family. Mystra and Vecna retain their current progress views here. Vecna belongs under Acropolis in the intended architecture, with tracking remaining here until transfer. Acropolis has separate progress tracking; its status is not inferred from this dashboard. The intended engineering relationship to SparkForge does not establish a current runtime dependency.",
       "supplemental_sources": [
         {
           "label": "Mystra offline draft",
-          "url": "https://github.com/Arkthos/CaseMate/blob/93425a3248cfde9e3691d8e668415040d0edd813/docs/experiments/cm067/ROADMAP.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/e2f1c24a5244c569c1f681f86c1ca71c22786d47/docs/experiments/cm067/ROADMAP.md"
         },
         {
           "label": "Editorial draft",
-          "url": "https://github.com/Arkthos/CaseMate/blob/9653609496e073887803248823635cff473f8d15/docs/MYSTRA_EDITORIAL_BRIEF.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/6335abd7a33bd2d0c088d9bab965b33052dfcba9/docs/MYSTRA_EDITORIAL_BRIEF.md"
         },
         {
           "label": "M06 review comparison and recovery draft",
           "url": "https://github.com/Arkthos/CaseMate/blob/9d441853e55ccc1e307a0ddc1669bedb128ba2a6/docs/experiments/cm067/MA_W2.md"
+        },
+        {
+          "label": "Bounded receiving decision",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/caff726ce95da8142ed815063622256e6bc66050/continuity/CA-C037-P06.md"
         }
       ]
     },
@@ -1861,7 +1903,7 @@
       "operating_status": "Preparation · implementation held",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "Connected-side engineering package preparation complete; actual authorized build and destination qualification pending.",
+      "headline": "Vecna is next in the portfolio handoff. The permitted history and transfer boundary still require approval.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "Ten roadmap milestones, eight preparation packages, eight handoff criteria and thirteen implementation work packages. All preparation packages are draft-partial, all handoff criteria open, and implementation remains unauthorized. Formal milestone count excludes nested packages and gates. Current development tracking is retained here pending transfer to Acropolis.",
@@ -2345,6 +2387,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-15",
+          "title": "Preparation checks exercised on disposable histories",
+          "description": "On a separate readiness branch, six controls tested source identity and history validation. They detected an invalid intermediate commit even when the tip passed. Package creation, transfer, restoration and milestone acceptance remain open."
+        },
+        {
           "date": "2026-12-13",
           "title": "Methodology alignment plan prepared",
           "description": "Hypothesis-only boundaries, reasoning refinements and independent evaluation mapped into the existing preparation and work-package plan without adoption."
@@ -2356,6 +2403,10 @@
         }
       ],
       "next": [
+        {
+          "title": "Decide the permitted history",
+          "description": "Select full or scoped history and confirm the approved source and receiving boundary before packaging."
+        },
         {
           "title": "PRE-H · Preparation boundary",
           "description": "Obtain required local capability facts and outstanding architectural and evaluation decisions."
@@ -2374,6 +2425,12 @@
         "Independent evaluation custody, thresholds and acceptance execution remain outstanding.",
         "Final portable package and destination qualification are not established.",
         "All eight handoff criteria remain open; implementation is not authorized."
+      ],
+      "supplemental_sources": [
+        {
+          "label": "History-readiness development branch",
+          "url": "https://github.com/Arkthos/CaseMate/blob/d2a6328f1f7adaae2d2a26d4fd7e9d4a334bc4b1/docs/experiments/vecna/SNAPSHOT.md"
+        }
       ]
     }
   ]
