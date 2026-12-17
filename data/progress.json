@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T04:05:57Z",
+  "updated_at": "2026-12-17T04:01:23Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -222,12 +222,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "A new combined Windows development run was recorded at 15:18:39 Costa Rica time on December 15. Its final result is pending.",
+      "headline": "The combined Windows development run passed on December 16. WP-135 and WP-140 remain open.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
       "scope": "50 packages across nine stages on the unmerged development continuation from PR #1. The backlog records 22 scoped completions and two packages in progress.",
-      "source_revision": "aa3f363f33b58320cedcbf60610161a0b20c1185",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/aa3f363f33b58320cedcbf60610161a0b20c1185/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/aa3f363f33b58320cedcbf60610161a0b20c1185/docs/IMPLEMENTATION_BACKLOG.csv",
+      "source_revision": "d220267a2810f30f2ee621934fcabbd237c3c0bf",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/d220267a2810f30f2ee621934fcabbd237c3c0bf/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/d220267a2810f30f2ee621934fcabbd237c3c0bf/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -797,6 +797,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-16",
+          "title": "Combined Windows development regression passed",
+          "description": "On candidate 65e5cc6, 1,604 methods passed, one POSIX-mode test was skipped and none failed. A separate reviewer reconciled all 1,605 expected methods. This satisfied the development checks for F1’s selected output and the non-executing native planner."
+        },
+        {
           "date": "2026-12-15",
           "title": "Combined development validation launched",
           "description": "The December 15 checkpoint recorded a 15:18:39 Costa Rica start on candidate 65e5cc6 with 1,605 methods declared. Final results and qualification remain open."
@@ -849,8 +854,8 @@
       ],
       "next": [
         {
-          "title": "Review the combined development result",
-          "description": "Reconcile the final method inventory, skips and source checks on candidate 65e5cc6 before assessing either development batch."
+          "title": "Review the remaining acceptance criteria",
+          "description": "Check the original dependencies and acceptance requirements before selecting another development batch."
         },
         {
           "title": "Complete control and coder integration",
@@ -862,7 +867,7 @@
         }
       ],
       "blockers": [
-        "The December 15 launch record has no terminal result. The December 13 combined run retains its failed outcome.",
+        "F1’s remaining execution steps and package-level acceptance are open. The December 13 run remains recorded as failed on its earlier candidate.",
         "The historical source-stability failure was reproduced under bounded conditions. Its original physical cause remains unknown.",
         "Installed-host, environment and release qualification remain open."
       ],
@@ -872,6 +877,10 @@
         {
           "label": "Unmerged PR #1 baseline",
           "url": "https://github.com/Arkthos/SparkForge/blob/961546af9fcf8734d4ab1946c9ce6946dcc97972/docs/IMPLEMENTATION_BACKLOG.csv"
+        },
+        {
+          "label": "Combined development outcome",
+          "url": "https://github.com/Arkthos/SparkForge/blob/d220267a2810f30f2ee621934fcabbd237c3c0bf/docs/engineering/cycles/ENG-20261216-combined-development-outcome.json"
         }
       ]
     },
