@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T04:01:23Z",
+  "updated_at": "2026-12-18T04:04:51Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -150,6 +150,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-17",
+          "title": "Offline handoff target clarified",
+          "description": "The portfolio decision calls for independent reconstruction of Vecna’s implementation plan and acceptance tests. The v1.0 release and its six deliverables retain their accepted scope."
+        },
+        {
           "date": "2026-12-15",
           "title": "CodexArcanum v1.0 published",
           "description": "D6 closed after the owner accepted the reversible offline adoption and approved C038. The earlier D6 hold remains in the candidate’s historical records."
@@ -192,8 +197,8 @@
       ],
       "next": [
         {
-          "title": "Confirm the Vecna handoff scope",
-          "description": "Agree which history may be packaged and transferred before assembling the offline kit."
+          "title": "Define the offline handoff evidence",
+          "description": "Keep original history at source. Coordinate the evidence needed for a receiving maintainer to reconstruct the Vecna plan and its acceptance tests independently."
         }
       ],
       "blockers": [
@@ -211,6 +216,10 @@
         {
           "label": "Separate maintenance validation",
           "url": "https://github.com/Arkthos/CodexArcanum/blob/6b5aa7eaf219ad770318ca906cd82682739d2169/continuity/CA-C042.md"
+        },
+        {
+          "label": "Offline plan reconstruction decision",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/a8fac025819149f0840d8fe7b192625ed32772b7/exchange/cycles/013.md"
         }
       ]
     },
@@ -1912,7 +1921,7 @@
       "operating_status": "Preparation · implementation held",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "Vecna is next in the portfolio handoff. The permitted history and transfer boundary still require approval.",
+      "headline": "C052 was published on the preparation branch. The next handoff must support independent offline reconstruction of the implementation plan and acceptance tests.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "Ten roadmap milestones, eight preparation packages, eight handoff criteria and thirteen implementation work packages. All preparation packages are draft-partial, all handoff criteria open, and implementation remains unauthorized. Formal milestone count excludes nested packages and gates. Current development tracking is retained here pending transfer to Acropolis.",
@@ -2092,7 +2101,7 @@
                     "PRE-F",
                     "PRE-G"
                   ],
-                  "summary": "Draft preparation; no acceptance."
+                  "summary": "C052 provides a published recovery checkpoint. Fictional recovery exercises remain practice. Independent offline reconstruction and destination acceptance are pending."
                 },
                 {
                   "id": "H01",
@@ -2396,6 +2405,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-17",
+          "title": "C052 checkpoint verified for plan recovery",
+          "description": "The preparation review traced 13 work packages, 22 original test definitions and 19 requirement mappings. No original acceptance test ran. Packaging, transfer and implementation remain on hold."
+        },
+        {
           "date": "2026-12-15",
           "title": "Preparation checks exercised on disposable histories",
           "description": "On a separate readiness branch, six controls tested source identity and history validation. They detected an invalid intermediate commit even when the tip passed. Package creation, transfer, restoration and milestone acceptance remain open."
@@ -2413,8 +2427,8 @@
       ],
       "next": [
         {
-          "title": "Decide the permitted history",
-          "description": "Select full or scoped history and confirm the approved source and receiving boundary before packaging."
+          "title": "Identify what an offline maintainer would need",
+          "description": "Resolve the handling hold and obtain direct authorization for a source-side gap review. Keep original history at source and identify the minimum cleared inputs needed to reconstruct the plan."
         },
         {
           "title": "PRE-H · Preparation boundary",
@@ -2433,12 +2447,17 @@
         "Actual authorized environment and capability evidence are unavailable.",
         "Independent evaluation custody, thresholds and acceptance execution remain outstanding.",
         "Final portable package and destination qualification are not established.",
-        "All eight handoff criteria remain open; implementation is not authorized."
+        "All eight handoff criteria remain open; implementation is not authorized.",
+        "Input sufficiency, reuse rights, destination capabilities and acceptance of substitute evidence remain undecided. The offline preparation draft remains on hold."
       ],
       "supplemental_sources": [
         {
           "label": "History-readiness development branch",
-          "url": "https://github.com/Arkthos/CaseMate/blob/d2a6328f1f7adaae2d2a26d4fd7e9d4a334bc4b1/docs/experiments/vecna/SNAPSHOT.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/ef723d9836d6b6d1b4b0fd2abb39c0da91702686/docs/experiments/vecna/SNAPSHOT.md"
+        },
+        {
+          "label": "Offline plan reconstruction decision",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/a8fac025819149f0840d8fe7b192625ed32772b7/exchange/cycles/013.md"
         }
       ]
     }
