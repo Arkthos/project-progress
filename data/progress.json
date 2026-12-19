@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T04:04:51Z",
+  "updated_at": "2026-12-19T04:00:18Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -14,7 +14,7 @@
       "operating_status": "v1.0 released",
       "unit": "phases",
       "count_note": "7 of 7 scoped phases · 6 of 6 release deliverables",
-      "headline": "CodexArcanum v1.0 was published after approval of C038 and acceptance of the reversible offline adoption.",
+      "headline": "Version 1.0 remains released. The handoff now calls for a maintainer to rebuild and maintain the delivered application offline.",
       "description": "CodexArcanum is a science-informed discipline for building intelligent systems and building systems intelligently. It integrates reasoning science, AI systems engineering and AI-assisted development into a reusable knowledge corpus, handbook, pattern library and operational playbook.",
       "relationship": "The portfolio's intellectual foundation. SparkForge is intended to turn its engineering principles into capabilities; applied projects provide evidence and lessons for reviewed improvements.",
       "scope": "Version 1.0 at C038. All seven phases, including setup, and six release deliverables are complete at their recorded scopes. D1–D4 cover research and design. D5 covers the registered S1 T1 pilot only.",
@@ -150,6 +150,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-18",
+          "title": "Handoff rehearsal distinguished restore from rebuild",
+          "description": "A second operator reported restoring eight saved rehearsal steps on Windows without duplicates. Two fresh Linux builds reproduced the rehearsal outputs. Recovery of the delivered application and independent maintenance still require acceptance."
+        },
+        {
           "date": "2026-12-17",
           "title": "Offline handoff target clarified",
           "description": "The portfolio decision calls for independent reconstruction of Vecna’s implementation plan and acceptance tests. The v1.0 release and its six deliverables retain their accepted scope."
@@ -197,8 +202,8 @@
       ],
       "next": [
         {
-          "title": "Define the offline handoff evidence",
-          "description": "Keep original history at source. Coordinate the evidence needed for a receiving maintainer to reconstruct the Vecna plan and its acceptance tests independently."
+          "title": "Verify independent offline maintenance",
+          "description": "The receiving maintainer needs a cleared distribution and evidence of application recovery. The Windows maintenance exercise is held before execution."
         }
       ],
       "blockers": [
@@ -220,6 +225,14 @@
         {
           "label": "Offline plan reconstruction decision",
           "url": "https://github.com/Arkthos/CodexArcanum/blob/a8fac025819149f0840d8fe7b192625ed32772b7/exchange/cycles/013.md"
+        },
+        {
+          "label": "Offline handoff rehearsal",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/c981e5371c92a1df3f0427ec3ae1f3861f787632/exchange/cycles/018.md"
+        },
+        {
+          "label": "Windows exercise status",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/c981e5371c92a1df3f0427ec3ae1f3861f787632/exchange/START.md"
         }
       ]
     },
@@ -231,7 +244,7 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "The combined Windows development run passed on December 16. WP-135 and WP-140 remain open.",
+      "headline": "An unmerged preview shows a proposed router change without executing it. Control and coder integration remain in progress.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
       "scope": "50 packages across nine stages on the unmerged development continuation from PR #1. The backlog records 22 scoped completions and two packages in progress.",
       "source_revision": "d220267a2810f30f2ee621934fcabbd237c3c0bf",
@@ -467,7 +480,7 @@
               "id": "WP-140",
               "title": "Implement scoped coder agent execution",
               "status": "in_progress",
-              "summary": "Implementation is partial. The original package acceptance criteria remain open.",
+              "summary": "Implementation is partial. A separate preview draft corrected admission of file-mode changes and displayed a content-only proposal. No job was created or applied.",
               "depends_on": [
                 "WP-134",
                 "WP-124",
@@ -806,6 +819,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-18",
+          "title": "Offline router preview exercised on fixtures",
+          "description": "Two checks reproduced incorrect admission of file-mode changes. After correction, 55 affected methods passed. Two final guard and contract checks passed separately. The preview generated a proposal without running it or its planned checks. The December 16 combined result belongs to its earlier candidate."
+        },
+        {
           "date": "2026-12-16",
           "title": "Combined Windows development regression passed",
           "description": "On candidate 65e5cc6, 1,604 methods passed, one POSIX-mode test was skipped and none failed. A separate reviewer reconciled all 1,605 expected methods. This satisfied the development checks for F1’s selected output and the non-executing native planner."
@@ -864,7 +882,7 @@
       "next": [
         {
           "title": "Review the remaining acceptance criteria",
-          "description": "Check the original dependencies and acceptance requirements before selecting another development batch."
+          "description": "Review remaining control and coder acceptance criteria, including the distinction between previewing a proposal and admitting an executable job."
         },
         {
           "title": "Complete control and coder integration",
@@ -890,6 +908,10 @@
         {
           "label": "Combined development outcome",
           "url": "https://github.com/Arkthos/SparkForge/blob/d220267a2810f30f2ee621934fcabbd237c3c0bf/docs/engineering/cycles/ENG-20261216-combined-development-outcome.json"
+        },
+        {
+          "label": "Separate offline router preview",
+          "url": "https://github.com/Arkthos/SparkForge/blob/fd4a9f6bada7a495c69637d460f1363f791bf4f1/docs/development/SESSION_CHECKPOINT.md"
         }
       ]
     },
@@ -901,7 +923,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
-      "headline": "Offline intake and editorial drafts now exchange reviewed proposals and preserve budget-held inputs. Research execution remains paused.",
+      "headline": "Mystra’s unmerged editorial brief now links stories to exact candidate and source revisions for offline review. Automated research remains paused.",
       "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence. Acropolis contains the investigation, knowledge and improvement components, together with Aureon, and is the intended home of Vecna. Human analysts retain control of decisions.",
       "scope": "66 packages in the main backlog, 18 scoped completions. Two additional unmerged component work items are shown separately and excluded from that count. CM-067's nine milestones are tracked from the current offline draft; they are not additional packages. The main backlog is a historical and current repository planning view, not a measure of Acropolis implementation progress.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1793,7 +1815,7 @@
                 "CM-058",
                 "CM-067"
               ],
-              "summary": "The unmerged editorial importer now checks native statuses, Boolean flags and source warrants. It passed 85 focused tests and matched replayed producer outputs in local checks. Reader acceptance remains open.",
+              "summary": "The unmerged brief links each story to exact candidate, provenance and source revisions and back to the story. A focused fixture rerun passed 38 tests. Reader acceptance remains open.",
               "source_url": "https://github.com/Arkthos/CaseMate/blob/6335abd7a33bd2d0c088d9bab965b33052dfcba9/docs/MYSTRA_EDITORIAL_BRIEF.md"
             },
             {
@@ -1814,6 +1836,11 @@
         }
       ],
       "events": [
+        {
+          "date": "2026-12-18",
+          "title": "Offline brief gained two-way evidence navigation",
+          "description": "Stories now link to exact candidate and source revisions, including candidates shared by multiple stories. After two HTML comparison assertions exposed an expected navigation change, the corrected fixture suite passed all 38 tests. Hosted validation and independent receiving checks remain open."
+        },
         {
           "date": "2026-12-15",
           "title": "Offline intake and editorial drafts exercised together",
@@ -1876,7 +1903,7 @@
         },
         {
           "title": "CM-069 · Editorial compatibility",
-          "description": "Review the exact committed importer and evaluate reader comprehension using the separately tracked editorial draft."
+          "description": "Exercise the committed viewer in a separate producer/consumer rehearsal and assess whether readers can trace stories to their evidence."
         },
         {
           "title": "Reconcile common architecture",
@@ -1899,7 +1926,7 @@
         },
         {
           "label": "Editorial draft",
-          "url": "https://github.com/Arkthos/CaseMate/blob/6335abd7a33bd2d0c088d9bab965b33052dfcba9/docs/MYSTRA_EDITORIAL_BRIEF.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/2dad788dac56d99a5ce00a3db927915412f5f3ce/docs/MYSTRA_EDITORIAL_BRIEF.md"
         },
         {
           "label": "M06 review comparison and recovery draft",
@@ -1921,7 +1948,7 @@
       "operating_status": "Preparation · implementation held",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "C052 was published on the preparation branch. The next handoff must support independent offline reconstruction of the implementation plan and acceptance tests.",
+      "headline": "C055 records offline review, withdrawal and recovery of fictional decisions on Linux. All ten formal milestones remain open.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "Ten roadmap milestones, eight preparation packages, eight handoff criteria and thirteen implementation work packages. All preparation packages are draft-partial, all handoff criteria open, and implementation remains unauthorized. Formal milestone count excludes nested packages and gates. Current development tracking is retained here pending transfer to Acropolis.",
@@ -2101,7 +2128,7 @@
                     "PRE-F",
                     "PRE-G"
                   ],
-                  "summary": "C052 provides a published recovery checkpoint. Fictional recovery exercises remain practice. Independent offline reconstruction and destination acceptance are pending."
+                  "summary": "C055 recovered fictional evaluation and decision histories on Linux. Receiving-host qualification and independent maintenance remain open."
                 },
                 {
                   "id": "H01",
@@ -2405,6 +2432,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-18",
+          "title": "C055 recovered fictional review decisions offline",
+          "description": "A reviewer reproduced an incorrect display after a substituted export. After correction, the Linux run passed 67 Python and 64 Node tests. Four fictional decision events survived reconstruction, with the same HTML review. None of the 22 original acceptance tests ran and no case was handed off."
+        },
+        {
           "date": "2026-12-17",
           "title": "C052 checkpoint verified for plan recovery",
           "description": "The preparation review traced 13 work packages, 22 original test definitions and 19 requirement mappings. No original acceptance test ran. Packaging, transfer and implementation remain on hold."
@@ -2427,8 +2459,8 @@
       ],
       "next": [
         {
-          "title": "Identify what an offline maintainer would need",
-          "description": "Resolve the handling hold and obtain direct authorization for a source-side gap review. Keep original history at source and identify the minimum cleared inputs needed to reconstruct the plan."
+          "title": "Verify paired recovery in one step",
+          "description": "Verify paired evaluation and decision exports against a separately retained receipt, rebuild both stores, and check interruption, mismatched pairs and rollback."
         },
         {
           "title": "PRE-H · Preparation boundary",
@@ -2448,16 +2480,24 @@
         "Independent evaluation custody, thresholds and acceptance execution remain outstanding.",
         "Final portable package and destination qualification are not established.",
         "All eight handoff criteria remain open; implementation is not authorized.",
-        "Input sufficiency, reuse rights, destination capabilities and acceptance of substitute evidence remain undecided. The offline preparation draft remains on hold."
+        "Input sufficiency, reuse rights, destination capabilities and acceptable lineage evidence remain undecided. The Windows maintenance exercise is held before execution."
       ],
       "supplemental_sources": [
         {
-          "label": "History-readiness development branch",
-          "url": "https://github.com/Arkthos/CaseMate/blob/ef723d9836d6b6d1b4b0fd2abb39c0da91702686/docs/experiments/vecna/SNAPSHOT.md"
+          "label": "Offline preparation branch",
+          "url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/SNAPSHOT.md"
         },
         {
           "label": "Offline plan reconstruction decision",
           "url": "https://github.com/Arkthos/CodexArcanum/blob/a8fac025819149f0840d8fe7b192625ed32772b7/exchange/cycles/013.md"
+        },
+        {
+          "label": "Offline handoff rehearsal",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/c981e5371c92a1df3f0427ec3ae1f3861f787632/exchange/cycles/018.md"
+        },
+        {
+          "label": "Windows exercise status",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/c981e5371c92a1df3f0427ec3ae1f3861f787632/exchange/START.md"
         }
       ]
     }
