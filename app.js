@@ -3,6 +3,8 @@
 const labels = { done: 'Completed', in_progress: 'In progress', blocked: 'Blocked', not_started: 'Planned', deferred: 'Deferred' };
 let snapshot;
 let selected = 'sparkforge';
+const disclosureByProject = new Map();
+let unfilteredProject = null;
 
 function element(tag, text, className) {
   const node = document.createElement(tag);
@@ -98,7 +100,17 @@ function renderStages() {
   const query = document.querySelector('#search').value.toLowerCase().trim();
   const filter = document.querySelector('#status-filter').value;
   const container = document.querySelector('#stages');
-  const openIds = new Set([...container.querySelectorAll('.stage[open]')].map(node => node.dataset.stage));
+  // Save the outgoing full view. Filtered matches open temporarily and must
+  // never replace a reader's choices, even when all results disappear.
+  if (unfilteredProject) {
+    disclosureByProject.set(unfilteredProject, {
+      stages: new Set([...container.querySelectorAll('.stage[open]')].map(node => node.dataset.stage)),
+      packages: new Set([...container.querySelectorAll('.package[open]')].map(node => node.dataset.package)),
+    });
+  }
+  const filtered = Boolean(query || filter !== 'all');
+  unfilteredProject = filtered ? null : selected;
+  const saved = disclosureByProject.get(unfilteredProject);
   container.replaceChildren();
   let visibleCount = 0;
   for (const stage of project.stages) {
@@ -107,7 +119,7 @@ function renderStages() {
     visibleCount += matches.length;
     const details = element('details', undefined, 'stage');
     details.dataset.stage = `${project.id}-${stage.id}`;
-    details.open = Boolean(query || filter !== 'all' || stage.status === 'in_progress' || openIds.has(details.dataset.stage));
+    details.open = filtered || (saved ? saved.stages.has(details.dataset.stage) : stage.status === 'in_progress');
     const summary = element('summary');
     const counted = stage.packages.filter(item => item.counted !== false);
     const done = counted.filter(item => item.status === 'done').length;
@@ -122,7 +134,8 @@ function renderStages() {
     content.append(element('p', stage.scope, 'stage-scope'));
     for (const item of matches) {
       const pack = element('details', undefined, 'package');
-      pack.open = Boolean(query);
+      pack.dataset.package = item.id;
+      pack.open = saved ? saved.packages.has(item.id) : Boolean(query);
       const title = element('summary');
       title.append(element('span', item.id, 'package-id'), element('span', item.title), statusNode(item.status), element('span', '›', 'chevron'));
       const body = element('div', undefined, 'package-body');
@@ -162,13 +175,13 @@ async function initialize() {
     const updated = new Date(snapshot.updated_at);
     if (!Number.isFinite(updated.getTime())) throw new Error('Invalid timestamp');
     const format = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Costa_Rica', month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+    selected = snapshot.projects.some(item => item.id === 'sparkforge') ? 'sparkforge' : snapshot.projects[0].id;
+    renderCards();
+    renderProject();
     document.querySelector('#updated').textContent = `Last reviewed ${format.format(updated)}`;
     const stale = Date.now() - updated.getTime() > 30 * 3600000;
     document.querySelector('#freshness').textContent = stale ? 'Update overdue · showing last verified snapshot' : 'Latest published snapshot';
     document.querySelector('#freshness').className = stale ? 'stale' : '';
-    selected = snapshot.projects.some(item => item.id === 'sparkforge') ? 'sparkforge' : snapshot.projects[0].id;
-    renderCards();
-    renderProject();
     document.querySelector('#content').hidden = false;
   } catch (error) {
     document.querySelector('#updated').textContent = 'Snapshot unavailable';

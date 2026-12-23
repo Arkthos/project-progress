@@ -80,6 +80,37 @@ source layout or brings a draft into the main backlog, review the scope
 definitions and their tests with the source change. A reporting edit by
 itself cannot establish that transition.
 
-For a visual check, serve the directory using `python -m http.server 8000`.
-Check project switching, search, status filters, expand/collapse controls and
-narrow-screen layout.
+### Roadmap interaction checks
+
+The page remembers each project's open stages and packages while the page
+is loaded. Changes made while searching or filtering affect only the visible
+results. Clearing both filters brings back the full view as the reader left
+it. Switching projects clears the filters. Reloading clears these choices.
+
+Run `node --test test_disclosures.js` with Node.js 18 or newer for a local
+check of the page's event handlers against the saved snapshot. It uses
+in-memory elements and requires no browser or external packages.
+
+For a separate browser check, serve the repository root with
+`python -m http.server 8000 --bind 127.0.0.1` and open
+`http://127.0.0.1:8000/`. Test at desktop width and at 320 and 360 CSS
+pixels. For a fully local review, block off-site requests including web
+fonts and leave source links unopened.
+
+1. Use Tab and Enter on **Skip to roadmap**, then Tab to the project controls.
+   Choose SparkForge. Check that the selected button and focus remain visible.
+2. Activate **Collapse all**. Search for `WP-180`. Only its stage and package
+   should open. Clear the search and confirm all stages are closed.
+3. Activate **Expand all**, choose **Completed**, and search for a nonexistent
+   ID. Check the empty message. Clear the search and choose **All statuses**.
+   The nine stages and 50 packages should be open again.
+4. Collapse everything, then open P1 and WP-110 using Space or Enter.
+   Visit CaseMate, collapse its stages and return. Check that SparkForge
+   still has P1 and WP-110 open. Search for `VWP-12` in Vecna and confirm
+   its parent package opens.
+5. Use Shift+Tab to revisit the controls. Check visible focus, readable
+   titles and status labels, and absence of horizontal page scrolling
+   with every project expanded. Record the browser and viewport tested.
+6. In a disposable copy only, test an unavailable snapshot and one with an
+   unrenderable project. Check that the page offers Reload and shows no
+   freshness claim. Restore the original file before reloading.
