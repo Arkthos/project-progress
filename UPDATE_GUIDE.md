@@ -41,4 +41,42 @@ Read-only source review and dashboard publication are the authorized task. Prese
 
 ## Local checks
 
-Run `python validate_snapshot.py` and `node --check app.js`. Serve the directory using `python -m http.server 8000` to inspect it in a browser. Check project switching, search, status filters, expand/collapse controls and narrow-screen layout.
+Use Python 3.9 or newer. From the repository root, check the saved snapshot and
+run the regression tests. The checks stay active when Python optimizations are on.
+
+```sh
+python -B validate_snapshot.py
+python -B -O validate_snapshot.py
+python -B -m unittest discover -p test_validate_snapshot.py
+node --check app.js
+```
+
+Before replacing the saved snapshot, check a candidate on standard input.
+In a shell with input redirection, use `python -B validate_snapshot.py - < candidate.json`.
+Keep drafts outside the published tree. This command reads the candidate once.
+It never edits the snapshot, contacts a source repository or publishes a change.
+
+| Result | What to do |
+| --- | --- |
+| Nonzero exit | Keep the last verified snapshot. Inspect the reported field or scope and correct the candidate against the reviewed sources. |
+| Dependency cycle warning on standard error | Check the named dependency chain against the source and flag it for the source owner. A faithful report may retain a cycle. Never remove an edge just to clear the warning. The validator reports one cycle per affected graph. |
+| Successful exit | Reconcile the printed counts with the reviewed records. Check every summary for evidence and public suitability before publication. |
+
+The two primary links must name the expected project files at
+`source_revision`. An explicitly uncounted draft may identify another
+revision of its repository. Supplemental links may cite other reviewed
+revisions and repositories in this portfolio. All use exact GitHub file
+links. The checker tests their form offline. Confirm the files exist and
+support the summaries during source review.
+
+The validator checks the current public identifiers and known CaseMate status
+mappings. It counts packages using the browser's `counted` flag. It keeps
+nested steps separate and requires explicit exclusion of both unmerged
+drafts. When a verified scope change adds or retires IDs, changes the
+source layout or brings a draft into the main backlog, review the scope
+definitions and their tests with the source change. A reporting edit by
+itself cannot establish that transition.
+
+For a visual check, serve the directory using `python -m http.server 8000`.
+Check project switching, search, status filters, expand/collapse controls and
+narrow-screen layout.
