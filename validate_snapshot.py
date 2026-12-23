@@ -16,7 +16,10 @@ SOURCES = {
     "vecna": ("CaseMate", "docs/experiments/vecna/ROADMAP.md",
               "docs/experiments/vecna/implementation/WORK_PACKAGES.json"),
 }
-DRAFTS = {"CM-069", "CM-070"}
+DRAFTS = {
+    "CM-069": "docs/MYSTRA_EDITORIAL_BRIEF.md",
+    "CM-070": "docs/experiments/vecna/ROADMAP.md",
+}
 CASEMATE_DISPLAY = {
     "proposed": "not_started", "partial": "in_progress", "in_progress": "in_progress",
     "implemented_validated": "done", "implemented_fixture_validated": "done",
@@ -34,7 +37,7 @@ PACKAGES = {
     "sparkforge": {f"WP-{i}" for start, stop in (
         (100, 100), (110, 115), (120, 126), (130, 135), (140, 147),
         (150, 155), (160, 165), (170, 174), (180, 184)) for i in range(start, stop + 1)},
-    "casemate": {f"CM-{i:03}" for i in range(1, 65)} | {"CM-067", "CM-068"} | DRAFTS,
+    "casemate": {f"CM-{i:03}" for i in range(1, 65)} | {"CM-067", "CM-068"} | set(DRAFTS),
     "vecna": {f"{stage}-milestone" for stage in STAGES["vecna"]},
 }
 STEPS = {
@@ -130,7 +133,8 @@ def check_graph(graph, expected, scope, warnings):
         TopologicalSorter(graph).prepare()
     except CycleError as exc:
         # Report source conflicts without silently changing the published dependency lists.
-        warnings.append(f"{scope} dependency cycle — {' -> '.join(exc.args[1])}. Review upstream.")
+        cycle = " -> ".join(reversed(exc.args[1]))
+        warnings.append(f"{scope} dependency cycle (depends on): {cycle}. Review upstream.")
 
 
 def inventory(p, warnings):
@@ -154,11 +158,15 @@ def inventory(p, warnings):
             require(draft == (stage["id"] == "DRAFT"), path, "wrong draft scope")
             included = item.get("counted", True)
             require(type(included) is bool, path, "counted must be boolean")
-            require(not draft or included is False, path, "unmerged draft must set counted to false")
+            if draft:
+                require(not included, path, "unmerged draft must set counted to false")
+                require("source_url" in item, path, "draft requires its own source record")
+            else:
+                require(included, path, "only reviewed drafts can be excluded from totals")
             counted += int(included)
             if "source_url" in item:
                 link(item["source_url"], path + ".source_url", repo=SOURCES[project][0],
-                     pin=p["source_revision"] if included else None)
+                     pin=p["source_revision"] if included else None, filename=DRAFTS.get(item["id"]))
             if "steps" in item:
                 require(project == "vecna" or item["id"] == "CM-067", path, "unexpected nested scope")
                 for step, subpath in rows(item["steps"], path + ".steps"):

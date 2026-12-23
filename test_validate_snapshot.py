@@ -58,6 +58,16 @@ class SnapshotTests(unittest.TestCase):
         self.assertEqual(counts, updated)
         self.assertFalse(any("CM-047" in w and "CM-055" in w for w in warnings))
 
+    def test_cycle_message_follows_the_declared_depends_on_direction(self):
+        edges = {"CM-001": "CM-003", "CM-003": "CM-055", "CM-055": "CM-001"}
+        for name, dependency in edges.items():
+            package(self.data, name)["depends_on"] = [dependency]
+        _, warnings = validator.validate(self.data)
+        message = next(w for w in warnings if "CM-001" in w)
+        for name, dependency in edges.items():
+            self.assertIn(f"{name} -> {dependency}", message)
+        self.assertIn("depends on", message)
+
     def test_revision_and_both_primary_links_are_bound(self):
         pin = self.cm["source_revision"]
         self.invalid(self.cm, "source_revision", "z" * 40, True, pin[:-1], "1" * 40)
@@ -142,6 +152,23 @@ class SnapshotTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 validator.validate(self.data)
             row["counted"] = False
+
+    def test_counted_items_cannot_be_silently_removed_from_totals(self):
+        for name in ("D1", "WP-100", "CM-001", "R00-milestone"):
+            row = package(self.data, name)
+            self.invalid(row, "counted", False)
+            row["counted"] = True
+        self.assertEqual(validator.validate(self.data)[0], validator.validate(CURRENT)[0])
+
+    def test_drafts_require_their_own_source_records_at_independent_revisions(self):
+        for name, other in (("CM-069", "CM-070"), ("CM-070", "CM-069")):
+            row = package(self.data, name)
+            self.invalid(row, "source_url", package(self.data, other)["source_url"], self.cm["source_url"])
+            url = row.pop("source_url")
+            with self.assertRaises(ValueError):
+                validator.validate(self.data)
+            row["source_url"] = url.replace(url.split("/")[6], "3" * 40)
+            validator.validate(self.data)
 
     def test_optimized_cli_fails_closed_and_does_not_echo_input(self):
         cmd = [sys.executable, "-I", "-B", "-O", str(ROOT / "validate_snapshot.py"), "-"]

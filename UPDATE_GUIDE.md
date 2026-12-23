@@ -59,20 +59,23 @@ It never edits the snapshot, contacts a source repository or publishes a change.
 | Result | What to do |
 | --- | --- |
 | Nonzero exit | Keep the last verified snapshot. Inspect the reported field or scope and correct the candidate against the reviewed sources. |
-| Dependency cycle warning on standard error | Check the named dependency chain against the source and flag it for the source owner. A faithful report may retain a cycle. Never remove an edge just to clear the warning. The validator reports one cycle per affected graph. |
+| Dependency cycle warning on standard error | Each arrow means the item on the left depends on the one on the right. Check the chain against the source and flag it for the source owner. Never remove an edge just to clear the warning. The validator reports one cycle per affected graph. |
 | Successful exit | Reconcile the printed counts with the reviewed records. Check every summary for evidence and public suitability before publication. |
 
 The two primary links must name the expected project files at
-`source_revision`. An explicitly uncounted draft may identify another
-revision of its repository. Supplemental links may cite other reviewed
+`source_revision`. Each draft needs its own exact file link and can use
+an independently reviewed revision of CaseMate. CM-069 links to
+`docs/MYSTRA_EDITORIAL_BRIEF.md` and CM-070 to
+`docs/experiments/vecna/ROADMAP.md`. Supplemental links may cite other reviewed
 revisions and repositories in this portfolio. All use exact GitHub file
 links. The checker tests their form offline. Confirm the files exist and
 support the summaries during source review.
 
 The validator checks the current public identifiers and known CaseMate status
 mappings. It counts packages using the browser's `counted` flag. It keeps
-nested steps separate and requires explicit exclusion of both unmerged
-drafts. When a verified scope change adds or retires IDs, changes the
+nested steps separate. Only CM-069 and CM-070 are excluded from package
+totals, and both must explicitly set `counted` to `false`.
+When a verified scope change adds or retires IDs, changes the
 source layout or brings a draft into the main backlog, review the scope
 definitions and their tests with the source change. A reporting edit by
 itself cannot establish that transition.
