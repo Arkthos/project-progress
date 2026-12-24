@@ -33,7 +33,7 @@ class Element {
   }
 }
 
-async function loadPage(failure) {
+async function loadPage(failure, {onLoading, snapshot} = {}) {
   const ids = new Map();
   const find = id => {
     if (!ids.has(id)) ids.set(id, new Element('div'));
@@ -51,15 +51,19 @@ async function loadPage(failure) {
   find('#content').hidden = true;
   find('#load-error').hidden = true;
   find('#freshness').textContent = '';
+  const skipMarkup = read('index.html').match(/<a\b[^>]*\bhref="#roadmap"[^>]*>/)[0];
+  find('#skip-roadmap').hidden = /\shidden(?:\s|>)/.test(skipMarkup);
   const fetch = async url => {
     if (failure === 'unavailable') return {ok: false};
     if (failure === 'malformed') return {ok: true, json: async () => ({
       schema_version: 1, projects: [{}], updated_at: '2026-12-22T13:30:00Z',
     })};
     assert.equal(url, 'data/progress.json');
-    return {ok: true, json: async () => JSON.parse(read(url))};
+    return {ok: true, json: async () => snapshot ?? JSON.parse(read(url))};
   };
-  await vm.runInNewContext(read('app.js'), {document, fetch});
+  const loading = vm.runInNewContext(read('app.js'), {document, fetch});
+  if (onLoading) onLoading(find);
+  await loading;
   if (failure) return find;
   assert.equal(find('#load-error').hidden, true);
   assert.equal(find('#content').hidden, false);
@@ -70,6 +74,7 @@ async function loadPage(failure) {
   };
   const details = () => find('#stages').querySelectorAll('details');
   return {
+    find,
     search: query => input('#search', 'input', query),
     filter: status => input('#status-filter', 'change', status),
     click: id => find(id).handlers.click(),
@@ -160,5 +165,29 @@ test('unavailable or unrenderable data never presents a verified freshness claim
     assert.equal(find('#updated').textContent, 'Snapshot unavailable');
     assert.equal(find('#load-error').hidden, false);
     assert.equal(find('#freshness').textContent, '');
+  }
+});
+
+test('the skip link is available only when its keyboard target is ready', async () => {
+  const target = read('index.html').match(/<section\b[^>]*\bid="roadmap"[^>]*>/)[0];
+  const snapshot = {
+    schema_version: 1,
+    updated_at: '2026-12-24T00:00:00Z',
+    projects: [{
+      id: 'fictional-project', name: 'Fictional project', source_revision: 'abcdef0',
+      stages: [], events: [], next: [], blockers: [],
+    }],
+  };
+  const onLoading = find => {
+    assert.equal(find('#content').hidden, true);
+    assert.equal(find('#skip-roadmap').hidden, true, 'no skip link to hidden content');
+  };
+  const {find} = await loadPage(undefined, {onLoading, snapshot});
+  assert.equal(find('#skip-roadmap').hidden, false);
+  assert.match(target, /\btabindex="-1"/);
+  for (const failure of ['unavailable', 'malformed']) {
+    const failed = await loadPage(failure, {onLoading});
+    assert.equal(failed('#load-error').hidden, false);
+    assert.equal(failed('#skip-roadmap').hidden, true);
   }
 });

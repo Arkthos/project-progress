@@ -18,6 +18,8 @@
 
 Work on one claim or interaction at a time. Record the starting revision, change, test result and smallest remaining check. Keep failed examples alongside the successful control. On resuming, compare the current revision before repeating work. A checkpoint leaves the public review time and publication decision unchanged.
 
+**24 December · Roadmap keyboard entry.** At `6b391aa`, the skip link was available while its destination was hidden during loading or after a failed render. The candidate enables the link after a successful render and makes the roadmap section a focusable destination outside the normal Tab sequence. The added regression failed on the original HTML. The corrected candidate passed all seven disclosure and keyboard-entry tests on Node.js 24 and all 15 snapshot tests on Python 3.12. The snapshot validation output matched the baseline, including the CaseMate dependency warning. Next confirm actual focus, visible outlines and horizontal scrolling in a browser at 320 and 360 CSS pixels.
+
 **Next dashboard check.** Changing only the CM-070 link in a disposable copy added one warning and left all totals unchanged. The existing CaseMate dependency warning remained visible. A second reader can now try [the keyboard exercise](UPDATE_GUIDE.md#roadmap-interaction-checks) at narrow width. Open SparkForge P1 and WP-110, filter, clear both filters and switch projects. On return, check both selections, visible focus and horizontal scrolling.
 
 ## Work in order

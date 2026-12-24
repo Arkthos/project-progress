@@ -6,10 +6,10 @@
   <meta name="description" content="Portfolio roadmaps and scoped progress for CodexArcanum, SparkForge, CaseMate, Mystra and Vecna.">
   <title>Project progress · Arkthos</title>
   <link rel="stylesheet" href="styles.css?v=20261213-acropolis">
-  <script src="app.js?v=20261223-disclosures" defer></script>
+  <script src="app.js?v=20261224-roadmap-skip" defer></script>
 </head>
 <body>
-  <a class="skip" href="#roadmap">Skip to roadmap</a>
+  <a id="skip-roadmap" class="skip" href="#roadmap" hidden>Skip to roadmap</a>
   <header class="topbar"><a class="brand" href="./">ARKTHOS <span>/ project progress</span></a><a href="https://github.com/Arkthos/project-progress">Dashboard source ↗</a></header>
   <main>
     <div class="intro"><div><p class="eyebrow">THE BUILD JOURNAL</p><h1>From idea to<br><span>working systems.</span></h1><p class="lede">A living view of our scientific foundation, engineering factory and applied intelligence systems.</p></div><div class="update"><span class="pulse"></span><strong>Daily review · 10 p.m.</strong><p>America/Costa_Rica · UTC−6</p><p id="updated">Loading latest snapshot…</p><p id="freshness" role="status"></p></div></div>
@@ -27,7 +27,7 @@
         <p class="portfolio-note">Reviewed engineering lessons and evaluation evidence flow back to CodexArcanum. This is the intended portfolio architecture, not a claim of an already implemented runtime integration. Each project retains its own acceptance and release gates. Acropolis is shown for architectural context; its own progress is tracked separately. Vecna’s current roadmap is retained here during the transition.</p>
       </section>
       <section id="project-cards" class="cards" aria-label="Project summaries"></section>
-      <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-heading">
+      <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-heading" tabindex="-1">
         <div class="section-top"><div><p class="eyebrow">EXPLORE THE WORK</p><h2 id="roadmap-heading">Roadmap & work packages</h2></div><div id="project-tabs" class="tabs" role="group" aria-label="Choose project"></div></div>
         <div class="project-context"><div><h3 id="project-title"></h3><p id="project-description"></p></div><div id="source-info"></div></div>
         <div class="toolbar"><label class="search-label">Find a package<input id="search" type="search" placeholder="Search a name, stage or package ID"></label><label>Status<select id="status-filter"><option value="all">All statuses</option><option value="done">Completed</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="not_started">Planned</option><option value="deferred">Deferred</option></select></label><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button></div>

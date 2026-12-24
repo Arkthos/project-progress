@@ -110,8 +110,9 @@ For a separate browser check, serve the repository root with
 pixels. For a fully local review, block off-site requests including web
 fonts and leave source links unopened.
 
-1. Use Tab and Enter on **Skip to roadmap**, then Tab to the project controls.
-   Choose SparkForge. Check that the selected button and focus remain visible.
+1. When the snapshot has loaded, use Tab and Enter on **Skip to roadmap**.
+   Confirm focus reaches the roadmap, then Tab to the project controls. Choose
+   SparkForge and check that the selected button and focus remain visible.
 2. Activate **Collapse all**. Search for `WP-180`. Only its stage and package
    should open. Clear the search and confirm all stages are closed.
 3. Activate **Expand all**, choose **Completed**, and search for a nonexistent
@@ -125,5 +126,6 @@ fonts and leave source links unopened.
    titles and status labels, and absence of horizontal page scrolling
    with every project expanded. Record the browser and viewport tested.
 6. In a disposable copy only, test an unavailable snapshot and one with an
-   unrenderable project. Check that the page offers Reload and shows no
-   freshness claim. Restore the original file before reloading.
+   unrenderable project. Check that the page offers Reload, shows no freshness
+   claim and keeps **Skip to roadmap** out of the tab order. Restore the original
+   file before reloading.

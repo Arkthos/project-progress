@@ -183,6 +183,7 @@ async function initialize() {
     document.querySelector('#freshness').textContent = stale ? 'Update overdue · showing last verified snapshot' : 'Latest published snapshot';
     document.querySelector('#freshness').className = stale ? 'stale' : '';
     document.querySelector('#content').hidden = false;
+    document.querySelector('#skip-roadmap').hidden = false;
   } catch (error) {
     document.querySelector('#updated').textContent = 'Snapshot unavailable';
     document.querySelector('#load-error').hidden = false;
