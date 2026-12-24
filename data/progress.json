@@ -1841,7 +1841,7 @@
                 "CM-003",
                 "CM-005"
               ],
-              "summary": "The offline build passed its local checks, including all four guides. Independent review is pending. Formal milestones remain separate.",
+              "summary": "The owner confirmed the C058 package is ready. Formal milestones are tracked separately in the Vecna view.",
               "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/ROADMAP.md"
             }
           ]
@@ -1968,10 +1968,10 @@
       "subtitle": "Acropolis component (planned) · hypothesis generation",
       "role": "Applied intelligence component",
       "parent_id": "casemate",
-      "operating_status": "Independent package review pending",
+      "operating_status": "Package ready",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "The C058 development package passed its local checks with all four guides included. Independent review remains open.",
+      "headline": "The owner confirmed the C058 package is ready. Delivery and formal acceptance remain separate.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "The roadmap counts ten formal milestones. Eight preparation packages, eight handoff criteria and thirteen implementation work packages are tracked separately. Package preparation does not change their recorded status.",
@@ -2053,14 +2053,14 @@
           "id": "R04",
           "title": "Architecture and preparation",
           "status": "in_progress",
-          "scope": "C058 passed local build checks. Independent package review, delivery and formal handoff remain separate.",
+          "scope": "C058 passed local build checks. Package readiness leaves the formal handoff criteria unchanged.",
           "packages": [
             {
               "id": "R04-milestone",
               "title": "Architecture and preparation milestone",
               "status": "not_started",
               "recorded_status": "proposed",
-              "summary": "The local report covers the existing C058 build, its four guides and eight references. Independent review remains pending.",
+              "summary": "The local report covers the C058 build, four guides and eight references. It records no transfer or formal acceptance.",
               "depends_on": [
                 "R01-milestone",
                 "R02-milestone",
@@ -2497,16 +2497,12 @@
       ],
       "next": [
         {
-          "title": "Review the existing package independently",
-          "description": "Have a second reviewer check the inventory, offline instructions, links, recovery and test results against the exact version already built."
-        },
-        {
           "title": "Compare how readers assess evidence",
           "description": "Give each reader one view per fictional case family. Balance the views across readers. Record unsupported assumptions, abstentions and timeouts."
         }
       ],
       "blockers": [
-        "Independent package review and the reader study are pending. Delivery and receiving-environment verification remain open."
+        "Reader results, delivery and receiving-environment verification remain open."
       ],
       "supplemental_sources": [
         {

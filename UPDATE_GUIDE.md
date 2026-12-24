@@ -13,7 +13,7 @@ Use the [roadmap](ROADMAP.md) to separate the editorial review, local checks and
 | What counts as a release? | CodexArcanum main owns the release. Cite the development comparison guide separately. |
 | Which work is active? | Use the SparkForge integration backlog and checkpoint together. Inspect the open draft separately before reporting any adoption. |
 | Did the source or the story change? | Keep CaseMate main for totals, CM-067 for producer milestones and the editorial branch for CM-069 and fictional case exercises. A development correction does not remove a main-branch warning. |
-| What does a new build establish? | Check the authorized Vecna development roadmap, its work packages and the independently reviewed build result. Keep build, delivery and implementation claims separate. |
+| What does package readiness establish? | Attribute Vecna package readiness to the owner. Use the roadmap and work packages for formal counts. Independent review, delivery and acceptance each need separate evidence. |
 
 ### Authoritative records
 

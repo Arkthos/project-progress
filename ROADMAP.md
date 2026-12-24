@@ -12,7 +12,13 @@
 | SparkForge | The integration backlog has 50 packages. Two remain active and 22 have scoped completion. | Compare the saved attempt with a restarted review. Track recovery separately from example results. |
 | CaseMate | Main has 66 items. Fictional case exercises and two unmerged drafts add no completions. | Resolve the evidence requirements for case exceptions and check the upstream CM-047 and CM-055 dependency warning. |
 | Mystra within CaseMate | Nine intake milestones use the offline producer. The editorial draft has a separate source. | Ask readers to trace a correction to the source. Report intake, candidate review and the brief separately. |
-| Vecna | Ten milestones with 29 nested items. The CaseMate draft links to this same roadmap. | Local checks passed. A second reviewer checks the existing build and all four guides. Keep delivery, human review and implementation as distinct decisions. |
+| Vecna | The owner confirmed the C058 package is ready. The ten milestones and 29 nested items retain their recorded status. | Compare how readers assess evidence. Report delivery, formal acceptance and implementation only when each has its own evidence. |
+
+## Small checkpoints
+
+Work on one claim or interaction at a time. Record the starting revision, change, test result and smallest remaining check. Keep failed examples alongside the successful control. On resuming, compare the current revision before repeating work. A checkpoint leaves the public review time and publication decision unchanged.
+
+**Next dashboard check.** Changing only the CM-070 link in a disposable copy added one warning and left all totals unchanged. The existing CaseMate dependency warning remained visible. A second reader can now try [the keyboard exercise](UPDATE_GUIDE.md#roadmap-interaction-checks) at narrow width. Open SparkForge P1 and WP-110, filter, clear both filters and switch projects. On return, check both selections, visible focus and horizontal scrolling.
 
 ## Work in order
 
