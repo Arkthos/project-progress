@@ -9,7 +9,7 @@
 | View | Current evidence | Next comparison |
 | --- | --- | --- |
 | CodexArcanum | Seven scoped phases, six v1.0 deliverables. C043 on main and C048 guidance in development have different roles. | Check whether readers spot changes in the evidence. Keep development results outside the release total. |
-| SparkForge | The integration backlog has 50 packages. Two remain active and 22 have scoped completion. | Compare the saved attempt with a restarted review. Track recovery separately from example results. |
+| SparkForge | The integration backlog has 50 packages. Two remain active and 22 have scoped completion. | The first restart exercise kept one charge. Next compare a missing reply with a recorded dispatch and no result. Keep the actual repair loop separate. |
 | CaseMate | Main has 66 items. Fictional case exercises and two unmerged drafts add no completions. | Resolve the evidence requirements for case exceptions and check the upstream CM-047 and CM-055 dependency warning. |
 | Mystra within CaseMate | Nine intake milestones use the offline producer. The editorial draft has a separate source. | Ask readers to trace a correction to the source. Report intake, candidate review and the brief separately. |
 | Vecna | The owner confirmed the C058 package is ready. The ten milestones and 29 nested items retain their recorded status. | Compare how readers assess evidence. Report delivery, formal acceptance and implementation only when each has its own evidence. |
