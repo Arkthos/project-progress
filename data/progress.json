@@ -1971,7 +1971,7 @@
       "operating_status": "Offline build verification pending",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "C058 adds source citations for review. The new build needs its own checks and includes four required offline guides in its specification.",
+      "headline": "C058 adds source citations. Its offline build calls for four guides and requires independent verification.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "The roadmap counts ten formal milestones. Eight preparation packages, eight handoff criteria and thirteen implementation work packages are tracked separately. Package preparation does not change their recorded status.",
@@ -2053,7 +2053,7 @@
           "id": "R04",
           "title": "Architecture and preparation",
           "status": "in_progress",
-          "scope": "The offline package is prepared. Delivery and verification remain pending. Formal handoff criteria are tracked separately.",
+          "scope": "The earlier C055 package was prepared. The new C058 build needs separate verification. Delivery and formal handoff remain open.",
           "packages": [
             {
               "id": "R04-milestone",
@@ -2497,7 +2497,7 @@
         },
         {
           "title": "Compare how readers assess evidence",
-          "description": "Use the same fictional cases in both views. Record unsupported assumptions about independent evidence and coverage, abstentions and timeouts."
+          "description": "Give each reader one view per fictional case family. Balance the views across readers. Record unsupported assumptions, abstentions and timeouts."
         }
       ],
       "blockers": [
