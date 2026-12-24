@@ -170,6 +170,22 @@ class SnapshotTests(unittest.TestCase):
             row["source_url"] = url.replace(url.split("/")[6], "3" * 40)
             validator.validate(self.data)
 
+    def test_vecna_summary_drift_warns_without_rewriting_either_source(self):
+        row = package(self.data, "CM-070")
+        topic = project(self.data, "vecna")
+        row["source_url"] = topic["source_url"]
+        package(self.data, "CM-069")["source_url"] = package(self.data, "CM-069")["source_url"].replace(
+            package(self.data, "CM-069")["source_url"].split("/")[6], "4" * 40)
+        counts, warnings = validator.validate(self.data)
+        self.assertFalse(any("CM-070" in w for w in warnings))
+        row["source_url"] = row["source_url"].replace(topic["source_revision"], "3" * 40)
+        self.data["projects"].reverse()
+        before = deepcopy(self.data)
+        again, warnings = validator.validate(self.data)
+        self.assertEqual(counts, again)
+        self.assertEqual(self.data, before)
+        self.assertEqual(sum("CM-070" in w and "Vecna" in w for w in warnings), 1)
+
     def test_optimized_cli_fails_closed_and_does_not_echo_input(self):
         cmd = [sys.executable, "-I", "-B", "-O", str(ROOT / "validate_snapshot.py"), "-"]
         for raw in (json.dumps(dict(CURRENT, schema_version=2)),

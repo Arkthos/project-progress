@@ -200,6 +200,11 @@ def validate(data):
         require(p["id"] not in counts, path, "duplicate project ID")
         counts[p["id"]] = inventory(p, warnings)
     require(counts.keys() == SOURCES.keys(), "projects", "missing project")
+    projects = {p["id"]: p for p in data["projects"]}
+    draft = next(item for stage in projects["casemate"]["stages"] for item in stage["packages"]
+                 if item["id"] == "CM-070")
+    if draft["source_url"] != projects["vecna"]["source_url"]:
+        warnings.append("CM-070 and Vecna use different roadmap revisions. Confirm both scopes before publishing.")
     return counts, warnings
 
 

@@ -1,0 +1,26 @@
+# Dashboard roadmap
+
+23 December 2026 · [Review procedure](UPDATE_GUIDE.md) · [Candidate data](data/progress.json)
+
+**Decision for the publication owner.** Can someone tell what changed, what is still experimental and what to do next without opening a private link? The development branch is a candidate. Read the live revision separately before considering publication.
+
+## What gets counted
+
+| View | Current evidence | Next comparison |
+| --- | --- | --- |
+| CodexArcanum | Seven scoped phases, six v1.0 deliverables. C043 on main and C048 guidance in development have different roles. | Check whether readers spot changes in the evidence. Keep development results outside the release total. |
+| SparkForge | The integration backlog has 50 packages. Two remain active and 22 have scoped completion. | Compare the saved attempt with a restarted review. Track recovery separately from example results. |
+| CaseMate | Main has 66 items. Fictional case exercises and two unmerged drafts add no completions. | Resolve the evidence requirements for case exceptions and check the upstream CM-047 and CM-055 dependency warning. |
+| Mystra within CaseMate | Nine intake milestones use the offline producer. The editorial draft has a separate source. | Ask readers to trace a correction to the source. Report intake, candidate review and the brief separately. |
+| Vecna | Ten milestones with 29 nested items. The CaseMate draft links to this same roadmap. | Verify the build and four guides independently. Keep delivery, human review and implementation as distinct decisions. |
+
+## Work in order
+
+1. **Editor.** Compare each reviewed revision with the prior snapshot. Match IDs, statuses, dependencies and count exclusions to the owning record. If an item differs, check whether the two sources describe different branches. Record any unresolved difference and keep the last verified values.
+2. **Maintainer.** Run the [offline checks](UPDATE_GUIDE.md#local-checks) on the candidate. Compare the CM-070 link with the Vecna view, then change only that link in a disposable copy. Expect one additional warning, unchanged totals and unchanged input. The CM-069 link remains independent.
+3. **Second reader.** Use the [keyboard and narrow-screen checks](UPDATE_GUIDE.md#roadmap-interaction-checks). Record browser, widths, focus, restored choices, overflow and failure behavior. Reject a view that announces freshness after a failed load or loses a selection after clearing filters. Keep the last working interaction available until this comparison passes.
+4. **Publication owner.** Review wording, permissions, source movement and the current main snapshot again. Preserve a newer review if one has landed. For an approved publication, compare the saved file and the rendered counts after publication and record the observed result.
+
+## Recovery
+
+Record the candidate and prior revision, changed claims, unchanged totals, any warning and the independent outcome together. A failed review leaves the review time and live snapshot intact. After a bad publication, restore the last verified data through a reviewed follow-up commit, retain intervening changes and confirm the live result. Keep original failures available for the next regression test.

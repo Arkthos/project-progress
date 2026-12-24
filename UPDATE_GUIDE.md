@@ -6,6 +6,17 @@ The owner authorizes publishing curated summaries of roadmap state, work-package
 
 ## Sources
 
+Use the [roadmap](ROADMAP.md) to separate the editorial review, local checks and publication decision. On each review, resolve the current revision of every source afresh. The following starting points describe the December 23 development snapshot.
+
+| Question | Compare |
+| --- | --- |
+| What counts as a release? | CodexArcanum main owns the release. Cite the development comparison guide separately. |
+| Which work is active? | Use the SparkForge integration backlog and checkpoint together. Inspect the open draft separately before reporting any adoption. |
+| Did the source or the story change? | Keep CaseMate main for totals, CM-067 for producer milestones and the editorial branch for CM-069 and fictional case exercises. A development correction does not remove a main-branch warning. |
+| What does a new build establish? | Check the authorized Vecna development roadmap, its work packages and the independently reviewed build result. Keep build, delivery and implementation claims separate. |
+
+### Authoritative records
+
 - SparkForge — discover the active development head through PR #1 and current coordination records. Read `docs/IMPLEMENTATION_BACKLOG.csv`, `docs/ROADMAP.md`, `docs/EXECUTIVE_STATUS.md` and the current checkpoint on that exact head. The backlog owns package status. A PR description may be stale.
 - CaseMate — read the current default branch, `docs/IMPLEMENTATION_BACKLOG.csv`, `docs/ROADMAP.md` and `docs/experiments/cm067/state.json` or its generated roadmap/snapshot. Read relevant current open work before describing new progress. Main and unmerged branch work have different evidence scopes.
 
@@ -49,6 +60,7 @@ python -B validate_snapshot.py
 python -B -O validate_snapshot.py
 python -B -m unittest discover -p test_validate_snapshot.py
 node --check app.js
+node --test test_disclosures.js
 ```
 
 Before replacing the saved snapshot, check a candidate on standard input.
@@ -59,6 +71,7 @@ It never edits the snapshot, contacts a source repository or publishes a change.
 | Result | What to do |
 | --- | --- |
 | Nonzero exit | Keep the last verified snapshot. Inspect the reported field or scope and correct the candidate against the reviewed sources. |
+| CM-070 and Vecna differ | Verify both revision links and their scope. Use the same roadmap for the same claim. Keep distinct evidence if justified and describe why. |
 | Dependency cycle warning on standard error | Each arrow means the item on the left depends on the one on the right. Check the chain against the source and flag it for the source owner. Never remove an edge just to clear the warning. The validator reports one cycle per affected graph. |
 | Successful exit | Reconcile the printed counts with the reviewed records. Check every summary for evidence and public suitability before publication. |
 

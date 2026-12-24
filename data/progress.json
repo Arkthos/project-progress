@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T04:05:29Z",
+  "updated_at": "2026-12-23T23:58:19Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -14,10 +14,10 @@
       "operating_status": "v1.0 released",
       "unit": "phases",
       "count_note": "7 of 7 scoped phases · 6 of 6 release deliverables",
-      "headline": "The main branch now includes inventory checks and 12 proposed comparisons. Version 1.0 remains unchanged.",
+      "headline": "The development guide now connects each project to a concrete review decision. The next comparison needs independent readers.",
       "description": "CodexArcanum is a science-informed discipline for building intelligent systems and building systems intelligently. It integrates reasoning science, AI systems engineering and AI-assisted development into a reusable knowledge corpus, handbook, pattern library and operational playbook.",
       "relationship": "The portfolio's intellectual foundation. SparkForge is intended to turn its engineering principles into capabilities; applied projects provide evidence and lessons for reviewed improvements.",
-      "scope": "C043 is a maintenance checkpoint. Version 1.0 remains at C038 with seven completed phases and six deliverables. D1–D4 cover research and design. D5 covers the S1 T1 pilot only.",
+      "scope": "Main remains at C043. The C038 release covers seven phases and six deliverables, with D5 limited to the S1 T1 pilot. The C048 guide is under development.",
       "source_revision": "a4d592ac39a6b17b97bd1154635d37b94abef137",
       "source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/ROADMAP.md",
       "package_source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/FINISH-LINE.md",
@@ -150,6 +150,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-23",
+          "title": "Six project decisions mapped to evidence",
+          "description": "The guide names a baseline, a counterexample and an owner for each decision. Testing the scoring exercise leaves reader performance open."
+        },
+        {
           "date": "2026-12-22",
           "title": "Maintenance changes reached the main branch",
           "description": "All 67 public tests passed on Linux. The 12 proposed comparisons remain optional and untested. The changes leave the v1.0 release and pilot scope intact."
@@ -207,14 +212,18 @@
       ],
       "next": [
         {
-          "title": "Choose a comparison for a specific decision",
-          "description": "A project owner can select a proposed comparison when its outcome would change an engineering decision."
+          "title": "Compare evidence review methods",
+          "description": "Have two independent readers find changed evidence on matched tasks. Record missed changes and time, including disagreements and incomplete answers."
         }
       ],
       "blockers": [
         "No open v1.0 release blocker. Downstream integration and transfer require their own acceptance."
       ],
       "supplemental_sources": [
+        {
+          "label": "Development comparisons",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/5463b34e4b3cd1ecb42532dbd9968fd7b7bebee6/adoption/APPLIED-METHOD.md"
+        },
         {
           "label": "C043 maintenance",
           "url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/continuity/CA-C043.md"
@@ -237,12 +246,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "The development branch now combines the router preview with an offline review example. All 98 focused tests passed.",
+      "headline": "A full retest caught six new failures after an example change fixed two. The next question is what happens after a restart.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
       "scope": "The integration branch builds on PR #1 and remains separate from main. Of 50 packages across nine stages, 22 are complete at their stated scope and two are in progress.",
-      "source_revision": "d6e949f1ed76500f8a7293076dcefd3fa82779b0",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/d6e949f1ed76500f8a7293076dcefd3fa82779b0/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/d6e949f1ed76500f8a7293076dcefd3fa82779b0/docs/IMPLEMENTATION_BACKLOG.csv",
+      "source_revision": "cc13c1deed17690cbb6a97e90cd5687265fa6d85",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/cc13c1deed17690cbb6a97e90cd5687265fa6d85/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/cc13c1deed17690cbb6a97e90cd5687265fa6d85/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -454,7 +463,7 @@
               "id": "WP-135",
               "title": "Implement independent intent-control checkpoints",
               "status": "in_progress",
-              "summary": "The offline example distinguishes current, stale and cancelled reviews. Final handoff and repair still require evidence for the selected candidate.",
+              "summary": "The offline example preserves the original review and checks all 19 obligations after a correction. Recovery and independent acceptance remain open.",
               "depends_on": [
                 "WP-134",
                 "WP-115",
@@ -812,6 +821,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-23",
+          "title": "Full retest detected regressions",
+          "description": "All 12 intended repairs passed on the fictional example. The checks rejected all 132 substitutions that introduced a different fault. Integrated recovery remains untested."
+        },
+        {
           "date": "2026-12-22",
           "title": "Router preview and review example integrated",
           "description": "Two tests showed that the planner accepted changes to file permissions. The fix rejects both cases and accepts a content-only change. All 57 planning and preview tests and 41 maintenance tests passed. Neither example executes the proposed change."
@@ -879,12 +893,12 @@
       ],
       "next": [
         {
-          "title": "Check how a replacement changes the review",
-          "description": "Define when a changed candidate needs fresh evidence and how cancellation stops the handoff. Verify both against the existing WP-135 and WP-140 criteria."
+          "title": "Compare recovery after interruption",
+          "description": "Check a reserved attempt, a lost result, a cancellation and a completed retest. A restart must not award an extra attempt."
         },
         {
-          "title": "Complete review and repair prerequisites",
-          "description": "Finish intent checks and scoped coding before enabling independent review or automated repair."
+          "title": "Review the integration gap",
+          "description": "Compare the draft reviewer changes against the current implementation. Keep the owner interview and installed-host trial separate."
         }
       ],
       "blockers": [
@@ -895,6 +909,10 @@
       "role": "Engineering application",
       "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory.",
       "supplemental_sources": [
+        {
+          "label": "Recovery comparison",
+          "url": "https://github.com/Arkthos/SparkForge/blob/cc13c1deed17690cbb6a97e90cd5687265fa6d85/docs/development/COPILOT_HANDOFF.md"
+        },
         {
           "label": "Integration checks",
           "url": "https://github.com/Arkthos/SparkForge/blob/d6e949f1ed76500f8a7293076dcefd3fa82779b0/docs/engineering/cycles/ENG-20261222-router-integration.json"
@@ -917,7 +935,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
-      "headline": "Mystra’s editorial development branch now checks source identity and links stories to their evidence offline. Independent reader review remains open.",
+      "headline": "CaseMate has a fictional case review exercise. Mystra’s brief now shows what changed and which source revision supports it.",
       "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence. Acropolis contains the investigation, knowledge and improvement components, together with Aureon, and is the intended home of Vecna. Human analysts retain control of decisions.",
       "scope": "The main backlog has 66 packages and 18 scoped completions. Two additional work items remain outside main. CM-067 tracks nine milestones separately. These counts cover the repository only.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1016,7 +1034,7 @@
               "id": "CM-006",
               "title": "Build fixture adapters and evaluation baseline",
               "status": "not_started",
-              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "summary": "Proposed on main. The fictional pilot compares reuse, conflicting advice and missing evidence. Reviewers still need to distinguish a case exception from a shared correction.",
               "recorded_status": "proposed",
               "depends_on": [
                 "CM-003"
@@ -1501,7 +1519,7 @@
             },
             {
               "id": "CM-047",
-              "title": "Move Mystra AI to local local Copilot package",
+              "title": "Move Mystra AI to a local Copilot package",
               "status": "in_progress",
               "summary": "Partially implemented. Remaining acceptance criteria are open.",
               "recorded_status": "partial",
@@ -1576,7 +1594,7 @@
               "id": "CM-055",
               "title": "Translate Mystra logic into scoped tools skills and agent",
               "status": "in_progress",
-              "summary": "Partially implemented. Remaining acceptance criteria are open.",
+              "summary": "On main, CM-047 and CM-055 each depend on the other. The development branch tests the tools first. Confirm the sequence before changing the main backlog.",
               "recorded_status": "partial",
               "depends_on": [
                 "CM-054",
@@ -1809,8 +1827,8 @@
                 "CM-058",
                 "CM-067"
               ],
-              "summary": "The development branch rejects blank identities and links stories to exact candidate and source revisions. Independent analyst review remains open.",
-              "source_url": "https://github.com/Arkthos/CaseMate/blob/f18f79a2d6efbdef8de002307162490c8dbaf06b/docs/MYSTRA_EDITORIAL_BRIEF.md"
+              "summary": "The draft distinguishes a withdrawn claim from a confirmation, links the revision and preserves the review queue. Independent reader review remains open.",
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/d8b9a8b3b655a06c3e4e4467b13c66905b167c72/docs/MYSTRA_EDITORIAL_BRIEF.md"
             },
             {
               "id": "CM-070",
@@ -1823,13 +1841,18 @@
                 "CM-003",
                 "CM-005"
               ],
-              "summary": "The offline package is prepared. Delivery and verification remain pending. The Vecna view tracks formal milestones separately.",
-              "source_url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/ROADMAP.md"
+              "summary": "The development revision adds source citations. A new offline build needs verification. Formal milestone counts are in the Vecna view.",
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/ROADMAP.md"
             }
           ]
         }
       ],
       "events": [
+        {
+          "date": "2026-12-23",
+          "title": "Case review and editorial checks separated",
+          "description": "The fictional case exercise kept two references to one explanation. Mystra distinguished withdrawal from confirmation in 48 paired examples. Neither exercise measures analyst performance."
+        },
         {
           "date": "2026-12-22",
           "title": "Mystra combined source checks and offline navigation",
@@ -1893,24 +1916,21 @@
       ],
       "next": [
         {
-          "title": "M05 · Independent balanced evaluation",
-          "description": "Obtain independently reviewed labels and holdout evidence; fixture agreement is not semantic accuracy."
+          "title": "CaseMate · Agree on evidence fields",
+          "description": "Review when a case-specific exception warrants changing shared guidance. Settle CM-003 before accepting adapters under CM-006."
         },
         {
-          "title": "M06 · Consolidate behavior families",
-          "description": "Review semantic equivalence against retained originals and resolve remaining repository and external integration requirements."
+          "title": "Mystra · Evaluate labels and grouping",
+          "description": "Use independent negative and ambiguous examples for M05. For M06, compare grouped and separate reviews while retaining every original."
         },
         {
-          "title": "CM-069 · Check editorial compatibility",
-          "description": "Compare the next draft with the integrated viewer. Ask an independent analyst to trace each selected story back to its sources."
-        },
-        {
-          "title": "Reconcile common architecture",
-          "description": "Integrate planning refinements through current ownership before any new component changes."
+          "title": "Mystra · Test the brief with readers",
+          "description": "Ask independent readers to identify the revised claim, uncertainty and next action. Keep analyst acceptance separate from synthetic checks."
         }
       ],
       "blockers": [
         "Automated research remains paused. Offline checks leave that decision unchanged.",
+        "The main backlog still has a circular dependency between CM-047 and CM-055. The proposed fix remains on a development branch.",
         "Independent negative-case evaluation, semantic group review and net end-to-end savings remain unvalidated.",
         "Later operational evaluation and approval gates remain open.",
         "Hosted validation, reader acceptance and distribution remain open.",
@@ -1924,12 +1944,12 @@
           "url": "https://github.com/Arkthos/CaseMate/blob/e2f1c24a5244c569c1f681f86c1ca71c22786d47/docs/experiments/cm067/ROADMAP.md"
         },
         {
-          "label": "Editorial integration",
-          "url": "https://github.com/Arkthos/CaseMate/blob/f18f79a2d6efbdef8de002307162490c8dbaf06b/docs/engineering/cycles/ENG-20261222-mystra-editorial-integration.json"
+          "label": "Development roadmap",
+          "url": "https://github.com/Arkthos/CaseMate/blob/d8b9a8b3b655a06c3e4e4467b13c66905b167c72/docs/ROADMAP.md"
         },
         {
-          "label": "Editorial roadmap",
-          "url": "https://github.com/Arkthos/CaseMate/blob/f18f79a2d6efbdef8de002307162490c8dbaf06b/docs/ROADMAP.md"
+          "label": "Fictional case exercise",
+          "url": "https://github.com/Arkthos/CaseMate/blob/d8b9a8b3b655a06c3e4e4467b13c66905b167c72/experiments/cm006/README.md"
         },
         {
           "label": "M06 review comparison and recovery draft",
@@ -1948,16 +1968,16 @@
       "subtitle": "Acropolis component (planned) · hypothesis generation",
       "role": "Applied intelligence component",
       "parent_id": "casemate",
-      "operating_status": "Package prepared",
+      "operating_status": "Offline build verification pending",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "The offline package is prepared and awaits delivery and verification.",
+      "headline": "C058 adds source citations for review. The new build needs its own checks and includes four required offline guides in its specification.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "The roadmap counts ten formal milestones. Eight preparation packages, eight handoff criteria and thirteen implementation work packages are tracked separately. Package preparation does not change their recorded status.",
-      "source_revision": "5ef7531715b3959dfffe65796bc5539e0f6e8d89",
-      "source_url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/implementation/WORK_PACKAGES.json",
+      "source_revision": "616a148a69da7c84fccc0b3c59a56b5c11a5d6c1",
+      "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/implementation/WORK_PACKAGES.json",
       "stages": [
         {
           "id": "R00",
@@ -2040,7 +2060,7 @@
               "title": "Architecture and preparation milestone",
               "status": "not_started",
               "recorded_status": "proposed",
-              "summary": "The offline package is prepared. Delivery and verification remain pending. Formal handoff criteria are tracked separately.",
+              "summary": "A new development build requires verification against its own source. Earlier package preparation does not establish delivery or formal handoff acceptance.",
               "depends_on": [
                 "R01-milestone",
                 "R02-milestone",
@@ -2435,6 +2455,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-23",
+          "title": "Citations added to the review exercise",
+          "description": "A citation ties a fictional decision to a specific source and its uncertainty. Nine altered examples were rejected. Reader judgment and formal acceptance remain open."
+        },
+        {
           "date": "2026-12-22",
           "title": "Offline package prepared",
           "description": "Delivery and verification remain pending. All ten formal milestones retain their prior status."
@@ -2467,17 +2492,25 @@
       ],
       "next": [
         {
-          "title": "Deliver and verify the offline package",
-          "description": "Record delivery and confirm that the recipient can verify the package."
+          "title": "Verify the new build",
+          "description": "Check all four guides, their internal links, the test results and recovery from a clean extraction. Keep prior versions separate."
+        },
+        {
+          "title": "Compare how readers assess evidence",
+          "description": "Use the same fictional cases in both views. Record unsupported assumptions about independent evidence and coverage, abstentions and timeouts."
         }
       ],
       "blockers": [
-        "Delivery and recipient verification remain outstanding."
+        "Independent confirmation of the new build and reader results are pending. Delivery and receiving-environment verification remain open."
       ],
       "supplemental_sources": [
         {
-          "label": "Offline preparation branch",
-          "url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/SNAPSHOT.md"
+          "label": "Offline preparation",
+          "url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/SNAPSHOT.md"
+        },
+        {
+          "label": "Reader comparison",
+          "url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/READER_COMPARISON.md"
         }
       ]
     }
