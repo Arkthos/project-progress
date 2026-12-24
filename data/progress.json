@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T23:58:19Z",
+  "updated_at": "2026-12-24T00:19:25Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -1828,7 +1828,7 @@
                 "CM-067"
               ],
               "summary": "The draft distinguishes a withdrawn claim from a confirmation, links the revision and preserves the review queue. Independent reader review remains open.",
-              "source_url": "https://github.com/Arkthos/CaseMate/blob/d8b9a8b3b655a06c3e4e4467b13c66905b167c72/docs/MYSTRA_EDITORIAL_BRIEF.md"
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/9b649b09368b07cf3a693aad98ef1386e4a268ab/docs/MYSTRA_EDITORIAL_BRIEF.md"
             },
             {
               "id": "CM-070",
@@ -1841,7 +1841,7 @@
                 "CM-003",
                 "CM-005"
               ],
-              "summary": "The development revision adds source citations. A new offline build needs verification. Formal milestone counts are in the Vecna view.",
+              "summary": "The offline build passed its local checks, including all four guides. Independent review is pending. Formal milestones remain separate.",
               "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/ROADMAP.md"
             }
           ]
@@ -1945,11 +1945,11 @@
         },
         {
           "label": "Development roadmap",
-          "url": "https://github.com/Arkthos/CaseMate/blob/d8b9a8b3b655a06c3e4e4467b13c66905b167c72/docs/ROADMAP.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/9b649b09368b07cf3a693aad98ef1386e4a268ab/docs/ROADMAP.md"
         },
         {
           "label": "Fictional case exercise",
-          "url": "https://github.com/Arkthos/CaseMate/blob/d8b9a8b3b655a06c3e4e4467b13c66905b167c72/experiments/cm006/README.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/9b649b09368b07cf3a693aad98ef1386e4a268ab/experiments/cm006/README.md"
         },
         {
           "label": "M06 review comparison and recovery draft",
@@ -1968,10 +1968,10 @@
       "subtitle": "Acropolis component (planned) · hypothesis generation",
       "role": "Applied intelligence component",
       "parent_id": "casemate",
-      "operating_status": "Offline build verification pending",
+      "operating_status": "Independent package review pending",
       "unit": "milestones",
       "count_note": "Formal milestone acceptance only · preparation and handoff substeps shown separately",
-      "headline": "C058 adds source citations. Its offline build calls for four guides and requires independent verification.",
+      "headline": "The C058 development package passed its local checks with all four guides included. Independent review remains open.",
       "description": "Vecna transforms a fragmented corpus of observations into evidence-grounded investigative hypotheses and useful leads. It emphasizes semantic warrants, competing explanations, scoped revision and nonexclusive context. It generates hypotheses rather than performing investigations.",
       "relationship": "Vecna is intended to become a specialized component of Acropolis within the CaseMate ecosystem. Its current development progress is tracked here until transfer to Acropolis. Mystra and Vecna have complementary intelligence and hypothesis-generation responsibilities; integration remains subject to existing contracts and approval.",
       "scope": "The roadmap counts ten formal milestones. Eight preparation packages, eight handoff criteria and thirteen implementation work packages are tracked separately. Package preparation does not change their recorded status.",
@@ -2053,14 +2053,14 @@
           "id": "R04",
           "title": "Architecture and preparation",
           "status": "in_progress",
-          "scope": "The earlier C055 package was prepared. The new C058 build needs separate verification. Delivery and formal handoff remain open.",
+          "scope": "C058 passed local build checks. Independent package review, delivery and formal handoff remain separate.",
           "packages": [
             {
               "id": "R04-milestone",
               "title": "Architecture and preparation milestone",
               "status": "not_started",
               "recorded_status": "proposed",
-              "summary": "A new development build requires verification against its own source. Earlier package preparation does not establish delivery or formal handoff acceptance.",
+              "summary": "The local report covers the existing C058 build, its four guides and eight references. Independent review remains pending.",
               "depends_on": [
                 "R01-milestone",
                 "R02-milestone",
@@ -2456,6 +2456,11 @@
       "events": [
         {
           "date": "2026-12-23",
+          "title": "Offline package and four guides verified locally",
+          "description": "The build report recorded passing smoke checks, 87 Python tests and 67 Node tests. No delivery or formal milestone acceptance was recorded by this run."
+        },
+        {
+          "date": "2026-12-23",
           "title": "Citations added to the review exercise",
           "description": "A citation ties a fictional decision to a specific source and its uncertainty. Nine altered examples were rejected. Reader judgment and formal acceptance remain open."
         },
@@ -2492,8 +2497,8 @@
       ],
       "next": [
         {
-          "title": "Verify the new build",
-          "description": "Check all four guides, their internal links, the test results and recovery from a clean extraction. Keep prior versions separate."
+          "title": "Review the existing package independently",
+          "description": "Have a second reviewer check the inventory, offline instructions, links, recovery and test results against the exact version already built."
         },
         {
           "title": "Compare how readers assess evidence",
@@ -2501,7 +2506,7 @@
         }
       ],
       "blockers": [
-        "Independent confirmation of the new build and reader results are pending. Delivery and receiving-environment verification remain open."
+        "Independent package review and the reader study are pending. Delivery and receiving-environment verification remain open."
       ],
       "supplemental_sources": [
         {
@@ -2511,6 +2516,10 @@
         {
           "label": "Reader comparison",
           "url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/READER_COMPARISON.md"
+        },
+        {
+          "label": "Development status",
+          "url": "https://github.com/Arkthos/CaseMate/blob/9b649b09368b07cf3a693aad98ef1386e4a268ab/docs/PROJECT_STATUS.md"
         }
       ]
     }

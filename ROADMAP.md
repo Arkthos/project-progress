@@ -12,7 +12,7 @@
 | SparkForge | The integration backlog has 50 packages. Two remain active and 22 have scoped completion. | Compare the saved attempt with a restarted review. Track recovery separately from example results. |
 | CaseMate | Main has 66 items. Fictional case exercises and two unmerged drafts add no completions. | Resolve the evidence requirements for case exceptions and check the upstream CM-047 and CM-055 dependency warning. |
 | Mystra within CaseMate | Nine intake milestones use the offline producer. The editorial draft has a separate source. | Ask readers to trace a correction to the source. Report intake, candidate review and the brief separately. |
-| Vecna | Ten milestones with 29 nested items. The CaseMate draft links to this same roadmap. | Verify the build and four guides independently. Keep delivery, human review and implementation as distinct decisions. |
+| Vecna | Ten milestones with 29 nested items. The CaseMate draft links to this same roadmap. | Local checks passed. A second reviewer checks the existing build and all four guides. Keep delivery, human review and implementation as distinct decisions. |
 
 ## Work in order
 
