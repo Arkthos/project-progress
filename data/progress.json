@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T03:58:21Z",
+  "updated_at": "2026-12-25T04:00:30Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -150,6 +150,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-24",
+          "title": "Portfolio work now follows milestone reviews",
+          "description": "The coordination branch records a shift from hourly runs to milestone-based work. The v1.0 methodology release and its independently evaluated S1 T1 pilot retain their previous scope."
+        },
+        {
           "date": "2026-12-23",
           "title": "Portfolio coordination recorded a development handoff",
           "description": "A separate coordination branch recorded the verified SparkForge recovery change and its next offline comparison. The methodology release and its S1 T1 pilot scope are unchanged."
@@ -234,7 +239,7 @@
         },
         {
           "label": "Separate engineering coordination checkpoint",
-          "url": "https://github.com/Arkthos/CodexArcanum/blob/1409104165857a79f0cad90401a734c8f414d67c/exchange/hourly/000009.json"
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/da11f30747f0721a8ad5c048dbc4c34fc0350dd0/exchange/hourly/000035.json"
         }
       ]
     },
@@ -246,12 +251,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "After a restart, the offline router rejected an older retest receipt even when the candidate content was identical. WP-135 and WP-140 remain in progress.",
+      "headline": "The coder now rejects proposals whose implementation cannot run. Six specialist agents were assessed for possible reuse. WP-135 and WP-140 remain open.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
-      "scope": "The integration branch builds on PR #1 and remains separate from main. Of 50 packages across nine stages, 22 are complete at their stated scope and two are in progress.",
-      "source_revision": "a4071423f87e707441834c65bd36e10022d5adb0",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/a4071423f87e707441834c65bd36e10022d5adb0/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/a4071423f87e707441834c65bd36e10022d5adb0/docs/IMPLEMENTATION_BACKLOG.csv",
+      "scope": "The unmerged development branch continues the PR #1 work. Across nine stages, 22 of 50 packages are complete within scope and two are in progress.",
+      "source_revision": "6746ebe11043c39fff14ab85dcf2be73a5c1db78",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/6746ebe11043c39fff14ab85dcf2be73a5c1db78/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/6746ebe11043c39fff14ab85dcf2be73a5c1db78/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -463,7 +468,7 @@
               "id": "WP-135",
               "title": "Implement independent intent-control checkpoints",
               "status": "in_progress",
-              "summary": "The offline reader recovered both sets of 19 observations and rejected a result from an earlier generation. Independent review and intended-host acceptance remain open.",
+              "summary": "The offline comparison preserved the review stage and rejected a passing receipt from a different repair. A late success after cancellation left the fictional task on hold with one charge and unknown usage. Independent acceptance remains open.",
               "depends_on": [
                 "WP-134",
                 "WP-115",
@@ -482,7 +487,7 @@
               "id": "WP-140",
               "title": "Implement scoped coder agent execution",
               "status": "in_progress",
-              "summary": "The fictional retest retained six regressions from a proposed correction. Replaying a completed receipt preserved a single charge. Full coding acceptance remains open.",
+              "summary": "The coder rejects the tested proposals before writing when only placeholder code is reachable. Four failing cases were corrected. The complete regression and intended-host checks remain open.",
               "depends_on": [
                 "WP-134",
                 "WP-124",
@@ -821,6 +826,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-24",
+          "title": "Coder rejects unreachable implementations before writing",
+          "description": "Four negative cases exposed the defect. Three corrected test methods and twelve neighboring methods passed. Two previously unfinished methods passed separately on the predecessor. The original 118-method run remains incomplete, with 16 methods still unstarted after recovery."
+        },
+        {
           "date": "2026-12-23",
           "title": "Retest recovery distinguishes identical content across attempts",
           "description": "An older result initially passed as current. After correction, 134 focused tests passed on each of two Python versions. A separate preview run recorded seven fixture errors inside a Git checkout and eleven passes outside it. The earlier combined failure remains on record."
@@ -893,15 +903,16 @@
       ],
       "next": [
         {
-          "title": "Check cancellation after a fictional dispatch",
-          "description": "Present a late successful receipt after cancellation. Compare an uncancelled task and verify that the stopped task stays closed with one charge and unknown usage."
+          "title": "Recover the remaining regression cases",
+          "description": "Check the 16 outstanding methods in small groups, then complete the full regression with its required dependencies."
         },
         {
-          "title": "Complete review and repair prerequisites",
-          "description": "Finish intent checks and scoped coding before enabling independent review or automated repair."
+          "title": "Review specialist reuse",
+          "description": "Compare the six candidate agents with existing role requirements, tool permissions and license terms before selecting an adapter."
         }
       ],
       "blockers": [
+        "The full suite requires its pinned dependencies. Review, repair and intended-host acceptance remain open.",
         "F1’s remaining execution steps and package-level acceptance are open. The December 13 run remains recorded as failed on its earlier candidate.",
         "The historical source-stability failure was reproduced under bounded conditions. Its original physical cause remains unknown.",
         "Installed-host, environment and release qualification remain open."
@@ -909,6 +920,10 @@
       "role": "Engineering application",
       "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory.",
       "supplemental_sources": [
+        {
+          "label": "Development checkpoint",
+          "url": "https://github.com/Arkthos/SparkForge/blob/6746ebe11043c39fff14ab85dcf2be73a5c1db78/docs/development/SESSION_CHECKPOINT.md"
+        },
         {
           "label": "Restart and generation checks",
           "url": "https://github.com/Arkthos/SparkForge/blob/a4071423f87e707441834c65bd36e10022d5adb0/docs/engineering/cycles/ENG-20261223-router-retest-generation.json"
@@ -935,7 +950,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
-      "headline": "Mystra’s unmerged editorial draft now shows which source revision changed and why. Independent reader review remains open.",
+      "headline": "Mystra’s offline producer now recovers from an interrupted export on Linux. CaseMate’s separate interface draft identifies the evidence still needed for platform decisions.",
       "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence. Acropolis contains the investigation, knowledge and improvement components, together with Aureon, and is the intended home of Vecna. Human analysts retain control of decisions.",
       "scope": "The main backlog has 66 packages and 18 scoped completions. Two additional work items remain outside main. CM-067 tracks nine milestones separately. These counts cover the repository only.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1721,7 +1736,7 @@
               "id": "CM-067",
               "title": "DEX-feasibility-first autonomous early intake V2",
               "status": "in_progress",
-              "summary": "Four milestones have scoped completions. M05 and M06 remain in progress on the offline draft. C024 checked native producer exports for reviewed, no-useful and budget-held inputs. Independent labels and semantic equivalence remain open.",
+              "summary": "Four milestones have scoped completions. M05 and M06 remain active. Cycle C025 recovered a complete budget-held export after interruption on Linux. Independent labels, semantic equivalence and Windows validation remain open.",
               "recorded_status": "partial",
               "depends_on": [
                 "CM-061"
@@ -1849,6 +1864,16 @@
       ],
       "events": [
         {
+          "date": "2026-12-24",
+          "title": "CaseMate mapped evidence needed for interface review",
+          "description": "The separate CM-001 draft maps each unassessed interface to a proposed owner and check. Ten fixture methods passed on each of two Python versions. Platform evidence and CM-002 decisions remain open."
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Interrupted export recovered on the offline producer branch",
+          "description": "The original failure left a partial file. After correction, a retry produced the expected complete budget-held export and a duplicate preserved it. On Linux, 101 native methods retained the 100 baseline outcomes on each of two Python versions. Acquisition remained paused."
+        },
+        {
           "date": "2026-12-23",
           "title": "Editorial corrections now identify the changed source",
           "description": "HTML and Markdown showed the correct explanation and revision in all 24 fixture comparisons. Across ten focused modules, 142 tests passed on each of two Python versions. A separate unmerged CM-006 pilot checked fictional cases. Main backlog counts are unchanged."
@@ -1916,6 +1941,10 @@
       ],
       "next": [
         {
+          "title": "Verify interrupted exports on Windows",
+          "description": "Check recovery independently on a supported filesystem and trace the two remaining historical export differences."
+        },
+        {
           "title": "M05 · Independent balanced evaluation",
           "description": "Obtain independently reviewed labels and holdout evidence; fixture agreement is not semantic accuracy."
         },
@@ -1944,7 +1973,7 @@
       "supplemental_sources": [
         {
           "label": "Mystra offline draft",
-          "url": "https://github.com/Arkthos/CaseMate/blob/e2f1c24a5244c569c1f681f86c1ca71c22786d47/docs/experiments/cm067/ROADMAP.md"
+          "url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/ROADMAP.md"
         },
         {
           "label": "Editorial integration",
@@ -1965,6 +1994,14 @@
         {
           "label": "Editorial and fictional case validation",
           "url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/VALIDATION_HISTORY.md"
+        },
+        {
+          "label": "Offline export recovery",
+          "url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/cycles/CM067-C025.json"
+        },
+        {
+          "label": "Unmerged interface evidence plan",
+          "url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
         }
       ]
     },
