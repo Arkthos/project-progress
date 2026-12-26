@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T04:00:30Z",
+  "updated_at": "2026-12-26T03:57:31Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -239,7 +239,7 @@
         },
         {
           "label": "Separate engineering coordination checkpoint",
-          "url": "https://github.com/Arkthos/CodexArcanum/blob/da11f30747f0721a8ad5c048dbc4c34fc0350dd0/exchange/hourly/000035.json"
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/90ab06ee0aa4f2c13ee5a7dc6a986832416a1ebf/exchange/hourly/000037.json"
         }
       ]
     },
@@ -251,12 +251,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "The coder now rejects proposals whose implementation cannot run. Six specialist agents were assessed for possible reuse. WP-135 and WP-140 remain open.",
+      "headline": "SparkForge can now check whether specialist evidence belongs to the selected task and stage. Three more regression cases passed in a separate recovery run.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
       "scope": "The unmerged development branch continues the PR #1 work. Across nine stages, 22 of 50 packages are complete within scope and two are in progress.",
-      "source_revision": "6746ebe11043c39fff14ab85dcf2be73a5c1db78",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/6746ebe11043c39fff14ab85dcf2be73a5c1db78/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/6746ebe11043c39fff14ab85dcf2be73a5c1db78/docs/IMPLEMENTATION_BACKLOG.csv",
+      "source_revision": "4c1c2611571580c90c72e4b744192686f829953c",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -468,7 +468,7 @@
               "id": "WP-135",
               "title": "Implement independent intent-control checkpoints",
               "status": "in_progress",
-              "summary": "The offline comparison preserved the review stage and rejected a passing receipt from a different repair. A late success after cancellation left the fictional task on hold with one charge and unknown usage. Independent acceptance remains open.",
+              "summary": "The offline comparison preserved the review stage and rejected a passing receipt from a different repair. A late success after cancellation left the fictional task on hold with one charge and unknown usage. Independent acceptance remains open. Three previously unstarted C1 cases passed on the predecessor revision.",
               "depends_on": [
                 "WP-134",
                 "WP-115",
@@ -487,7 +487,7 @@
               "id": "WP-140",
               "title": "Implement scoped coder agent execution",
               "status": "in_progress",
-              "summary": "The coder rejects the tested proposals before writing when only placeholder code is reachable. Four failing cases were corrected. The complete regression and intended-host checks remain open.",
+              "summary": "The coder rejects the tested proposals before writing when only placeholder code is reachable. Four failing cases were corrected. The complete regression and intended-host checks remain open. Three previously unstarted C1 cases passed on the predecessor revision.",
               "depends_on": [
                 "WP-134",
                 "WP-124",
@@ -518,7 +518,7 @@
               "id": "WP-143",
               "title": "Implement independent quality and security review",
               "status": "not_started",
-              "summary": "PR #1 lists this package as planned. Separate, unmerged PR #13 records 128 focused checks passing for reviewer checkpoints, in-memory recovery and related controls. Durable recovery and runtime acceptance remain open.",
+              "summary": "A preparatory validator checks evidence for six specialist and stage combinations. Independent review integration still awaits its prerequisites.",
               "depends_on": [
                 "WP-135",
                 "WP-142"
@@ -826,6 +826,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-25",
+          "title": "Specialist evidence checks passed after independent review",
+          "description": "Review found three gaps involving tool versions, check effects and start evidence. After correction, 12 new and 32 existing methods passed. Three regression methods passed separately on the predecessor. The original 118-method run remains incomplete."
+        },
+        {
           "date": "2026-12-24",
           "title": "Coder rejects unreachable implementations before writing",
           "description": "Four negative cases exposed the defect. Three corrected test methods and twelve neighboring methods passed. Two previously unfinished methods passed separately on the predecessor. The original 118-method run remains incomplete, with 16 methods still unstarted after recovery."
@@ -903,12 +908,12 @@
       ],
       "next": [
         {
-          "title": "Recover the remaining regression cases",
-          "description": "Check the 16 outstanding methods in small groups, then complete the full regression with its required dependencies."
+          "title": "Continue regression recovery",
+          "description": "Check restart behavior and receipt integrity next. Thirteen original methods remain outside cumulative recovery. One of those already passed in a separate check."
         },
         {
-          "title": "Review specialist reuse",
-          "description": "Compare the six candidate agents with existing role requirements, tool permissions and license terms before selecting an adapter."
+          "title": "Connect specialist evidence to existing review records",
+          "description": "Compare the validator with existing check and verdict records before integrating specialist reviews. Full-suite and intended-host qualification remain open."
         }
       ],
       "blockers": [
@@ -921,8 +926,12 @@
       "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory.",
       "supplemental_sources": [
         {
+          "label": "Specialist evidence contract",
+          "url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/development/SPECIALIST_EVIDENCE_CONTRACT.md"
+        },
+        {
           "label": "Development checkpoint",
-          "url": "https://github.com/Arkthos/SparkForge/blob/6746ebe11043c39fff14ab85dcf2be73a5c1db78/docs/development/SESSION_CHECKPOINT.md"
+          "url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/development/SESSION_CHECKPOINT.md"
         },
         {
           "label": "Restart and generation checks",
