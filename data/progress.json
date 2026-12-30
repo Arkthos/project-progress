@@ -125,6 +125,22 @@
               "depends_on": [
                 "D3",
                 "D4"
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "d5-pilot",
+                  "title": "Independent S1 T1 pilot",
+                  "status": "verified",
+                  "detail": "All 12 paired histories met the scoped judgment criterion.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/continuity/state.json"
+                },
+                {
+                  "id": "d5-other",
+                  "title": "Other proposed comparisons",
+                  "status": "not_run",
+                  "detail": "Twelve maintenance comparison proposals remain optional and unevaluated; these are outside the accepted pilot.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/continuity/CA-C043.md"
+                }
               ]
             }
           ]
@@ -143,6 +159,22 @@
               "summary": "The owner accepted the bounded Mystra change, its reversal and local checks, then approved publication of C038. CaseMate integration remains separately held.",
               "depends_on": [
                 "D5"
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "d6-release",
+                  "title": "Bounded methodology release",
+                  "status": "verified",
+                  "detail": "Owner approved C038 after reversible offline adoption and local checks.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/caff726ce95da8142ed815063622256e6bc66050/continuity/CA-C037-P06.md"
+                },
+                {
+                  "id": "d6-downstream",
+                  "title": "Downstream adoption",
+                  "status": "open",
+                  "detail": "Receiving projects must verify integration and acceptance separately.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/caff726ce95da8142ed815063622256e6bc66050/adoption/PROGRAM.md"
+                }
               ]
             }
           ]
@@ -240,6 +272,221 @@
         {
           "label": "Separate engineering coordination checkpoint",
           "url": "https://github.com/Arkthos/CodexArcanum/blob/90ab06ee0aa4f2c13ee5a7dc6a986832416a1ebf/exchange/hourly/000037.json"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "done": 6,
+          "total": 7,
+          "new_events": null,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-14",
+          "done": 6,
+          "total": 7,
+          "new_events": 2,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-14",
+              "title": "C038 selected for release review"
+            },
+            {
+              "date": "2026-12-14",
+              "title": "Windows structural checks passed on C037"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "done": 7,
+          "total": 7,
+          "new_events": 2,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-15",
+              "title": "CodexArcanum v1.0 published"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Test inventory verified on a maintenance branch"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-17",
+          "done": 7,
+          "total": 7,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-17",
+              "title": "Offline handoff target clarified"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "done": 7,
+          "total": 7,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-18",
+              "title": "Handoff rehearsal distinguished restore from rebuild"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-20",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-21",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-22",
+          "done": 7,
+          "total": 7,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-22",
+              "title": "Maintenance changes reached the main branch"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "done": 7,
+          "total": 7,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-23",
+              "title": "Portfolio coordination recorded a development handoff"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "done": 7,
+          "total": 7,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-24",
+              "title": "Portfolio work now follows milestone reviews"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-26",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-27",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-28",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-29",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        }
+      ],
+      "evidence": [
+        {
+          "id": "ca-s1-judgments",
+          "label": "S1 T1 judgment agreement",
+          "result": "279 / 279 per arm",
+          "scope": "Independent paired pilot across 12 histories; other studies remain unevaluated.",
+          "date": "2026-12-15",
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/continuity/state.json"
+        },
+        {
+          "id": "ca-s1-resolution",
+          "label": "Full claim resolutions",
+          "result": "150 vs 236",
+          "scope": "Incremental revision versus full replay in that same S1 T1 pilot.",
+          "date": "2026-12-15",
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/continuity/state.json"
+        },
+        {
+          "id": "ca-maintenance",
+          "label": "Maintenance checks",
+          "result": "67 passed",
+          "scope": "Linux public test inventory on the maintenance revision; v1.0 scope unchanged.",
+          "date": "2026-12-22",
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/a4d592ac39a6b17b97bd1154635d37b94abef137/continuity/CA-C043.md"
+        },
+        {
+          "id": "ca-release",
+          "label": "Release deliverables",
+          "result": "6 / 6 accepted",
+          "scope": "Approved v1.0 scope; downstream integration requires separate acceptance.",
+          "date": "2026-12-15",
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/caff726ce95da8142ed815063622256e6bc66050/continuity/CA-C037-P06.md"
         }
       ]
     },
@@ -473,6 +720,36 @@
                 "WP-134",
                 "WP-115",
                 "WP-122"
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "wp135-native",
+                  "title": "Native review evidence bound to original request and receipt",
+                  "status": "verified",
+                  "detail": "Scoped local evidence rejects stale and mismatched sources; no new reviewer authority.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                },
+                {
+                  "id": "wp135-specialist",
+                  "title": "Planned specialist check identity",
+                  "status": "open",
+                  "detail": "Resolve the remaining ambiguity in identifying planned checks.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                },
+                {
+                  "id": "wp135-repair",
+                  "title": "Changed-candidate review and repair",
+                  "status": "open",
+                  "detail": "Integrated review and repair after candidate changes remain incomplete.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                },
+                {
+                  "id": "wp135-regression",
+                  "title": "Full pinned suite",
+                  "status": "blocked",
+                  "detail": "Original interrupted and failed outcomes retained; full pinned dependencies unavailable.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                }
               ]
             }
           ]
@@ -492,6 +769,43 @@
                 "WP-134",
                 "WP-124",
                 "WP-126"
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "wp140-reachability",
+                  "title": "Reject unreachable coding proposals before writing",
+                  "status": "verified",
+                  "detail": "Corrected local fixture cases protect the tested admission boundary.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                },
+                {
+                  "id": "wp140-start",
+                  "title": "Failed or cancelled start remains held",
+                  "status": "verified",
+                  "detail": "Separate original regression recovery retained the startup-token denial and uncertainty.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                },
+                {
+                  "id": "wp140-report",
+                  "title": "Outstanding original report-control method",
+                  "status": "open",
+                  "detail": "Latest review had a claim to run the test; no terminal result recorded.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                },
+                {
+                  "id": "wp140-integration",
+                  "title": "New-component integration",
+                  "status": "open",
+                  "detail": "Actual new-component integration and complete workflow acceptance remain open.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                },
+                {
+                  "id": "wp140-host",
+                  "title": "Intended-host qualification",
+                  "status": "open",
+                  "detail": "Local fixtures cannot establish installed-host acceptance.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                }
               ]
             },
             {
@@ -522,6 +836,29 @@
               "depends_on": [
                 "WP-135",
                 "WP-142"
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "wp143-performance",
+                  "title": "Finite performance fixture observations",
+                  "status": "verified",
+                  "detail": "Test-only local finite measurements with separately reviewed negative controls.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/engineering/cycles/ENG-20261229-finite-specialist-fixture-observations.json"
+                },
+                {
+                  "id": "wp143-security",
+                  "title": "Workspace-security fixture observations",
+                  "status": "verified",
+                  "detail": "Five selected parent cases and seven unique subtests; no general security or sandbox claim.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/engineering/cycles/ENG-20261229-finite-specialist-fixture-observations.json"
+                },
+                {
+                  "id": "wp143-review",
+                  "title": "Specialist activation and review integration",
+                  "status": "open",
+                  "detail": "Actual role activation and qualified domain reporting remain open; package not started.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                }
               ]
             },
             {
@@ -962,6 +1299,222 @@
           "label": "Combined development outcome",
           "url": "https://github.com/Arkthos/SparkForge/blob/d220267a2810f30f2ee621934fcabbd237c3c0bf/docs/engineering/cycles/ENG-20261216-combined-development-outcome.json"
         }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "done": 22,
+          "total": 50,
+          "new_events": null,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-14",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-15",
+          "done": 22,
+          "total": 50,
+          "new_events": 2,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-15",
+              "title": "Combined development validation launched"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Focused fixture and planner corrections verified"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-16",
+              "title": "Combined Windows development regression passed"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-18",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-18",
+              "title": "Offline router preview exercised on fixtures"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-20",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-21",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-22",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-22",
+              "title": "Router preview and review example integrated"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-23",
+              "title": "Retest recovery distinguishes identical content across attempts"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-24",
+              "title": "Coder rejects unreachable implementations before writing"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-25",
+              "title": "Specialist evidence checks passed after independent review"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-27",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-28",
+          "done": 22,
+          "total": 50,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-29",
+          "done": 22,
+          "total": 50,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-29",
+              "title": "Local specialist fixtures passed 112 combined checks"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "id": "sf-specialist",
+          "label": "Combined specialist fixtures",
+          "result": "112 / 112 passed",
+          "scope": "Local performance and workspace-security fixtures; independently reproduced component checks. Product specialist admission and host qualification remain open.",
+          "date": "2026-12-29",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/engineering/cycles/ENG-20261229-finite-specialist-fixture-observations.json"
+        },
+        {
+          "id": "sf-recovery",
+          "label": "Original regression recovery",
+          "result": "56 / 58 recovered",
+          "scope": "Separately recovered originally unstarted methods; one additional method passed separately, and one still lacks a terminal result.",
+          "date": "2026-12-29",
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+        },
+        {
+          "id": "sf-original-run",
+          "label": "Original regression outcome",
+          "result": "59 passed · 1 interrupted",
+          "scope": "Original 118-method execution also had 58 unstarted. Later isolated recovery does not erase that outcome.",
+          "date": "2026-12-29",
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+        },
+        {
+          "id": "sf-combined",
+          "label": "Earlier combined development",
+          "result": "1,604 passed · 1 skipped",
+          "scope": "December 16 combined Windows development candidate only; separate from the current branch and release qualification.",
+          "date": "2026-12-16",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/d220267a2810f30f2ee621934fcabbd237c3c0bf/docs/engineering/cycles/ENG-20261216-combined-development-outcome.json"
+        }
       ]
     },
     {
@@ -991,7 +1544,23 @@
               "status": "not_started",
               "summary": "Proposed work awaiting implementation and acceptance evidence.",
               "recorded_status": "proposed",
-              "depends_on": []
+              "depends_on": [],
+              "acceptance_checks": [
+                {
+                  "id": "cm001-plan",
+                  "title": "Unmerged evidence mapping",
+                  "status": "verified",
+                  "detail": "Fixture checks verified coverage of unassessed interfaces and retained their unassessed status.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
+                },
+                {
+                  "id": "cm001-platform",
+                  "title": "Actual platform evidence",
+                  "status": "open",
+                  "detail": "Owner confirmation, interface records and architecture decisions remain pending.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
+                }
+              ]
             },
             {
               "id": "CM-002",
@@ -1844,6 +2413,43 @@
                   ],
                   "recorded_status": "blocked"
                 }
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "cm067-linux",
+                  "title": "Interrupted native export recovery",
+                  "status": "verified",
+                  "detail": "Linux interruption, retry and duplicate fixtures verified; preserve the baseline failure.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/cycles/CM067-C025.json"
+                },
+                {
+                  "id": "cm067-windows",
+                  "title": "Independent Windows recovery",
+                  "status": "open",
+                  "detail": "Supported Windows filesystem verification and two historical export differences remain open.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/cycles/CM067-C025.json"
+                },
+                {
+                  "id": "cm067-m05",
+                  "title": "M05 independent labels and holdout",
+                  "status": "open",
+                  "detail": "Fixture agreement is insufficient for semantic evaluation.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/ROADMAP.md"
+                },
+                {
+                  "id": "cm067-m06",
+                  "title": "M06 behavior-family equivalence",
+                  "status": "open",
+                  "detail": "Review retained source evidence and semantic grouping.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/9d441853e55ccc1e307a0ddc1669bedb128ba2a6/docs/experiments/cm067/MA_W2.md"
+                },
+                {
+                  "id": "cm067-e2e",
+                  "title": "M07–M09 operational gates",
+                  "status": "blocked",
+                  "detail": "Opt-in integration, measured evaluation and operational acceptance are outstanding; acquisition paused.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/ROADMAP.md"
+                }
               ]
             }
           ]
@@ -1865,7 +2471,30 @@
                 "CM-067"
               ],
               "summary": "Both offline formats distinguished a correction, an unchanged copy and a return to prior wording in fixture comparisons. The producer replay, browser checks and independent reader evaluation remain open.",
-              "source_url": "https://github.com/Arkthos/CaseMate/blob/f18f79a2d6efbdef8de002307162490c8dbaf06b/docs/MYSTRA_EDITORIAL_BRIEF.md"
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/f18f79a2d6efbdef8de002307162490c8dbaf06b/docs/MYSTRA_EDITORIAL_BRIEF.md",
+              "acceptance_checks": [
+                {
+                  "id": "cm069-formats",
+                  "title": "Correction and revision fixture comparisons",
+                  "status": "verified",
+                  "detail": "HTML and Markdown distinguish changed, unchanged and restored versions in offline fixtures.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/VALIDATION_HISTORY.md"
+                },
+                {
+                  "id": "cm069-replay",
+                  "title": "Producer replay",
+                  "status": "open",
+                  "detail": "Reconcile the ten original decisions and historical export differences.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/ROADMAP.md"
+                },
+                {
+                  "id": "cm069-reader",
+                  "title": "Independent reader and distribution acceptance",
+                  "status": "open",
+                  "detail": "Reader understanding, hosted validation and distribution remain open.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/ROADMAP.md"
+                }
+              ]
             },
             {
               "id": "CM-070",
@@ -1879,7 +2508,23 @@
                 "CM-005"
               ],
               "summary": "The owner confirmed the C058 package ready and closed packaging. The source-machine report remains partial. Delivery and formal acceptance are outstanding.",
-              "source_url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/ROADMAP.md"
+              "source_url": "https://github.com/Arkthos/CaseMate/blob/5ef7531715b3959dfffe65796bc5539e0f6e8d89/docs/experiments/vecna/ROADMAP.md",
+              "acceptance_checks": [
+                {
+                  "id": "cm070-package",
+                  "title": "C058 package ready",
+                  "status": "verified",
+                  "detail": "Owner confirmed packaging complete; independent source report remains partial.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/engineering/cycles/ENG-20261223-vecna-package-ready.json"
+                },
+                {
+                  "id": "cm070-delivery",
+                  "title": "Delivery and formal acceptance",
+                  "status": "open",
+                  "detail": "Transfer, attestation and receiving qualification remain open.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/engineering/cycles/ENG-20261223-vecna-package-ready.json"
+                }
+              ]
             }
           ]
         }
@@ -2024,6 +2669,203 @@
         {
           "label": "Unmerged interface evidence plan",
           "url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "done": 18,
+          "total": 66,
+          "new_events": null,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-14",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-15",
+          "done": 18,
+          "total": 66,
+          "new_events": 2,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-15",
+              "title": "Offline intake and editorial drafts exercised together"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "Receiving owner accepted bounded offline adoption"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-17",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-18",
+          "done": 18,
+          "total": 66,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-18",
+              "title": "Offline brief gained two-way evidence navigation"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-20",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-21",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-22",
+          "done": 18,
+          "total": 66,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-22",
+              "title": "Mystra combined source checks and offline navigation"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "done": 18,
+          "total": 66,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-23",
+              "title": "Editorial corrections now identify the changed source"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "done": 18,
+          "total": 66,
+          "new_events": 2,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-24",
+              "title": "CaseMate mapped evidence needed for interface review"
+            },
+            {
+              "date": "2026-12-24",
+              "title": "Interrupted export recovered on the offline producer branch"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-26",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-27",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-28",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-29",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        }
+      ],
+      "evidence": [
+        {
+          "id": "cm-mystra-recovery",
+          "label": "Offline export recovery",
+          "result": "101 methods per version",
+          "scope": "Linux synthetic native checks on Python 3.12 and 3.13; baseline failure retained. Windows and power-loss durability are unverified.",
+          "date": "2026-12-24",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/1dc7d8b5e18bc8321e05ed044cb07d6741b71c0f/docs/experiments/cm067/cycles/CM067-C025.json"
+        },
+        {
+          "id": "cm-editorial",
+          "label": "Focused editorial and native checks",
+          "result": "142 passed per version",
+          "scope": "Python 3.12 and 3.13; includes offline fixture comparisons. Reader acceptance, hosted validation and distribution remain open.",
+          "date": "2026-12-23",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/VALIDATION_HISTORY.md"
+        },
+        {
+          "id": "cm-interface",
+          "label": "Interface evidence plan",
+          "result": "10 passed per version",
+          "scope": "Unmerged plan fixtures on two Python versions; actual platform evidence and owner decisions remain open.",
+          "date": "2026-12-24",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
         }
       ]
     },
@@ -2290,6 +3132,43 @@
                   "recorded_status": "not_authorized_to_start",
                   "depends_on": [],
                   "summary": "Implementation not authorized."
+                }
+              ],
+              "acceptance_checks": [
+                {
+                  "id": "vecna-package-ready",
+                  "title": "C058 packaging closed",
+                  "status": "verified",
+                  "detail": "Owner confirmed package ready. Formal research and handoff are separate.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/engineering/cycles/ENG-20261223-vecna-package-ready.json"
+                },
+                {
+                  "id": "vecna-reader",
+                  "title": "Independent reader evidence",
+                  "status": "open",
+                  "detail": "Rehearse synthetic reader comparisons before independent labels and timing.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/SNAPSHOT.md"
+                },
+                {
+                  "id": "vecna-attest",
+                  "title": "Independent attestation and receiving verification",
+                  "status": "open",
+                  "detail": "Partial source-machine report and receiving qualification remain open.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/engineering/cycles/ENG-20261223-vecna-package-ready.json"
+                },
+                {
+                  "id": "vecna-handoff",
+                  "title": "H01–H08 handoff requirements",
+                  "status": "blocked",
+                  "detail": "All eight handoff criteria remain open; VWP-00 is unstarted.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/SNAPSHOT.md"
+                },
+                {
+                  "id": "vecna-original",
+                  "title": "T01–T22 formal acceptance",
+                  "status": "not_run",
+                  "detail": "All original acceptance tests remain unrun.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/SNAPSHOT.md"
                 }
               ]
             }
@@ -2573,6 +3452,203 @@
         {
           "label": "Owner packaging decision",
           "url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/engineering/cycles/ENG-20261223-vecna-package-ready.json"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "done": 0,
+          "total": 10,
+          "new_events": null,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-14",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-15",
+          "done": 0,
+          "total": 10,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-15",
+              "title": "Preparation checks exercised on disposable histories"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-17",
+          "done": 0,
+          "total": 10,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-17",
+              "title": "C052 checkpoint verified for plan recovery"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "done": 0,
+          "total": 10,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-18",
+              "title": "C055 recovered fictional review decisions offline"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-20",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-21",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-22",
+          "done": 0,
+          "total": 10,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-22",
+              "title": "Offline package prepared"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "done": 0,
+          "total": 10,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-23",
+              "title": "C058 packaging closed on owner confirmation"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-25",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-26",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-27",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-28",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-29",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        }
+      ],
+      "evidence": [
+        {
+          "id": "vecna-package",
+          "label": "C058 packaging",
+          "result": "Owner confirmed ready",
+          "scope": "Packaging closed; independent attestation, transfer and receiving acceptance remain outstanding.",
+          "date": "2026-12-23",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/0153917b1f4dc63cafdc011a63c48587737bc58f/docs/engineering/cycles/ENG-20261223-vecna-package-ready.json"
+        },
+        {
+          "id": "vecna-python",
+          "label": "Linux Python tests",
+          "result": "87 passed",
+          "scope": "C058 fictional review-history checks; separate from acceptance testing.",
+          "date": "2026-12-23",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/cycles/VECNA-C058.json"
+        },
+        {
+          "id": "vecna-node",
+          "label": "Linux Node tests",
+          "result": "67 passed",
+          "scope": "C058 fictional review and rendering checks; separate from acceptance testing.",
+          "date": "2026-12-23",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/cycles/VECNA-C058.json"
+        },
+        {
+          "id": "vecna-acceptance",
+          "label": "Original acceptance tests",
+          "result": "0 / 22 run",
+          "scope": "All original T01–T22 remain unrun; neither package preparation nor fictional tests establish their acceptance.",
+          "date": "2026-12-23",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/616a148a69da7c84fccc0b3c59a56b5c11a5d6c1/docs/experiments/vecna/SNAPSHOT.md"
         }
       ]
     }

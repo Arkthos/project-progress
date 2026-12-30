@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio roadmaps and scoped progress for CodexArcanum, SparkForge, CaseMate, Mystra and Vecna.">
   <title>Project progress · Arkthos</title>
-  <link rel="stylesheet" href="styles.css?v=20261213-acropolis">
-  <script src="app.js?v=20261213-portfolio" defer></script>
+  <link rel="stylesheet" href="styles.css?v=progress-detail-1">
+  <script src="app.js?v=progress-detail-1" defer></script>
 </head>
 <body>
   <a class="skip" href="#roadmap">Skip to roadmap</a>
@@ -15,6 +15,29 @@
     <div class="intro"><div><p class="eyebrow">THE BUILD JOURNAL</p><h1>From idea to<br><span>working systems.</span></h1><p class="lede">A living view of our scientific foundation, engineering factory and applied intelligence systems.</p></div><div class="update"><span class="pulse"></span><strong>Daily review · 10 p.m.</strong><p>America/Costa_Rica · UTC−6</p><p id="updated">Loading latest snapshot…</p><p id="freshness" role="status"></p></div></div>
     <div id="load-error" role="alert" hidden><p>The progress snapshot could not be loaded. Please reload the page.</p><button onclick="location.reload()">Reload</button></div>
     <div id="content" hidden>
+      <section class="activity-section" aria-labelledby="activity-heading">
+        <div class="section-top"><div><p class="eyebrow">LATEST REVIEW</p><h2 id="activity-heading">What moved forward</h2></div><p id="activity-date" class="muted"></p></div>
+        <div id="activity-cards" class="activity-grid"></div>
+        <p class="activity-note">Newly recorded accomplishments and scoped package completion are tracked independently. Activity counts reflect the curated review, including newly reported evidence on existing work.</p>
+      </section>
+      <section id="project-cards" class="cards" aria-label="Project summaries"></section>
+      <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-heading">
+        <div class="section-top"><div><p class="eyebrow">EXPLORE THE WORK</p><h2 id="roadmap-heading">Roadmap & work packages</h2></div><div id="project-tabs" class="tabs" role="group" aria-label="Choose project"></div></div>
+        <div class="project-context"><div><h3 id="project-title"></h3><p id="project-description"></p></div><div id="source-info"></div></div>
+        <section class="project-insights" aria-labelledby="insights-heading">
+          <div class="section-top"><div><p class="eyebrow">EVIDENCE &amp; ACCEPTANCE</p><h2 id="insights-heading">Progress in detail</h2></div></div>
+          <div id="review-trend"></div>
+          <h3 class="insight-heading">Validation evidence</h3>
+          <div id="validation-evidence" class="evidence-grid"></div>
+          <h3 class="insight-heading">Selected package checks and open gates</h3>
+          <div id="acceptance-focus" class="focus-grid"></div>
+          <p class="activity-note">These checks show verified evidence and outstanding requirements within individual packages. The formal package status remains authoritative. Checks and nested milestones do not contribute additional packages to completion totals.</p>
+        </section>
+        <div class="toolbar"><label class="search-label">Find a package<input id="search" type="search" placeholder="Search a name, stage or package ID"></label><label>Status<select id="status-filter"><option value="all">All statuses</option><option value="done">Completed</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="not_started">Planned</option><option value="deferred">Deferred</option></select></label><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button></div>
+        <div id="roadmap-note" class="scope-note"></div><p id="results" class="sr-only" aria-live="polite"></p>
+        <div id="stages"></div><p id="empty" hidden>No packages match these filters.</p>
+      </section>
+      <section class="bottom-grid"><div><div class="section-top"><h2>Progress journal</h2><span class="muted">Latest 20 recorded events</span></div><ol id="timeline" class="timeline"></ol></div><aside><h2>What comes next</h2><div id="next-steps"></div><h3 class="blocker-title">Open gates & blockers</h3><ul id="blockers"></ul></aside></section>
       <section class="portfolio" aria-labelledby="portfolio-heading">
         <div class="section-top"><div><p class="eyebrow">ONE ECOSYSTEM</p><h2 id="portfolio-heading">How the projects fit together</h2></div></div>
         <div class="portfolio-flow">
@@ -26,16 +49,7 @@
         </div>
         <p class="portfolio-note">Reviewed engineering lessons and evaluation evidence flow back to CodexArcanum. This is the intended portfolio architecture, not a claim of an already implemented runtime integration. Each project retains its own acceptance and release gates. Acropolis is shown for architectural context; its own progress is tracked separately. Vecna’s current roadmap is retained here during the transition.</p>
       </section>
-      <section id="project-cards" class="cards" aria-label="Project summaries"></section>
-      <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-heading">
-        <div class="section-top"><div><p class="eyebrow">EXPLORE THE WORK</p><h2 id="roadmap-heading">Roadmap & work packages</h2></div><div id="project-tabs" class="tabs" role="group" aria-label="Choose project"></div></div>
-        <div class="project-context"><div><h3 id="project-title"></h3><p id="project-description"></p></div><div id="source-info"></div></div>
-        <div class="toolbar"><label class="search-label">Find a package<input id="search" type="search" placeholder="Search a name, stage or package ID"></label><label>Status<select id="status-filter"><option value="all">All statuses</option><option value="done">Completed</option><option value="in_progress">In progress</option><option value="blocked">Blocked</option><option value="not_started">Planned</option><option value="deferred">Deferred</option></select></label><button id="expand-all" type="button">Expand all</button><button id="collapse-all" type="button">Collapse all</button></div>
-        <div id="roadmap-note" class="scope-note"></div><p id="results" class="sr-only" aria-live="polite"></p>
-        <div id="stages"></div><p id="empty" hidden>No packages match these filters.</p>
-      </section>
-      <section class="bottom-grid"><div><div class="section-top"><h2>Recent progress</h2><span class="muted">Recorded milestones</span></div><ol id="timeline" class="timeline"></ol></div><aside><h2>What comes next</h2><div id="next-steps"></div><h3 class="blocker-title">Open gates & blockers</h3><ul id="blockers"></ul></aside></section>
-      <details class="method"><summary>How to read this dashboard</summary><p>Completion counts reflect each project's documented units (packages, phases or milestones). They are not comparable percentages of release readiness. Separately tracked draft items and nested substeps are excluded from parent totals. Implementation, validation and release readiness have separate evidence. The snapshot records what was available at the last review. A running validation is a reported state at that time.</p><p>Public summaries are curated from owner-authorized project records. Source links may require repository access. Each update preserves its source revision and timestamp. Failed updates leave the last successful snapshot visible and it becomes marked as stale after 30 hours.</p></details>
+      <details class="method"><summary>How to read this dashboard</summary><p>Completion counts reflect each project's documented units (packages, phases or milestones). They are not comparable percentages of release readiness. Separately tracked draft items and nested substeps are excluded from parent totals. Implementation, validation and release readiness have separate evidence. The snapshot records what was available at the last review. Review history shows actual published counts and new event totals per Costa Rica date. Missing comparisons are reported as unavailable. Validation evidence belongs to its own stated revision and scope. A running validation is a reported state at that time.</p><p>Public summaries are curated from owner-authorized project records. Source links may require repository access. Each update preserves its source revision and timestamp. Failed updates leave the last successful snapshot visible and it becomes marked as stale after 30 hours.</p></details>
     </div>
   </main>
   <footer><span>CodexArcanum · SparkForge · CaseMate · Acropolis (separate tracking)</span><span>Daily curated project snapshots.</span></footer>
