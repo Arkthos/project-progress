@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T04:00:00Z",
+  "updated_at": "2026-12-30T03:58:35Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -251,12 +251,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "SparkForge can now check whether specialist evidence belongs to the selected task and stage. Three more regression cases passed in a separate recovery run.",
+      "headline": "Local performance and workspace-security fixtures passed 112 combined checks. One original regression method still lacks a result.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
       "scope": "The unmerged development branch continues the PR #1 work. Across nine stages, 22 of 50 packages are complete within scope and two are in progress.",
-      "source_revision": "4c1c2611571580c90c72e4b744192686f829953c",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/IMPLEMENTATION_BACKLOG.csv",
+      "source_revision": "0b59379096850dc546313227805dc5acc6bb50cb",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -468,7 +468,7 @@
               "id": "WP-135",
               "title": "Implement independent intent-control checkpoints",
               "status": "in_progress",
-              "summary": "The offline comparison preserved the review stage and rejected a passing receipt from a different repair. A late success after cancellation left the fictional task on hold with one charge and unknown usage. Independent acceptance remains open. Three previously unstarted C1 cases passed on the predecessor revision.",
+              "summary": "The offline comparison preserved the review stage and rejected a passing receipt from a different repair. A late success after cancellation left the fictional task on hold with one charge and unknown usage. Independent acceptance remains open. Review evidence now ties each tested outcome to its original request and receipt. Review and repair after a candidate changes still need an integrated check.",
               "depends_on": [
                 "WP-134",
                 "WP-115",
@@ -487,7 +487,7 @@
               "id": "WP-140",
               "title": "Implement scoped coder agent execution",
               "status": "in_progress",
-              "summary": "The coder rejects the tested proposals before writing when only placeholder code is reachable. Four failing cases were corrected. The complete regression and intended-host checks remain open. Three previously unstarted C1 cases passed on the predecessor revision.",
+              "summary": "The coder rejects the tested proposals before writing when only placeholder code is reachable. Four failing cases were corrected. The complete regression and intended-host checks remain open. Separate recovery confirmed that a failed or cancelled start withheld the startup token. Integration of a new component remains open.",
               "depends_on": [
                 "WP-134",
                 "WP-124",
@@ -518,7 +518,7 @@
               "id": "WP-143",
               "title": "Implement independent quality and security review",
               "status": "not_started",
-              "summary": "A preparatory validator checks evidence for six specialist and stage combinations. Independent review integration still awaits its prerequisites.",
+              "summary": "Local fixture checks measured router behavior and verified five workspace-ownership cases with seven subtests. Independent review reproduced the scoped results. Specialist activation and intended-host qualification remain open.",
               "depends_on": [
                 "WP-135",
                 "WP-142"
@@ -826,6 +826,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-29",
+          "title": "Local specialist fixtures passed 112 combined checks",
+          "description": "Independent checks reproduced the performance and workspace-security fixture results. Separate regression recovery covers 56 of the 58 originally unstarted methods, plus one that passed separately. One method still lacks a result. The original run remains at 59 passes, one interruption and 58 unstarted."
+        },
+        {
           "date": "2026-12-25",
           "title": "Specialist evidence checks passed after independent review",
           "description": "Review found three gaps involving tool versions, check effects and start evidence. After correction, 12 new and 32 existing methods passed. Three regression methods passed separately on the predecessor. The original 118-method run remains incomplete."
@@ -908,12 +913,12 @@
       ],
       "next": [
         {
-          "title": "Continue regression recovery",
-          "description": "Check restart behavior and receipt integrity next. Thirteen original methods remain outside cumulative recovery. One of those already passed in a separate check."
+          "title": "Complete the outstanding regression check",
+          "description": "Verify the original report-control method on its pinned fixture. Its latest checkpoint records a claim to run it. A terminal result remains outstanding."
         },
         {
-          "title": "Connect specialist evidence to existing review records",
-          "description": "Compare the validator with existing check and verdict records before integrating specialist reviews. Full-suite and intended-host qualification remain open."
+          "title": "Check specialist evidence before integrating reviews",
+          "description": "Resolve the remaining ambiguity in how planned checks are identified. Changed-candidate review and repair, new-component integration, the full suite and intended-host qualification remain open."
         }
       ],
       "blockers": [
@@ -926,12 +931,20 @@
       "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory.",
       "supplemental_sources": [
         {
+          "label": "Performance and workspace-security fixture results",
+          "url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/engineering/cycles/ENG-20261229-finite-specialist-fixture-observations.json"
+        },
+        {
+          "label": "Independent regression recovery tally",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+        },
+        {
           "label": "Specialist evidence contract",
-          "url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/development/SPECIALIST_EVIDENCE_CONTRACT.md"
+          "url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SPECIALIST_EVIDENCE_CONTRACT.md"
         },
         {
           "label": "Development checkpoint",
-          "url": "https://github.com/Arkthos/SparkForge/blob/4c1c2611571580c90c72e4b744192686f829953c/docs/development/SESSION_CHECKPOINT.md"
+          "url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
         },
         {
           "label": "Restart and generation checks",
