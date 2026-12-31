@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T03:58:35Z",
+  "updated_at": "2026-12-31T03:59:58Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -453,6 +453,14 @@
           "new_events": 0,
           "scope_changed": false,
           "recorded_events": []
+        },
+        {
+          "date": "2026-12-30",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
         }
       ],
       "evidence": [
@@ -498,12 +506,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "Local performance and workspace-security fixtures passed 112 combined checks. One original regression method still lacks a result.",
+      "headline": "Fresh local synthetic B2 reviewer and B1 author milestones passed. A read-only failure projection passed 99 pure checks; final handoff, repair and real journal qualification remain open.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
-      "scope": "The unmerged development branch continues the PR #1 work. Across nine stages, 22 of 50 packages are complete within scope and two are in progress.",
-      "source_revision": "0b59379096850dc546313227805dc5acc6bb50cb",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/IMPLEMENTATION_BACKLOG.csv",
+      "scope": "The unmerged successor development branch continues PR #1 work through separately published recovery milestones. Across nine stages, 22 of 50 packages are complete within scope and two are in progress.",
+      "source_revision": "8f0ccfad68677ef3167c25f2499d272aade48f2d",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -715,7 +723,7 @@
               "id": "WP-135",
               "title": "Implement independent intent-control checkpoints",
               "status": "in_progress",
-              "summary": "The offline comparison preserved the review stage and rejected a passing receipt from a different repair. A late success after cancellation left the fictional task on hold with one charge and unknown usage. Independent acceptance remains open. Review evidence now ties each tested outcome to its original request and receipt. Review and repair after a candidate changes still need an integrated check.",
+              "summary": "Fresh B2 synthetic reviewer milestone retained two native checks and a distinct scripted reviewer result. Supplied-record diagnosis and read-only journal projection passed pure controls, including independent negative checks. Actual final controller, all-stage equivalent/drift, repair/replan and intended-host acceptance remain open; two native-run holds are unresolved.",
               "depends_on": [
                 "WP-134",
                 "WP-115",
@@ -732,23 +740,44 @@
                 {
                   "id": "wp135-specialist",
                   "title": "Planned specialist check identity",
-                  "status": "open",
-                  "detail": "Resolve the remaining ambiguity in identifying planned checks.",
-                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                  "status": "verified",
+                  "detail": "Separate unmerged recovery candidate passed 79 adjacent pure methods and focused independent checks. Planned requirement digests cannot serve as observation/finding evidence; runtime integration remains open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/40691c90d98b36f7894d56ec6e614d71c5afe26d/docs/engineering/cycles/ENG-20261229-specialist-requirement-artifact.json"
                 },
                 {
                   "id": "wp135-repair",
                   "title": "Changed-candidate review and repair",
                   "status": "open",
-                  "detail": "Integrated review and repair after candidate changes remain incomplete.",
-                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                  "detail": "Final-controller attempt remains held; actual changed-candidate review, all-stage equivalent/drift, bounded repair/replan and final handoff require original acceptance.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
                 },
                 {
                   "id": "wp135-regression",
                   "title": "Full pinned suite",
                   "status": "blocked",
-                  "detail": "Original interrupted and failed outcomes retained; full pinned dependencies unavailable.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                  "detail": "Two distinct native-run holds; pinned dependencies unavailable. Original full and intended-host gates remain open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+                },
+                {
+                  "id": "wp135-b2-review",
+                  "title": "Fresh B2 native reviewer",
+                  "status": "verified",
+                  "detail": "One terminal local synthetic method passed after two native checks and a distinct scripted reviewer. Job intake and final handoff stayed held.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-fresh-b2-native-reviewer.json"
+                },
+                {
+                  "id": "wp135-b2-projection",
+                  "title": "Supplied-record B2 journal projection",
+                  "status": "verified",
+                  "detail": "99 pure methods passed, distinct reviewer controls passed; actual journal replay and native qualification open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-selected-b2-v3-journal-projection.json"
+                },
+                {
+                  "id": "wp135-native-holds",
+                  "title": "Reconcile outstanding native-run uncertainty",
+                  "status": "blocked",
+                  "detail": "Final-controller attempt has no terminal receipt. A distinct broader fixture stopped without terminal result. Preserve both independently; nonexecuting evidence only.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000132.json"
                 }
               ]
             }
@@ -764,7 +793,7 @@
               "id": "WP-140",
               "title": "Implement scoped coder agent execution",
               "status": "in_progress",
-              "summary": "The coder rejects the tested proposals before writing when only placeholder code is reachable. Four failing cases were corrected. The complete regression and intended-host checks remain open. Separate recovery confirmed that a failed or cancelled start withheld the startup token. Integration of a new component remains open.",
+              "summary": "Separate unmerged B1 recovery candidates verified guarded addition, selected synthetic integration and author quality. The earlier final original report-control attempt was interrupted without a terminal result. New/brownfield ownership acceptance, current handoff, downstream review, repair and host checks remain open.",
               "depends_on": [
                 "WP-134",
                 "WP-124",
@@ -788,23 +817,30 @@
                 {
                   "id": "wp140-report",
                   "title": "Outstanding original report-control method",
-                  "status": "open",
-                  "detail": "Latest review had a claim to run the test; no terminal result recorded.",
-                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                  "status": "blocked",
+                  "detail": "The latest original method attempt was interrupted without a terminal assertion or exit result. No replay or pass credit.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000064.json"
                 },
                 {
                   "id": "wp140-integration",
                   "title": "New-component integration",
                   "status": "open",
-                  "detail": "Actual new-component integration and complete workflow acceptance remain open.",
-                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+                  "detail": "Guarded B1 selected addition and author quality were verified on unmerged synthetic candidates. Original new/brownfield ownership, native suffix and complete acceptance remain open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-addition-integration-recovery.json"
                 },
                 {
                   "id": "wp140-host",
                   "title": "Intended-host qualification",
                   "status": "open",
-                  "detail": "Local fixtures cannot establish installed-host acceptance.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                  "detail": "Full pinned dependencies and intended-host qualification remain open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+                },
+                {
+                  "id": "wp140-b1-author",
+                  "title": "B1 selected author quality",
+                  "status": "verified",
+                  "detail": "Fresh synthetic candidate passed scoped scripted author quality and retained completion; downstream native/reviewer/repair/handoff stages remain open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-recreated-addition-author-quality-recovery.json"
                 }
               ]
             },
@@ -856,8 +892,8 @@
                   "id": "wp143-review",
                   "title": "Specialist activation and review integration",
                   "status": "open",
-                  "detail": "Actual role activation and qualified domain reporting remain open; package not started.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
+                  "detail": "Separate pure specialist correction provides scoped evidence only. Actual independent role activation and domain reporting remain open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/40691c90d98b36f7894d56ec6e614d71c5afe26d/docs/engineering/cycles/ENG-20261229-specialist-requirement-artifact.json"
                 }
               ]
             },
@@ -1163,6 +1199,31 @@
       ],
       "events": [
         {
+          "date": "2026-12-30",
+          "title": "Selected B2 journal projection published after pure checks",
+          "description": "99 pure methods passed; a separate reviewer passed 10 scoped methods and four additional controls. Earlier v2 output was identical on the same fixture. A separate broader native fixture was interrupted with no terminal result. Actual journal and native repair qualification remain open."
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Fresh B2 synthetic reviewer milestone verified",
+          "description": "A local selected-candidate journey executed two declared native checks and retained a distinct scripted reviewer result. The terminal method passed; final controller and job intake remained held. Earlier interrupted receipts retain their separate outcomes."
+        },
+        {
+          "date": "2026-12-30",
+          "title": "B1 new-component selection and author milestone verified",
+          "description": "Separate unmerged candidates verified guarded addition, selected integration and independent scripted author-quality checks. The final author candidate passed a 109-method suite and a separate five-method suite. Native checks, review, repair and final handoff remain open."
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Specialist requirement correction published on separate branch",
+          "description": "The recovery candidate distinguishes planned requirement context from observation evidence. Its 79 adjacent pure methods passed; independent focused controls also passed. It remains unmerged and confers no specialist authority."
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Final original regression attempt interrupted",
+          "description": "The outstanding report-control method stopped without a terminal assertion or exit result. Recovery preserved the synthetic records without replay or pass credit. The previous 56 of 58 recovery tally remains unchanged; an earlier method passed separately."
+        },
+        {
           "date": "2026-12-29",
           "title": "Local specialist fixtures passed 112 combined checks",
           "description": "Independent checks reproduced the performance and workspace-security fixture results. Separate regression recovery covers 56 of the 58 originally unstarted methods, plus one that passed separately. One method still lacks a result. The original run remains at 59 passes, one interruption and 58 unstarted."
@@ -1236,30 +1297,25 @@
           "date": "2026-12-10",
           "title": "Targeted native and legacy controls passed",
           "description": "The original native method and two legacy controls passed on the corrected revision. The subsequent interrupted full retains its incomplete status."
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Replay compilation reduced",
-          "description": "A reviewed correction reduced pure compilation calls from seven to one in a bounded comparison, with identical reconstructed state."
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Earlier combined local gate completed",
-          "description": "The earlier scoped revision passed 1,444 tests with five skips. Later revisions retain their own validation requirements."
         }
       ],
       "next": [
         {
-          "title": "Complete the outstanding regression check",
-          "description": "Verify the original report-control method on its pinned fixture. Its latest checkpoint records a claim to run it. A terminal result remains outstanding."
+          "title": "Reconcile the two independent native-run holds",
+          "description": "Use nonexecuting evidence checks only. The final-controller attempt and a separate interrupted native fixture have unresolved effects; no replay is authorized."
         },
         {
-          "title": "Check specialist evidence before integrating reviews",
-          "description": "Resolve the remaining ambiguity in how planned checks are identified. Changed-candidate review and repair, new-component integration, the full suite and intended-host qualification remain open."
+          "title": "Close selected B2 handoff and repair prerequisites",
+          "description": "Next dependency-ready work is diagnostic output binding and conservative repair routing on supplied records. Actual current handoff, equivalent/drift checks across stages, new/brownfield ownership checks, repair/replan and full host validation remain required."
+        },
+        {
+          "title": "Integrate the separate specialist fix only when its gates permit",
+          "description": "The recovery-only candidate validates planned requirement context independently; the full pinned suite and review integration remain open."
         }
       ],
       "blockers": [
-        "The full suite requires its pinned dependencies. Review, repair and intended-host acceptance remain open.",
+        "Two distinct native-run holds remain unresolved. The earlier final-controller attempt lacks a terminal receipt, and a broader fixture stopped without a terminal suite result. No replay or inferred pass.",
+        "The full pinned suite cannot run with the available dependencies. All-stage equivalent/drift, new/brownfield ownership, final handoff, bounded repair/replan and intended-host acceptance remain open.",
         "F1’s remaining execution steps and package-level acceptance are open. The December 13 run remains recorded as failed on its earlier candidate.",
         "The historical source-stability failure was reproduced under bounded conditions. Its original physical cause remains unknown.",
         "Installed-host, environment and release qualification remain open."
@@ -1267,6 +1323,38 @@
       "role": "Engineering application",
       "relationship": "Intended to operationalize CodexArcanum's engineering methodology and help build applied systems such as CaseMate. The integration is a planned direction, not an already qualified factory.",
       "supplemental_sources": [
+        {
+          "label": "Current recovery checkpoint",
+          "url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+        },
+        {
+          "label": "Selected B2 journal projection",
+          "url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-selected-b2-v3-journal-projection.json"
+        },
+        {
+          "label": "Fresh B2 reviewer milestone",
+          "url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-fresh-b2-native-reviewer.json"
+        },
+        {
+          "label": "Fresh B1 author quality",
+          "url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-recreated-addition-author-quality-recovery.json"
+        },
+        {
+          "label": "Selected B2 supplied-record diagnosis",
+          "url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-selected-b2-pure-native-diagnosis.json"
+        },
+        {
+          "label": "Separate specialist fix",
+          "url": "https://github.com/Arkthos/SparkForge/blob/40691c90d98b36f7894d56ec6e614d71c5afe26d/docs/engineering/cycles/ENG-20261229-specialist-requirement-artifact.json"
+        },
+        {
+          "label": "Interrupted predecessor regression",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000064.json"
+        },
+        {
+          "label": "Current coordination result",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000132.json"
+        },
         {
           "label": "Performance and workspace-security fixture results",
           "url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/engineering/cycles/ENG-20261229-finite-specialist-fixture-observations.json"
@@ -1278,10 +1366,6 @@
         {
           "label": "Specialist evidence contract",
           "url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SPECIALIST_EVIDENCE_CONTRACT.md"
-        },
-        {
-          "label": "Development checkpoint",
-          "url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/development/SESSION_CHECKPOINT.md"
         },
         {
           "label": "Restart and generation checks",
@@ -1480,9 +1564,54 @@
               "title": "Local specialist fixtures passed 112 combined checks"
             }
           ]
+        },
+        {
+          "date": "2026-12-30",
+          "done": 22,
+          "total": 50,
+          "new_events": 5,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-30",
+              "title": "Selected B2 journal projection published after pure checks"
+            },
+            {
+              "date": "2026-12-30",
+              "title": "Fresh B2 synthetic reviewer milestone verified"
+            },
+            {
+              "date": "2026-12-30",
+              "title": "B1 new-component selection and author milestone verified"
+            },
+            {
+              "date": "2026-12-29",
+              "title": "Specialist requirement correction published on separate branch"
+            },
+            {
+              "date": "2026-12-29",
+              "title": "Final original regression attempt interrupted"
+            }
+          ]
         }
       ],
       "evidence": [
+        {
+          "id": "sf-b2-projection",
+          "label": "Selected B2 journal projection",
+          "result": "99 / 99 passed",
+          "scope": "Pure fictional or mocked records; separate 10 scoped methods and four extra negatives passed. A broader native fixture was interrupted; no actual journal replay, authority or host qualification.",
+          "date": "2026-12-30",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-selected-b2-v3-journal-projection.json"
+        },
+        {
+          "id": "sf-b2-review",
+          "label": "Fresh selected native reviewer",
+          "result": "1 / 1 terminal pass",
+          "scope": "Actual local synthetic journey: two declared native checks and a distinct scripted reviewer, with final controller and job intake held. Independent terminal audit lacked retained raw fixture readback.",
+          "date": "2026-12-30",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-fresh-b2-native-reviewer.json"
+        },
         {
           "id": "sf-specialist",
           "label": "Combined specialist fixtures",
@@ -1494,18 +1623,10 @@
         {
           "id": "sf-recovery",
           "label": "Original regression recovery",
-          "result": "56 / 58 recovered",
-          "scope": "Separately recovered originally unstarted methods; one additional method passed separately, and one still lacks a terminal result.",
+          "result": "56 / 58 recovered · last attempt interrupted",
+          "scope": "Original 118-method run: 59 passes, one interruption and 58 unstarted. 56 originally unstarted methods recovered separately, one method passed outside the tally, and the last attempt was interrupted without a terminal result.",
           "date": "2026-12-29",
-          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
-        },
-        {
-          "id": "sf-original-run",
-          "label": "Original regression outcome",
-          "result": "59 passed · 1 interrupted",
-          "scope": "Original 118-method execution also had 58 unstarted. Later isolated recovery does not erase that outcome.",
-          "date": "2026-12-29",
-          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/45a40434ed1b66c3c520b7b22e12d1f31b249e03/exchange/hourly/000062.json"
+          "source_url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000064.json"
         },
         {
           "id": "sf-combined",
@@ -1525,7 +1646,7 @@
       "operating_status": "Research execution paused",
       "unit": "packages",
       "count_note": "Main backlog · draft packages and nested milestones excluded from counts",
-      "headline": "Mystra’s offline producer now recovers from an interrupted export on Linux. CaseMate’s separate interface draft identifies the evidence still needed for platform decisions.",
+      "headline": "CaseMate’s unmerged interface draft now rejects malformed fictional records and impossible quality counts. Mystra offline recovery and editorial gates retain their previous scope.",
       "description": "CaseMate is a knowledge-centered AI system for cybersecurity analysis and investigation support. Mystra interprets and prioritizes threat intelligence. Acropolis contains the investigation, knowledge and improvement components, together with Aureon, and is the intended home of Vecna. Human analysts retain control of decisions.",
       "scope": "The main backlog has 66 packages and 18 scoped completions. Two additional work items remain outside main. CM-067 tracks nine milestones separately. These counts cover the repository only.",
       "source_revision": "b34b32f6ef4155a8e7336b2859c4294c81970afa",
@@ -1542,7 +1663,7 @@
               "id": "CM-001",
               "title": "Inventory implementation and interfaces",
               "status": "not_started",
-              "summary": "Proposed work awaiting implementation and acceptance evidence.",
+              "summary": "Main remains proposed. A separately published unmerged draft rejects incomplete, duplicate and malformed fictional records and impossible counts. Revised fixture checks passed; actual platform evidence and CM-002 decisions remain open.",
               "recorded_status": "proposed",
               "depends_on": [],
               "acceptance_checks": [
@@ -1557,8 +1678,15 @@
                   "id": "cm001-platform",
                   "title": "Actual platform evidence",
                   "status": "open",
-                  "detail": "Owner confirmation, interface records and architecture decisions remain pending.",
-                  "source_url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
+                  "detail": "Platform maintainer must confirm evidence owners and approved receipt sources; three operational gaps remain unassessed and CM-002 pending.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/25969da0baf19be5f7b2b06defb55cdda4263775/docs/engineering/cycles/ENG-20261229-cm001-fixture-integrity.json"
+                },
+                {
+                  "id": "cm001-integrity",
+                  "title": "Fictional inventory and evidence-plan integrity",
+                  "status": "verified",
+                  "detail": "Final correction passed 14 CM-001 and eight CM-006 fixture methods and retained byte-identical reports. Prior arithmetic failures remain recorded; actual platform gaps remain unassessed.",
+                  "source_url": "https://github.com/Arkthos/CaseMate/blob/25969da0baf19be5f7b2b06defb55cdda4263775/docs/engineering/cycles/ENG-20261229-cm001-fixture-integrity.json"
                 }
               ]
             },
@@ -2531,6 +2659,11 @@
       ],
       "events": [
         {
+          "date": "2026-12-29",
+          "title": "Unmerged interface inventory fixture integrity corrected",
+          "description": "Independent review found four arithmetic negatives missed by the first correction. The final guard passed 14 CM-001 and eight CM-006 fixture methods, with baseline outputs unchanged. Three operational gaps remain unassessed and CM-002 decisions remain pending."
+        },
+        {
           "date": "2026-12-24",
           "title": "CaseMate mapped evidence needed for interface review",
           "description": "The separate CM-001 draft maps each unassessed interface to a proposed owner and check. Ten fixture methods passed on each of two Python versions. Platform evidence and CM-002 decisions remain open."
@@ -2626,6 +2759,10 @@
         {
           "title": "Reconcile common architecture",
           "description": "Integrate planning refinements through current ownership before any new component changes."
+        },
+        {
+          "title": "Confirm interface evidence owners and receipt sources",
+          "description": "Platform review is required to close the three unassessed operational gaps before CM-002 decisions. CM-001 remains proposed on main."
         }
       ],
       "blockers": [
@@ -2669,6 +2806,10 @@
         {
           "label": "Unmerged interface evidence plan",
           "url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
+        },
+        {
+          "label": "Unmerged interface fixture integrity",
+          "url": "https://github.com/Arkthos/CaseMate/blob/25969da0baf19be5f7b2b06defb55cdda4263775/docs/engineering/cycles/ENG-20261229-cm001-fixture-integrity.json"
         }
       ],
       "history": [
@@ -2840,6 +2981,19 @@
           "new_events": 0,
           "scope_changed": false,
           "recorded_events": []
+        },
+        {
+          "date": "2026-12-30",
+          "done": 18,
+          "total": 66,
+          "new_events": 1,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-29",
+              "title": "Unmerged interface inventory fixture integrity corrected"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -2861,11 +3015,11 @@
         },
         {
           "id": "cm-interface",
-          "label": "Interface evidence plan",
-          "result": "10 passed per version",
-          "scope": "Unmerged plan fixtures on two Python versions; actual platform evidence and owner decisions remain open.",
-          "date": "2026-12-24",
-          "source_url": "https://github.com/Arkthos/CaseMate/blob/05961e24ba76c1ec0df065e60c890132999deaac/docs/engineering/cycles/ENG-20261224-cm001-evidence-plan.json"
+          "label": "Unmerged interface integrity fixtures",
+          "result": "14 CM-001 · 8 CM-006 passed",
+          "scope": "Final revised fictional fixture checks after independently found arithmetic failures. Preserved normal outputs. Actual platform assessment, hosted validation and CM-002 decisions remain open.",
+          "date": "2026-12-29",
+          "source_url": "https://github.com/Arkthos/CaseMate/blob/25969da0baf19be5f7b2b06defb55cdda4263775/docs/engineering/cycles/ENG-20261229-cm001-fixture-integrity.json"
         }
       ]
     },
@@ -3610,6 +3764,14 @@
         },
         {
           "date": "2026-12-29",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-30",
           "done": 0,
           "total": 10,
           "new_events": 0,
