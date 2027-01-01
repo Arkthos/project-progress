@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T03:59:58Z",
+  "updated_at": "2027-01-01T03:59:27Z",
   "timezone": "America/Costa_Rica",
   "review_schedule": "22:00 daily",
   "publication_scope": "Owner-approved curated progress summaries: CodexArcanum, SparkForge and CaseMate, including Mystra and Vecna",
@@ -461,6 +461,14 @@
           "new_events": 0,
           "scope_changed": false,
           "recorded_events": []
+        },
+        {
+          "date": "2026-12-31",
+          "done": 7,
+          "total": 7,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
         }
       ],
       "evidence": [
@@ -506,12 +514,12 @@
       "operating_status": "In development",
       "unit": "packages",
       "count_note": "Scoped package completion · release qualification remains open",
-      "headline": "Fresh local synthetic B2 reviewer and B1 author milestones passed. A read-only failure projection passed 99 pure checks; final handoff, repair and real journal qualification remain open.",
+      "headline": "WP-140 closed at scripted development scope after independent review. The Windows regression was incomplete: 130 passed, two failed, one unresolved. WP-135 remains held; a separate two-method diagnostic is prepared.",
       "description": "SparkForge is a specification-driven AI software factory. It turns an idea and platform constraints into a reviewed, tested software change through coordinated agents, explicit specifications, controlled correction and human decisions.",
-      "scope": "The unmerged successor development branch continues PR #1 work through separately published recovery milestones. Across nine stages, 22 of 50 packages are complete within scope and two are in progress.",
-      "source_revision": "8f0ccfad68677ef3167c25f2499d272aade48f2d",
-      "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/ROADMAP.md",
-      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/IMPLEMENTATION_BACKLOG.csv",
+      "scope": "The unmerged successor development branch continues PR #1 work. Across nine stages, 23 of 50 packages are complete within scope and one is in progress; WP-140 is complete for scripted development only.",
+      "source_revision": "d397461f580ac286479b4c197d85d9dd354874d4",
+      "source_url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/ROADMAP.md",
+      "package_source_url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/IMPLEMENTATION_BACKLOG.csv",
       "stages": [
         {
           "id": "P0",
@@ -723,7 +731,7 @@
               "id": "WP-135",
               "title": "Implement independent intent-control checkpoints",
               "status": "in_progress",
-              "summary": "Fresh B2 synthetic reviewer milestone retained two native checks and a distinct scripted reviewer result. Supplied-record diagnosis and read-only journal projection passed pure controls, including independent negative checks. Actual final controller, all-stage equivalent/drift, repair/replan and intended-host acceptance remain open; two native-run holds are unresolved.",
+              "summary": "Source remains in progress and the current Windows review holds WP-135. An earlier selected synthetic handoff passed, but the current revision’s final-controller and native integration methods failed and reviewer recovery has no terminal result. Independent current-revision TC-139/140 and full terminal regression, repair and host gates remain open.",
               "depends_on": [
                 "WP-134",
                 "WP-115",
@@ -748,15 +756,15 @@
                   "id": "wp135-repair",
                   "title": "Changed-candidate review and repair",
                   "status": "open",
-                  "detail": "Final-controller attempt remains held; actual changed-candidate review, all-stage equivalent/drift, bounded repair/replan and final handoff require original acceptance.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+                  "detail": "Scripted plan revision and repair comparisons passed. Current Windows selected handoff and integration failed; current-revision all-stage acceptance, final handoff and bounded repair/replan remain open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/08e7e3ac815fc256778922248fb9977b5ae80f8a/docs/engineering/cycles/ENG-20261231-planned-correction.json"
                 },
                 {
                   "id": "wp135-regression",
                   "title": "Full pinned suite",
                   "status": "blocked",
-                  "detail": "Two distinct native-run holds; pinned dependencies unavailable. Original full and intended-host gates remain open.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+                  "detail": "Windows inventory showed 130 passed, two failed, one unresolved and 1,931 unobserved. Test exit unknown, metadata and whitespace not run; independent anchors incomplete.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/ea6f946836dead5d91535ccff5051971d8a9b630/handoff/returns/wp135-d397461f.md"
                 },
                 {
                   "id": "wp135-b2-review",
@@ -776,8 +784,22 @@
                   "id": "wp135-native-holds",
                   "title": "Reconcile outstanding native-run uncertainty",
                   "status": "blocked",
-                  "detail": "Final-controller attempt has no terminal receipt. A distinct broader fixture stopped without terminal result. Preserve both independently; nonexecuting evidence only.",
-                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000132.json"
+                  "detail": "Earlier two independent native attempts remain quarantined. The later Windows reviewer method also lacks a terminal result; reconcile without replay.",
+                  "source_url": "https://github.com/Arkthos/CodexArcanum/blob/9505bfd5497d4dd784ad32faeab0689f62b2181e/exchange/hourly/000174.json"
+                },
+                {
+                  "id": "wp135-selected-handoff",
+                  "title": "Earlier selected synthetic final controller",
+                  "status": "verified",
+                  "detail": "Earlier exact revision passed with two local checks, separate scripted reviewer and controller, and held parent acceptance. Current Windows revision failed the selected handoff.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/engineering/cycles/ENG-20261231-selected-handoff.json"
+                },
+                {
+                  "id": "wp135-windows-diagnostic",
+                  "title": "Bounded Windows two-method diagnosis",
+                  "status": "not_run",
+                  "detail": "Preparation checked nine synthetic capture controls. Actual Windows preflight and outcomes remain unrun in the preparation record; await returned evidence before correction.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/53cfb56c47a50efa124da3037d5f08711030b2a6/handoff/wp135-diagnostic-175/README.md"
                 }
               ]
             }
@@ -787,13 +809,13 @@
           "id": "P4",
           "title": "The engineering loop",
           "status": "in_progress",
-          "scope": "Three scoped role exits completed. Coder integration, quality review, repair and the full journey remain open.",
+          "scope": "Four scoped role exits completed, including WP-140 for scripted development. Independent quality review, repair, full journey and host-level acceptance remain open.",
           "packages": [
             {
               "id": "WP-140",
               "title": "Implement scoped coder agent execution",
-              "status": "in_progress",
-              "summary": "Separate unmerged B1 recovery candidates verified guarded addition, selected synthetic integration and author quality. The earlier final original report-control attempt was interrupted without a terminal result. New/brownfield ownership acceptance, current handoff, downstream review, repair and host checks remain open.",
+              "status": "done",
+              "summary": "Authoritative backlog records scripted development completion. Independent TC-141/142 review confirmed owned new and existing component paths, two positives, six denials and 25 distinct coder checks on the scoped candidate; 205 distinct focused methods passed. The subsequent Windows attempt left these anchors unobserved, so installed-host and release qualification are open.",
               "depends_on": [
                 "WP-134",
                 "WP-124",
@@ -824,16 +846,16 @@
                 {
                   "id": "wp140-integration",
                   "title": "New-component integration",
-                  "status": "open",
-                  "detail": "Guarded B1 selected addition and author quality were verified on unmerged synthetic candidates. Original new/brownfield ownership, native suffix and complete acceptance remain open.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-addition-integration-recovery.json"
+                  "status": "verified",
+                  "detail": "Independent scoped scripted TC-141/142 review accepted the owned new component and changed router paths, two positive cases and six rejection cases. Windows anchor checks were unobserved.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/08e7e3ac815fc256778922248fb9977b5ae80f8a/docs/engineering/cycles/ENG-20261231-planned-correction.json"
                 },
                 {
                   "id": "wp140-host",
                   "title": "Intended-host qualification",
                   "status": "open",
-                  "detail": "Full pinned dependencies and intended-host qualification remain open.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+                  "detail": "Later Windows regression incomplete; all TC-141/142 anchors unobserved and intended-host qualification remains open.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/ea6f946836dead5d91535ccff5051971d8a9b630/handoff/returns/wp135-d397461f.md"
                 },
                 {
                   "id": "wp140-b1-author",
@@ -841,6 +863,13 @@
                   "status": "verified",
                   "detail": "Fresh synthetic candidate passed scoped scripted author quality and retained completion; downstream native/reviewer/repair/handoff stages remain open.",
                   "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-recreated-addition-author-quality-recovery.json"
+                },
+                {
+                  "id": "wp140-scripted-exit",
+                  "title": "Scripted development acceptance",
+                  "status": "verified",
+                  "detail": "Authoritative backlog done at scripted scope following independent review of 25 distinct coder checks; 205 focused methods passed including the coder checks. No native host or release qualification.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/08e7e3ac815fc256778922248fb9977b5ae80f8a/docs/engineering/cycles/ENG-20261231-planned-correction.json"
                 }
               ]
             },
@@ -892,8 +921,8 @@
                   "id": "wp143-review",
                   "title": "Specialist activation and review integration",
                   "status": "open",
-                  "detail": "Separate pure specialist correction provides scoped evidence only. Actual independent role activation and domain reporting remain open.",
-                  "source_url": "https://github.com/Arkthos/SparkForge/blob/40691c90d98b36f7894d56ec6e614d71c5afe26d/docs/engineering/cycles/ENG-20261229-specialist-requirement-artifact.json"
+                  "detail": "WP-135 current Windows acceptance held; WP-143 remains unstarted. Preparatory specialist fixtures do not close actual role activation or reporting.",
+                  "source_url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/development/SESSION_CHECKPOINT.md"
                 }
               ]
             },
@@ -1199,6 +1228,31 @@
       ],
       "events": [
         {
+          "date": "2026-12-31",
+          "title": "WP-140 closed for scripted development",
+          "description": "Independent TC-141/142 review confirmed two owned component paths, six rejection cases and 25 distinct coder checks. The corrected candidate passed 205 distinct focused methods with no skips. Formal completion rose to 23 of 50; no installed-host or release acceptance."
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Windows regression ended incomplete with WP-135 held",
+          "description": "The pinned Windows inventory contained 2,064 unique methods. Only 130 passed and two failed; one started without a terminal result and 1,931 were unobserved. Test exit is unknown, metadata and whitespace were not run, and no cause was established. Earlier scripted acceptance remains scoped."
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Two-method Windows diagnostic prepared",
+          "description": "A separate verified order targets just the two original failures. Nine synthetic capture controls passed; actual Windows preflight and outcomes remain unrun in the preparation record. No correction or acceptance is inferred."
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Earlier selected synthetic router reached final controller",
+          "description": "A bounded earlier revision passed the two local checks and distinct scripted reviewer and controller comparisons; all seven reservations settled and the parent stayed awaiting acceptance. Subsequent source changes and the later Windows failure require current evidence."
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Selected component changes and proposed fixes verified",
+          "description": "New and changed scripted components exported reversible implementation and test patches, preserved unrelated work and rejected behavioral drift. Four planned correction scenarios retained the original failure; protected retest and separate router comparison passed within fixture scope."
+        },
+        {
           "date": "2026-12-30",
           "title": "Selected B2 journal projection published after pure checks",
           "description": "99 pure methods passed; a separate reviewer passed 10 scoped methods and four additional controls. Earlier v2 output was identical on the same fixture. A separate broader native fixture was interrupted with no terminal result. Actual journal and native repair qualification remain open."
@@ -1272,50 +1326,26 @@
           "date": "2026-12-13",
           "title": "Full validation completed with a failure",
           "description": "The frozen Windows run reported 1,538 passes, one failure and six skips. The aggregate result is failed; structural checks passed separately."
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Portfolio methodology plan prepared",
-          "description": "Proposed refinements mapped to existing work packages; active implementation and qualification status unchanged."
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Self-hosted CI template staged",
-          "description": "Unmerged PR #14 stages a manual Linux and Windows validation template. Runner setup, independent review and a smoke test remain pending."
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Reviewer checkpoint checks passed on a separate draft",
-          "description": "Unmerged PR #13 records 23 new and 105 related focused checks passing. The draft restored reviewer groups in memory. Combined and host qualification remain open."
-        },
-        {
-          "date": "2026-12-11",
-          "title": "A fresh full validation was launched",
-          "description": "The December 11 checkpoint recorded the full run starting at 09:13:11 Costa Rica time on candidate 42944ed. Its final combined result was pending."
-        },
-        {
-          "date": "2026-12-10",
-          "title": "Targeted native and legacy controls passed",
-          "description": "The original native method and two legacy controls passed on the corrected revision. The subsequent interrupted full retains its incomplete status."
         }
       ],
       "next": [
         {
-          "title": "Reconcile the two independent native-run holds",
-          "description": "Use nonexecuting evidence checks only. The final-controller attempt and a separate interrupted native fixture have unresolved effects; no replay is authorized."
+          "title": "Obtain terminal evidence from the bounded Windows diagnostic",
+          "description": "The prepared order targets only the two confirmed failed methods on the pinned revision. Windows preflight and results are not recorded in the preparation checkpoint; review the returned evidence before proposing a correction."
         },
         {
-          "title": "Close selected B2 handoff and repair prerequisites",
-          "description": "Next dependency-ready work is diagnostic output binding and conservative repair routing on supplied records. Actual current handoff, equivalent/drift checks across stages, new/brownfield ownership checks, repair/replan and full host validation remain required."
+          "title": "Close WP-135 against the current revision",
+          "description": "Resolve actual final-controller and integration failures, reconcile the unresolved reviewer method and earlier quarantined attempts without replay, then independently assess TC-139–140 and full regression, metadata and whitespace gates. WP-143 remains gated."
         },
         {
-          "title": "Integrate the separate specialist fix only when its gates permit",
-          "description": "The recovery-only candidate validates planned requirement context independently; the full pinned suite and review integration remain open."
+          "title": "Retain scoped WP-140 acceptance and qualify the intended host separately",
+          "description": "The scripted new-component and changed-component checks are complete. Windows TC-141–142 anchors were unobserved; parent job, host and release acceptance remain outstanding."
         }
       ],
       "blockers": [
-        "Two distinct native-run holds remain unresolved. The earlier final-controller attempt lacks a terminal receipt, and a broader fixture stopped without a terminal suite result. No replay or inferred pass.",
-        "The full pinned suite cannot run with the available dependencies. All-stage equivalent/drift, new/brownfield ownership, final handoff, bounded repair/replan and intended-host acceptance remain open.",
+        "WP-135 is held after the incomplete Windows regression. Two methods failed, one started without a terminal result, and 1,931 inventory IDs were unobserved. Test exit is unknown; metadata and whitespace did not run. No proven cause or supported correction yet.",
+        "The Windows review found three passing, one failed and 18 unobserved acceptance anchors. All TC-139–142 remain incomplete at Windows scope. WP-140 retains its scripted development acceptance only.",
+        "The two previous native-run holds remain quarantined; no replay or inferred credit. The separate outstanding original report-control method remains without terminal evidence.",
         "F1’s remaining execution steps and package-level acceptance are open. The December 13 run remains recorded as failed on its earlier candidate.",
         "The historical source-stability failure was reproduced under bounded conditions. Its original physical cause remains unknown.",
         "Installed-host, environment and release qualification remain open."
@@ -1325,7 +1355,35 @@
       "supplemental_sources": [
         {
           "label": "Current recovery checkpoint",
-          "url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/development/SESSION_CHECKPOINT.md"
+          "url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/development/SESSION_CHECKPOINT.md"
+        },
+        {
+          "label": "Scoped coder acceptance",
+          "url": "https://github.com/Arkthos/SparkForge/blob/08e7e3ac815fc256778922248fb9977b5ae80f8a/docs/engineering/cycles/ENG-20261231-planned-correction.json"
+        },
+        {
+          "label": "Earlier selected handoff",
+          "url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/engineering/cycles/ENG-20261231-selected-handoff.json"
+        },
+        {
+          "label": "Incomplete Windows return",
+          "url": "https://github.com/Arkthos/SparkForge/blob/ea6f946836dead5d91535ccff5051971d8a9b630/handoff/returns/wp135-d397461f.md"
+        },
+        {
+          "label": "Independent Windows review",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/9505bfd5497d4dd784ad32faeab0689f62b2181e/exchange/hourly/000174.json"
+        },
+        {
+          "label": "Prepared two-method diagnostic",
+          "url": "https://github.com/Arkthos/SparkForge/blob/53cfb56c47a50efa124da3037d5f08711030b2a6/handoff/wp135-diagnostic-175/README.md"
+        },
+        {
+          "label": "Latest coordination result",
+          "url": "https://github.com/Arkthos/CodexArcanum/blob/9505bfd5497d4dd784ad32faeab0689f62b2181e/exchange/hourly/000176.json"
+        },
+        {
+          "label": "Component and test change",
+          "url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/engineering/cycles/ENG-20261231-component-change.json"
         },
         {
           "label": "Selected B2 journal projection",
@@ -1350,10 +1408,6 @@
         {
           "label": "Interrupted predecessor regression",
           "url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000064.json"
-        },
-        {
-          "label": "Current coordination result",
-          "url": "https://github.com/Arkthos/CodexArcanum/blob/4e14ded389e9e022c3be609dc418f836d4e5e964/exchange/hourly/000132.json"
         },
         {
           "label": "Performance and workspace-security fixture results",
@@ -1593,32 +1647,61 @@
               "title": "Final original regression attempt interrupted"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "done": 23,
+          "total": 50,
+          "new_events": 5,
+          "scope_changed": false,
+          "recorded_events": [
+            {
+              "date": "2026-12-31",
+              "title": "WP-140 closed for scripted development"
+            },
+            {
+              "date": "2026-12-31",
+              "title": "Windows regression ended incomplete with WP-135 held"
+            },
+            {
+              "date": "2026-12-31",
+              "title": "Two-method Windows diagnostic prepared"
+            },
+            {
+              "date": "2026-12-31",
+              "title": "Earlier selected synthetic router reached final controller"
+            },
+            {
+              "date": "2026-12-31",
+              "title": "Selected component changes and proposed fixes verified"
+            }
+          ]
         }
       ],
       "evidence": [
         {
-          "id": "sf-b2-projection",
-          "label": "Selected B2 journal projection",
-          "result": "99 / 99 passed",
-          "scope": "Pure fictional or mocked records; separate 10 scoped methods and four extra negatives passed. A broader native fixture was interrupted; no actual journal replay, authority or host qualification.",
-          "date": "2026-12-30",
-          "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-selected-b2-v3-journal-projection.json"
+          "id": "sf-windows-regression",
+          "label": "Current pinned Windows regression",
+          "result": "130 passed · 2 failed · 1 unresolved",
+          "scope": "2,064 unique inventory methods; 1,931 unobserved. Test exit unknown, metadata and whitespace not run; no terminal suite receipt. Independent anchor review: 3 passed, 1 failed, 18 unobserved.",
+          "date": "2026-12-31",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/ea6f946836dead5d91535ccff5051971d8a9b630/handoff/returns/wp135-d397461f.md"
         },
         {
-          "id": "sf-b2-review",
-          "label": "Fresh selected native reviewer",
-          "result": "1 / 1 terminal pass",
-          "scope": "Actual local synthetic journey: two declared native checks and a distinct scripted reviewer, with final controller and job intake held. Independent terminal audit lacked retained raw fixture readback.",
-          "date": "2026-12-30",
-          "source_url": "https://github.com/Arkthos/SparkForge/blob/8f0ccfad68677ef3167c25f2499d272aade48f2d/docs/engineering/cycles/ENG-20261230-fresh-b2-native-reviewer.json"
+          "id": "sf-coder-acceptance",
+          "label": "Scripted WP-140 acceptance",
+          "result": "205 focused passed · 25 coder checks",
+          "scope": "Same scoped scripted development candidate includes 25 coder cases; independent review of TC-141/142 accepted the scoped exit. Do not sum the overlapping suites; later Windows run did not revalidate it.",
+          "date": "2026-12-31",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/08e7e3ac815fc256778922248fb9977b5ae80f8a/docs/engineering/cycles/ENG-20261231-planned-correction.json"
         },
         {
-          "id": "sf-specialist",
-          "label": "Combined specialist fixtures",
-          "result": "112 / 112 passed",
-          "scope": "Local performance and workspace-security fixtures; independently reproduced component checks. Product specialist admission and host qualification remain open.",
-          "date": "2026-12-29",
-          "source_url": "https://github.com/Arkthos/SparkForge/blob/0b59379096850dc546313227805dc5acc6bb50cb/docs/engineering/cycles/ENG-20261229-finite-specialist-fixture-observations.json"
+          "id": "sf-selected-handoff",
+          "label": "Earlier selected synthetic handoff",
+          "result": "1 bounded journey passed",
+          "scope": "Earlier exact selected router revision: two native local checks and five scripted role turns, seven settled reservations and parent acceptance still pending. Later candidate changed; current Windows handoff failed.",
+          "date": "2026-12-31",
+          "source_url": "https://github.com/Arkthos/SparkForge/blob/d397461f580ac286479b4c197d85d9dd354874d4/docs/engineering/cycles/ENG-20261231-selected-handoff.json"
         },
         {
           "id": "sf-recovery",
@@ -2994,6 +3077,14 @@
               "title": "Unmerged interface inventory fixture integrity corrected"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "done": 18,
+          "total": 66,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
         }
       ],
       "evidence": [
@@ -3772,6 +3863,14 @@
         },
         {
           "date": "2026-12-30",
+          "done": 0,
+          "total": 10,
+          "new_events": 0,
+          "scope_changed": false,
+          "recorded_events": []
+        },
+        {
+          "date": "2026-12-31",
           "done": 0,
           "total": 10,
           "new_events": 0,
